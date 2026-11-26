@@ -1,0 +1,52 @@
+{
+  "project": "wildcraftherb",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.0.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/wildcraftherb/lang/en.json",
+          "sha256": "e9250d04bcaa3136ee8fb05e18808d34642416cd0cca21a8944ec92cd0664c9f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.0",
+          "version": "0.0.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-02-07T03:06:36Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.0.1",
+          "version": "0.0.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-04-28T18:17:33Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

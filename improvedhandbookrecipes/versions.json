@@ -1,0 +1,289 @@
+{
+  "project": "improvedhandbookrecipes",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/improvedhandbookrecipes/lang/en.json",
+          "sha256": "b7d6385b86a646fb748afbffffebe400009e83a8aa4f648c184473eae3923a7b"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-02T06:25:13Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-08T02:05:50Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-12T06:55:47Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.3",
+          "version": "1.0.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-04T15:00:08Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            },
+            {
+              "from": "1.20.0-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.4",
+          "version": "1.0.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-07T18:48:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            },
+            {
+              "from": "1.20.0-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.5",
+          "version": "1.0.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-13T04:34:19Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            },
+            {
+              "from": "1.20.0-rc.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.1.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/improvedhandbookrecipes/lang/en.json",
+          "sha256": "78c40f94aa3fcd9f6c23ed8dec707a80e61dfc61bb887a242b6aca2edf1d18d9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-22T09:12:39Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            },
+            {
+              "from": "1.20.0-rc.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.1",
+          "version": "1.1.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-18T09:50:41Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.2",
+          "version": "1.1.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-21T00:28:16Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.3",
+          "version": "1.1.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-02T19:32:29Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.5-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.20.5-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.20.5-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.8-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.20.8-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

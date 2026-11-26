@@ -1,0 +1,1524 @@
+{
+  "project": "stonequarry",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "d5dc45a1667056c1fcc7514ad1725cb0829645d1c4e790986eb6c5a43843d487"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-11-15T05:09:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.0",
+              "to": null
+            },
+            {
+              "from": "1.15.1",
+              "to": null
+            },
+            {
+              "from": "1.15.2",
+              "to": null
+            },
+            {
+              "from": "1.15.3",
+              "to": null
+            },
+            {
+              "from": "1.15.4",
+              "to": null
+            },
+            {
+              "from": "1.15.5",
+              "to": null
+            },
+            {
+              "from": "1.15.6",
+              "to": null
+            },
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-11-17T05:42:56Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.0",
+              "to": null
+            },
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.1.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "73d64cd2495ded4b3d7839987a7074e67529a6081bc38d069603e11158686769"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-11-20T15:14:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.0",
+              "to": null
+            },
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.1.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "01cb2163e1bef877061c76a74404397fdc1033509ad968c7fd24842e76e5ef1a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.1",
+          "version": "1.1.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-11-21T12:59:30Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.0",
+              "to": null
+            },
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.2.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "fa6f25387304640a55104d2a5a407154222c860420bbe83bd4b72a494c3b02c4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-11-22T22:44:01Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.4.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "df3933af100a3b2d3f07b847156388e1d3a234d74b2892c5f4c4e34353bdf09e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.3.0",
+          "version": "1.3.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-11-24T08:36:56Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.0",
+          "version": "1.4.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-11-28T05:11:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.1",
+          "version": "1.4.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-11-28T10:09:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.4.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "91ec4c2253b21dcc9efc2fb52c9e9f332ae6a653ea389fa2815aaf584cc36be3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.2",
+          "version": "1.4.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-12-13T15:07:48Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.10",
+              "to": null
+            },
+            {
+              "from": "1.15.7",
+              "to": null
+            },
+            {
+              "from": "1.15.8",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            },
+            {
+              "from": "1.16.0-pre.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.6.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "7a2a0519e2f94b9b41816bc29417287e3a2a490833d43e9c7f9627fd54b908b2"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.0",
+          "version": "1.5.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2021-12-27T15:20:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.10",
+              "to": null
+            },
+            {
+              "from": "1.16.0-rc.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.0",
+          "version": "1.6.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-01-26T08:07:06Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.0",
+              "to": null
+            },
+            {
+              "from": "1.16.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.6.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "6ded05563e53c4c166229164d252ac020a828054a8eb36f410528dbcda4be176"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.1",
+          "version": "1.6.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-01-31T12:30:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.0",
+              "to": null
+            },
+            {
+              "from": "1.16.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "1.6.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "b77671324c9d6a216118a5faaf582eef1b2d1e9e81d7b7be7f74b1e7c5ff678d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.2",
+          "version": "1.6.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-02-14T21:49:48Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.0",
+              "to": null
+            },
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.3",
+          "version": "1.6.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-02-17T18:21:01Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.0",
+              "to": null
+            },
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.4",
+          "version": "1.6.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-03-11T13:11:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.0",
+              "to": null
+            },
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.5",
+          "version": "1.6.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-03-12T00:25:08Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.0",
+              "to": null
+            },
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "exportedFrom": "2.0.0-pre.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "49a65865596869982e5f89a8898e871cb654d71a7bd33e2cea8f2e01a5ab2bce"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-pre.1",
+          "version": "2.0.0-pre.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-04-10T15:08:38Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.0-pre.2",
+          "version": "2.0.0-pre.2",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-04-29T07:47:52Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            },
+            {
+              "from": "1.16.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "exportedFrom": "2.0.0-pre.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "41a963003ac10b62f0ee26aa7fa14f65564c38135ca98a23865eea83ddda2e5c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-pre.3",
+          "version": "2.0.0-pre.3",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-05-10T22:02:34Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            },
+            {
+              "from": "1.16.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "exportedFrom": "2.0.0-pre.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "1d19edddba9dd02c9d52c887475a8d0d5b7f0e73a835293fd7b2872cff7f76e6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-pre.4",
+          "version": "2.0.0-pre.4",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-05-14T00:36:31Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            },
+            {
+              "from": "1.16.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "exportedFrom": "2.0.0-rc.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "912497d2aeb7414e6a0589db60eebc47e0b884ef1d1002a90fb95a5955e6b806"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-pre.5",
+          "version": "2.0.0-pre.5",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-05-30T05:46:52Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            },
+            {
+              "from": "1.16.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.0-rc.2",
+          "version": "2.0.0-rc.2",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-09-11T15:11:09Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.17.0",
+              "to": null
+            },
+            {
+              "from": "1.17.1",
+              "to": null
+            },
+            {
+              "from": "1.17.2",
+              "to": null
+            },
+            {
+              "from": "1.17.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.0-rc.3",
+          "version": "2.0.0-rc.3",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-09-17T19:10:37Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.17.0",
+              "to": null
+            },
+            {
+              "from": "1.17.1",
+              "to": null
+            },
+            {
+              "from": "1.17.2",
+              "to": null
+            },
+            {
+              "from": "1.17.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.0-rc.4",
+          "version": "2.0.0-rc.4",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-10-07T15:49:11Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.17.0",
+              "to": null
+            },
+            {
+              "from": "1.17.1",
+              "to": null
+            },
+            {
+              "from": "1.17.2",
+              "to": null
+            },
+            {
+              "from": "1.17.3",
+              "to": null
+            },
+            {
+              "from": "1.17.4",
+              "to": null
+            },
+            {
+              "from": "1.17.5",
+              "to": null
+            },
+            {
+              "from": "1.17.6",
+              "to": null
+            },
+            {
+              "from": "1.17.7",
+              "to": null
+            },
+            {
+              "from": "1.17.8",
+              "to": null
+            },
+            {
+              "from": "1.17.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "exportedFrom": "3.0.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "d152483c6542e91d01024c291e423b913c3184a3c2d518995afbbb33efaf1939"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.0.0",
+          "version": "3.0.0",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-05-04T11:58:38Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.2",
+              "to": null
+            },
+            {
+              "from": "1.18.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.18.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.18.2-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.18.2-rc.4",
+              "to": null
+            },
+            {
+              "from": "1.18.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "exportedFrom": "3.1.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "54fcfc17da7ec72261f79f65c6c90e7419dcc46c43389f9b9b57905f40a33cf7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.0.1",
+          "version": "3.0.1",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-05-14T23:40:18Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.2",
+              "to": null
+            },
+            {
+              "from": "1.18.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.18.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.18.2-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.18.2-rc.4",
+              "to": null
+            },
+            {
+              "from": "1.18.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.0.2",
+          "version": "3.0.2",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-07-03T11:03:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.2",
+              "to": null
+            },
+            {
+              "from": "1.18.3",
+              "to": null
+            },
+            {
+              "from": "1.18.4",
+              "to": null
+            },
+            {
+              "from": "1.18.5",
+              "to": null
+            },
+            {
+              "from": "1.18.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.1.2",
+          "version": "3.1.2",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-07-21T11:02:42Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.2",
+              "to": null
+            },
+            {
+              "from": "1.18.3",
+              "to": null
+            },
+            {
+              "from": "1.18.4",
+              "to": null
+            },
+            {
+              "from": "1.18.5",
+              "to": null
+            },
+            {
+              "from": "1.18.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.1.3",
+          "version": "3.1.3",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-08-03T08:25:00Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.2",
+              "to": null
+            },
+            {
+              "from": "1.18.3",
+              "to": null
+            },
+            {
+              "from": "1.18.4",
+              "to": null
+            },
+            {
+              "from": "1.18.5",
+              "to": null
+            },
+            {
+              "from": "1.18.6",
+              "to": null
+            },
+            {
+              "from": "1.18.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.1.4",
+          "version": "3.1.4",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-08-05T09:10:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.2",
+              "to": null
+            },
+            {
+              "from": "1.18.3",
+              "to": null
+            },
+            {
+              "from": "1.18.4",
+              "to": null
+            },
+            {
+              "from": "1.18.5",
+              "to": null
+            },
+            {
+              "from": "1.18.6",
+              "to": null
+            },
+            {
+              "from": "1.18.7",
+              "to": null
+            },
+            {
+              "from": "1.18.8-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.1.5",
+          "version": "3.1.5",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-08-11T14:45:07Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.2",
+              "to": null
+            },
+            {
+              "from": "1.18.3",
+              "to": null
+            },
+            {
+              "from": "1.18.4",
+              "to": null
+            },
+            {
+              "from": "1.18.5",
+              "to": null
+            },
+            {
+              "from": "1.18.6",
+              "to": null
+            },
+            {
+              "from": "1.18.7",
+              "to": null
+            },
+            {
+              "from": "1.18.8",
+              "to": null
+            },
+            {
+              "from": "1.18.8-rc.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "exportedFrom": "3.2.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "f86d5064f08f60697f66b5aeb3d258eca0bd44d3366906aea294de85fdfe69a2"
+        },
+        {
+          "path": "assets/stonequarry/lang/universal/en.json",
+          "sha256": "b3208c0b36a32ef2d1d34422d371f50b242b7c1c67181aaebdedae92766c579a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.1.7",
+          "version": "3.1.7",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-10-22T14:45:49Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.15",
+              "to": null
+            },
+            {
+              "from": "1.18.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.2.1",
+          "version": "3.2.1",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-01-06T18:37:02Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.0-rc.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "exportedFrom": "3.4.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "881a5465f5f4d28987e18991da99f402bd85cf6f213bf1742f49d6a5a9ae6f1e"
+        },
+        {
+          "path": "assets/stonequarry/lang/universal/en.json",
+          "sha256": "b3208c0b36a32ef2d1d34422d371f50b242b7c1c67181aaebdedae92766c579a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.3.0",
+          "version": "3.3.0",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-06-22T00:47:46Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.4",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.3.1",
+          "version": "3.3.1",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-06-22T15:36:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.4",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.4.0",
+          "version": "3.4.0",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-04T21:50:20Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "exportedFrom": "3.3.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "6e35cc5177a3f26870f26a7acb92ea90b5f5d233bfa5bcd2696eaec2b896fe4e"
+        },
+        {
+          "path": "assets/stonequarry/lang/universal/en.json",
+          "sha256": "b3208c0b36a32ef2d1d34422d371f50b242b7c1c67181aaebdedae92766c579a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.3.2",
+          "version": "3.3.2",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-17T21:18:37Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "exportedFrom": "3.4.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "c8282c138b5876ac8407a87eebb4f611a45e73e52d5a42ae4cdef5d90f7a90c9"
+        },
+        {
+          "path": "assets/stonequarry/lang/universal/en.json",
+          "sha256": "b3208c0b36a32ef2d1d34422d371f50b242b7c1c67181aaebdedae92766c579a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.4.1",
+          "version": "3.4.1",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-08T17:10:46Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.4.2",
+          "version": "3.4.2",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-15T09:06:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "exportedFrom": "3.4.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "578d40ec85432be40e4c3caa01e381cd9db584e8bcc20b2ef3db2a980b0a8fe1"
+        },
+        {
+          "path": "assets/stonequarry/lang/universal/en.json",
+          "sha256": "b3208c0b36a32ef2d1d34422d371f50b242b7c1c67181aaebdedae92766c579a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.4.3",
+          "version": "3.4.3",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-24T22:37:00Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "exportedFrom": "3.5.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonequarry/lang/en.json",
+          "sha256": "66db8975dd811779472fae2b33022f598344d4557b779a6d23e7cc72a06fc8e7"
+        },
+        {
+          "path": "assets/stonequarry/lang/universal/en.json",
+          "sha256": "b3208c0b36a32ef2d1d34422d371f50b242b7c1c67181aaebdedae92766c579a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.5.0",
+          "version": "3.5.0",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-13T15:12:12Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "3.5.1",
+          "version": "3.5.1",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-13T16:05:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

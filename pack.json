@@ -1,0 +1,852 @@
+[
+  {
+    "slug": "allclasses",
+    "name": "All Classes",
+    "kind": "Mod",
+    "modId": "allclasses",
+    "version": "2.3.3",
+    "directory": 18,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 290,
+        "translated": 52,
+        "percent": 17.9,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "arrowbarrels",
+    "name": "Arrow Barrels",
+    "kind": "Mod",
+    "modId": "arrowbarrels",
+    "version": "1.5.1",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 56,
+        "translated": 56,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "atwatersedge",
+    "name": "At Waters Edge",
+    "kind": "Mod",
+    "modId": "atwatersedge",
+    "version": "2.0.0",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 11,
+        "translated": 11,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "automapmarkers",
+    "name": "Auto Map Markers",
+    "kind": "Mod",
+    "modId": "egocaribautomapmarkers",
+    "version": "5.0.3",
+    "directory": 9,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 85,
+        "translated": 85,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "bookbinders",
+    "name": "Bookbinders",
+    "kind": "Mod",
+    "modId": "bookbinders",
+    "version": "1.5.1",
+    "directory": 4,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 32,
+        "translated": 32,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "bradyladders",
+    "name": "Improved Ladders",
+    "kind": "Mod",
+    "modId": "bradyladder",
+    "version": "1.2.2",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 3,
+        "translated": 3,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "brainfreeze",
+    "name": "Brain Freeze",
+    "kind": "Mod",
+    "modId": "brainfreeze",
+    "version": "1.3.9",
+    "directory": 6,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 26,
+        "translated": 26,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "brickmold",
+    "name": "Brick and Shingles Mold",
+    "kind": "Mod",
+    "modId": "brickmold",
+    "version": "1.3.1",
+    "directory": 4,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 7,
+        "translated": 7,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "butchering",
+    "name": "Butchering",
+    "kind": "Mod",
+    "modId": "butchering",
+    "version": "1.14.3",
+    "directory": 36,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 325,
+        "translated": 315,
+        "percent": 96.9,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "clothiersheirlooms",
+    "name": "Clothier's Heirlooms",
+    "kind": "Mod",
+    "modId": "clothierheirloomsmod",
+    "version": "1.1.0",
+    "directory": 1,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 6,
+        "translated": 6,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "craftablecartographyfork",
+    "name": "Craftable Cartography Fork",
+    "kind": "Mod",
+    "modId": "craftablecartographyfork",
+    "version": "0.1.14",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 35,
+        "translated": 35,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "dressmakers",
+    "name": "Dressmakers",
+    "kind": "Mod",
+    "modId": "dressmakers",
+    "version": "1.8.0",
+    "directory": 6,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 13,
+        "translated": 13,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "em",
+    "name": "Expanded Matter",
+    "kind": "Mod",
+    "modId": "em",
+    "version": "3.8.2",
+    "directory": 32,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 361,
+        "translated": 345,
+        "percent": 95.5,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "enhancedhandbook",
+    "name": "Enhanced Handbook",
+    "kind": "Mod",
+    "modId": "enhancedhandbook",
+    "version": "1.8.2",
+    "directory": 5,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 38,
+        "translated": 38,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "expandedstomach",
+    "name": "Expanded Stomach",
+    "kind": "Mod",
+    "modId": "expandedstomach",
+    "version": "1.4.1",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 23,
+        "translated": 23,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "explosives",
+    "name": "Explosives",
+    "kind": "Mod",
+    "modId": "explosive",
+    "version": "0.2.1",
+    "directory": 2,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 21,
+        "translated": 21,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "farseer",
+    "name": "Farseer",
+    "kind": "Mod",
+    "modId": "farseer",
+    "version": "1.4.0",
+    "directory": 7,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 25,
+        "translated": 25,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "fieldsofsalt",
+    "name": "Fields of Salt",
+    "kind": "Mod",
+    "modId": "fieldsofsalt",
+    "version": "1.2.5",
+    "directory": 5,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 42,
+        "translated": 42,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "foodshelves",
+    "name": "Food Shelves",
+    "kind": "Mod",
+    "modId": "foodshelves",
+    "version": "3.1.1",
+    "directory": 20,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 157,
+        "translated": 145,
+        "percent": 92.3,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "fromgoldencombs",
+    "name": "From Golden Combs",
+    "kind": "Mod",
+    "modId": "fromgoldencombs",
+    "version": "2.1.0",
+    "directory": 23,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 134,
+        "translated": 133,
+        "percent": 99.2,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "hydrateordiedrate",
+    "name": "Hydrate or Diedrate",
+    "kind": "Mod",
+    "modId": "hydrateordiedrate",
+    "version": "2.5.10",
+    "directory": 35,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 262,
+        "translated": 253,
+        "percent": 96.5,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "imgui",
+    "name": "ImGui",
+    "kind": "Mod",
+    "modId": "vsimgui",
+    "version": "1.2.7",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 3,
+        "translated": 3,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "immersiverope",
+    "name": "Immersive Rope Crafting",
+    "kind": "Mod",
+    "modId": "immersiverope",
+    "version": "1.0.7",
+    "directory": 5,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 12,
+        "translated": 12,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "improvedhandbookrecipes",
+    "name": "Improved Handbook Recipes",
+    "kind": "Mod",
+    "modId": "improvedhandbookrecipes",
+    "version": "1.1.3",
+    "directory": 2,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 4,
+        "translated": 4,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "indappledgroves",
+    "name": "In Dappled Groves",
+    "kind": "Mod",
+    "modId": "indappledgroves",
+    "version": "2.2.0",
+    "directory": 10,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 184,
+        "translated": 160,
+        "percent": 86.9,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "jackscomposting",
+    "name": "Jack's Composting",
+    "kind": "Mod",
+    "modId": "jackscomposting",
+    "version": "1.3.0",
+    "directory": 2,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 7,
+        "translated": 1,
+        "percent": 14.2,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "mechanicalwoodsplitter",
+    "name": "Helve Axe addon for In Dappled Groves",
+    "kind": "Mod",
+    "modId": "mechanicalwoodsplitter",
+    "version": "1.2.3",
+    "directory": 2,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 14,
+        "translated": 14,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "millwright",
+    "name": "Millwright",
+    "kind": "Mod",
+    "modId": "millwright",
+    "version": "1.3.5",
+    "directory": 9,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 35,
+        "translated": 35,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "nbcartographer",
+    "name": "Cartographer",
+    "kind": "Mod",
+    "modId": "nbcartographer",
+    "version": "2.3.0",
+    "directory": 2,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 1,
+        "translated": 1,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "olla",
+    "name": "Olla",
+    "kind": "Mod",
+    "modId": "olla",
+    "version": "1.4.2",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 22,
+        "translated": 9,
+        "percent": 40.9,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "playerlistrevived",
+    "name": "Playerlist Revived",
+    "kind": "Mod",
+    "modId": "playerlistrevived",
+    "version": "2.3.8",
+    "directory": 1,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 1,
+        "translated": 1,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "postsandbeams",
+    "name": "Posts and Beams",
+    "kind": "Mod",
+    "modId": "postsandbeams",
+    "version": "1.5.1",
+    "directory": 7,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 529,
+        "translated": 529,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "purposefulstorage",
+    "name": "Purposeful Storage",
+    "kind": "Mod",
+    "modId": "purposefulstorage",
+    "version": "2.3.1",
+    "directory": 10,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 74,
+        "translated": 45,
+        "percent": 60.8,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "quicklimepk",
+    "name": "Quicklime in Kiln",
+    "kind": "Mod",
+    "modId": "quicklimepk",
+    "version": "1.1.3",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 10,
+        "translated": 10,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "realsmoke",
+    "name": "Real Smoke",
+    "kind": "Mod",
+    "modId": "realsmoke",
+    "version": "1.3.1",
+    "directory": 5,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 3,
+        "translated": 3,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "rebuildablebloomery",
+    "name": "Rebuildable Bloomery",
+    "kind": "Mod",
+    "modId": "rebuildablebloomery",
+    "version": "1.0.6",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 4,
+        "translated": 4,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "respawninfo",
+    "name": "RespawnInfo",
+    "kind": "Mod",
+    "modId": "rpcommand",
+    "version": "2.0.6",
+    "directory": 8,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 8,
+        "translated": 1,
+        "percent": 12.5,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "rottingstorage",
+    "name": "Rotting Storage",
+    "kind": "Mod",
+    "modId": "rottingstorage",
+    "version": "1.0.2",
+    "directory": 1,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 7,
+        "translated": 7,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "shearlib",
+    "name": "ShearLib",
+    "kind": "Mod",
+    "modId": "shearlib",
+    "version": "1.3.0",
+    "directory": 5,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 15,
+        "translated": 15,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "simplemapmarkers",
+    "name": "Simple Map Markers",
+    "kind": "Mod",
+    "modId": "simplemapicons",
+    "version": "3.0.0",
+    "directory": 3,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 14,
+        "translated": 14,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "slowtox",
+    "name": "SlowTox",
+    "kind": "Mod",
+    "modId": "slowtox",
+    "version": "5.1.0",
+    "directory": 5,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 23,
+        "translated": 22,
+        "percent": 95.6,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "smithingplus",
+    "name": "Smithing Plus",
+    "kind": "Mod",
+    "modId": "smithingplus",
+    "version": "1.8.4",
+    "directory": 24,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 109,
+        "translated": 109,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "spinningwheel",
+    "name": "Immersive Fibercraft",
+    "kind": "Mod",
+    "modId": "spinningwheel",
+    "version": "1.2.14",
+    "directory": 14,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 267,
+        "translated": 262,
+        "percent": 98.1,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "tailorsdelight",
+    "name": "Tailor's Delight",
+    "kind": "Mod",
+    "modId": "tailorsdelight",
+    "version": "2.2.2",
+    "directory": 25,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 389,
+        "translated": 389,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "togglemousecontrol",
+    "name": "Toggle Mouse Control",
+    "kind": "Mod",
+    "modId": "togglemousecontrol",
+    "version": "1.3.0",
+    "directory": 2,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 2,
+        "translated": 2,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "toolsmith",
+    "name": "Toolsmith",
+    "kind": "Mod",
+    "modId": "toolsmith",
+    "version": "1.2.19",
+    "directory": 13,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 104,
+        "translated": 104,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "waysearchpoint",
+    "name": "WaySearchPoint",
+    "kind": "Mod",
+    "modId": "waysearchpoint",
+    "version": "1.0.5",
+    "directory": 1,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 5,
+        "translated": 5,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "wearandtear",
+    "name": "Wear And Tear",
+    "kind": "Mod",
+    "modId": "wearandtear",
+    "version": "1.6.1",
+    "directory": 9,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 79,
+        "translated": 58,
+        "percent": 73.4,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "wool",
+    "name": "Wool \uD83D\uDE75 More",
+    "kind": "Mod",
+    "modId": "wool",
+    "version": "1.9.6",
+    "directory": 21,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 204,
+        "translated": 194,
+        "percent": 95,
+        "included": true
+      }
+    ]
+  },
+  {
+    "slug": "xinvtweaks",
+    "name": "Xandus Inventory Tweaks",
+    "kind": "Mod",
+    "modId": "xinvtweaks",
+    "version": "1.8.1",
+    "directory": 2,
+    "languages": [
+      {
+        "language": "pl",
+        "total": 12,
+        "translated": 12,
+        "percent": 100,
+        "included": true
+      }
+    ]
+  }
+]

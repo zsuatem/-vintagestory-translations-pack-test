@@ -1,0 +1,37 @@
+{
+  "project": "palisadescontinued",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/palisademod/lang/en.json",
+          "sha256": "5bfaa4beba4dc5da7a1f9ebae33c80ef379a1782d8487b0af87494aa01bdfe85"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-19T21:08:42Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

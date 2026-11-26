@@ -1,0 +1,17 @@
+{
+	"shearlib:shearable": "<font color=\"tan\">Można ostrzyc, uzyskasz {0} jednostek runa.</font>",
+	"shearlib:shearablefull": "<font color=\"lightgreen\">Można ostrzyc, uzyskasz {0} jednostek runa.</font>",
+	"shearlib:insufficientgen": "<font color=\"tomato\">Zbyt dzikie, by je ostrzyc, musi być co najmniej z {0} pokolenia.</font>",
+	"shearlib:hoursuntilshearable": "<font color=\"orange\">Runo jest zbyt krótkie, za {0} godzin będzie gotowe do strzyżenia.</font>",
+	"shearlib:daysuntilshearable": "<font color=\"orange\">Runo jest zbyt krótkie, za {0} dni będzie gotowe do strzyżenia.</font>",
+	"shearlib:daysmaxwool": "Potrzeba {0} dni, aby runo w pełni odrosło do {1} jednostek.",
+	"shearlib:hoursmaxwool": "Potrzeba {0} godz., aby runo w pełni odrosło do {1} jednostek.",
+	"shearlib:dayswaitmaxwool": "Poczekaj jeszcze {0} dni, aby zebrać pełne {1} jednostek runa.",
+	"shearlib:hourswaitmaxwool": "Poczekaj jeszcze {0} godz., aby zebrać pełne {1} jednostek runa.",
+	"shearlib:shearsbonus": "Użycie nożyc zamiast noża zapewnia <font color=\"yellow\">+{0} dodatkowych jednostek runa</font>.",
+	"shearlib:animaltoostressedclient": "Zwierzę jest zbyt zestresowane i nie można go teraz ostrzyc.",
+	"shearlib:animaltoowildclient": "Zwierzę jest zbyt dzikie i nie pozwala się ostrzyc, musi być co najmniej z {0} pokolenia.",
+	"shearlib:animalinsufficientwoolclient": "Zwierzę nie ma jeszcze wystarczająco odrośniętego runa, aby można było je ostrzyc. Potrzebne jest co najmniej {0} jednostek, aby możliwe było strzyżenie.",
+	"shearlib:dropnotfound": "ShearLib: Nie można znaleźć '{0}', aby upuścić podczas strzyżenia.",
+	"shearlib:dropsecondnotfound": "ShearLib: Nie można znaleźć '{0}', aby upuścić jako drugi przedmiot podczas strzyżenia."
+}

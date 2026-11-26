@@ -1,0 +1,990 @@
+[
+  {
+    "slug": "aculinaryartillery",
+    "name": "A Culinary Artillery",
+    "kind": "Mod",
+    "modId": "aculinaryartillery",
+    "formerModIds": [],
+    "assetId": "4151"
+  },
+  {
+    "slug": "ageofflax",
+    "name": "Age of Flax",
+    "kind": "Mod",
+    "modId": "ageofflax",
+    "formerModIds": [],
+    "assetId": "33768"
+  },
+  {
+    "slug": "allclasses",
+    "name": "All Classes",
+    "kind": "Mod",
+    "modId": "allclasses",
+    "formerModIds": [
+      "Allclasses"
+    ],
+    "assetId": "15518"
+  },
+  {
+    "slug": "ancientarmory",
+    "name": "Ancient Armory",
+    "kind": "Mod",
+    "modId": "ancientarmory",
+    "formerModIds": [],
+    "assetId": "11246"
+  },
+  {
+    "slug": "apanserbjornstory",
+    "name": "A Panserbjørn Story",
+    "kind": "Mod",
+    "modId": "apanserbjornstory",
+    "formerModIds": [],
+    "assetId": "10288"
+  },
+  {
+    "slug": "apelanterns",
+    "name": "More Lanterns",
+    "kind": "Mod",
+    "modId": "apelanterns",
+    "formerModIds": [],
+    "assetId": "14471"
+  },
+  {
+    "slug": "armory",
+    "name": "Combat Overhaul Armory",
+    "kind": "Mod",
+    "modId": "armory",
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "arrowbarrels",
+    "name": "Arrow Barrels",
+    "kind": "Mod",
+    "modId": "arrowbarrels",
+    "formerModIds": [],
+    "assetId": "28197"
+  },
+  {
+    "slug": "attributerenderinglibrary",
+    "name": "Attribute Rendering Library",
+    "kind": "Mod",
+    "modId": "attributerenderinglibrary",
+    "formerModIds": [],
+    "assetId": "26831"
+  },
+  {
+    "slug": "atwatersedge",
+    "name": "At Waters Edge",
+    "kind": "Mod",
+    "modId": "atwatersedge",
+    "formerModIds": [],
+    "assetId": "4593"
+  },
+  {
+    "slug": "automapmarkers",
+    "name": "Auto Map Markers",
+    "kind": "Mod",
+    "modId": "egocaribautomapmarkers",
+    "formerModIds": [],
+    "assetId": "797"
+  },
+  {
+    "slug": "axleinblocks",
+    "name": "Axle in blocks",
+    "kind": "Mod",
+    "modId": "axleinblocks",
+    "formerModIds": [],
+    "assetId": "1809"
+  },
+  {
+    "slug": "bauxitealuminum",
+    "name": "Aluminum From Bauxite",
+    "kind": "Mod",
+    "modId": "bauxitealuminum",
+    "formerModIds": [],
+    "assetId": "27432"
+  },
+  {
+    "slug": "bookbinders",
+    "name": "Bookbinders",
+    "kind": "Mod",
+    "modId": "bookbinders",
+    "formerModIds": [],
+    "assetId": "13898"
+  },
+  {
+    "slug": "bradyladders",
+    "name": "Improved Ladders",
+    "kind": "Mod",
+    "modId": "bradyladder",
+    "formerModIds": [],
+    "assetId": "16048"
+  },
+  {
+    "slug": "brainfreeze",
+    "name": "Brain Freeze",
+    "kind": "Mod",
+    "modId": "brainfreeze",
+    "formerModIds": [],
+    "assetId": "17150"
+  },
+  {
+    "slug": "braziers",
+    "name": "Braziers",
+    "kind": "Mod",
+    "modId": "hqzlights",
+    "formerModIds": [],
+    "assetId": "371"
+  },
+  {
+    "slug": "brickmold",
+    "name": "Brick and Shingles Mold",
+    "kind": "Mod",
+    "modId": "brickmold",
+    "formerModIds": [],
+    "assetId": "15935"
+  },
+  {
+    "slug": "bulkmoldsmod",
+    "name": "Bulk Molds",
+    "kind": "Mod",
+    "modId": "bulkmoldsmod",
+    "formerModIds": [],
+    "assetId": "38101"
+  },
+  {
+    "slug": "butchering",
+    "name": "Butchering",
+    "kind": "Mod",
+    "modId": "butchering",
+    "formerModIds": [],
+    "assetId": "7966"
+  },
+  {
+    "slug": "canjewelry",
+    "name": "C&N Jewelry",
+    "kind": "Mod",
+    "modId": "canjewelry",
+    "formerModIds": [],
+    "assetId": "5539"
+  },
+  {
+    "slug": "capes",
+    "name": "Heraldry : Capes",
+    "kind": "Mod",
+    "modId": "capes",
+    "formerModIds": [],
+    "assetId": "28940"
+  },
+  {
+    "slug": "cartwrightscaravan",
+    "name": "Cartwright´s Caravan",
+    "kind": "Mod",
+    "modId": "cartwrightscaravan",
+    "formerModIds": [],
+    "assetId": "20899"
+  },
+  {
+    "slug": "cats",
+    "name": "Cats",
+    "kind": "Mod",
+    "modId": "cats",
+    "formerModIds": [],
+    "assetId": "1622"
+  },
+  {
+    "slug": "clothiersheirlooms",
+    "name": "Clothier's Heirlooms",
+    "kind": "Mod",
+    "modId": "clothierheirloomsmod",
+    "formerModIds": [],
+    "assetId": "35308"
+  },
+  {
+    "slug": "combatoverhaul",
+    "name": "Combat Overhaul",
+    "kind": "Mod",
+    "modId": "combatoverhaul",
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "configlib",
+    "name": "Config lib",
+    "kind": "Mod",
+    "modId": "configlib",
+    "formerModIds": [],
+    "assetId": "9551"
+  },
+  {
+    "slug": "craftablecartographyfork",
+    "name": "Craftable Cartography Fork",
+    "kind": "Mod",
+    "modId": "craftablecartographyfork",
+    "formerModIds": [
+      "CraftableCartography_fork"
+    ],
+    "assetId": "20177"
+  },
+  {
+    "slug": "deepveinasbestos",
+    "name": "Deepvein: Asbestos",
+    "kind": "Mod",
+    "modId": "deepveinasbestos",
+    "formerModIds": [],
+    "assetId": "27244"
+  },
+  {
+    "slug": "destroyeverthing",
+    "name": "Some Disassembly Required (WIP)",
+    "kind": "Mod",
+    "modId": "somedisassemblyrequired",
+    "formerModIds": [],
+    "assetId": "22104"
+  },
+  {
+    "slug": "detailedanimals",
+    "name": "Truth and Beauty: Detailed Animals",
+    "kind": "Mod",
+    "modId": "detailedanimals",
+    "formerModIds": [],
+    "assetId": "14707"
+  },
+  {
+    "slug": "dressmakers",
+    "name": "Dressmakers",
+    "kind": "Mod",
+    "modId": "dressmakers",
+    "formerModIds": [],
+    "assetId": "12621"
+  },
+  {
+    "slug": "em",
+    "name": "Expanded Matter",
+    "kind": "Mod",
+    "modId": "em",
+    "formerModIds": [],
+    "assetId": "2086"
+  },
+  {
+    "slug": "enhancedhandbook",
+    "name": "Enhanced Handbook",
+    "kind": "Mod",
+    "modId": "enhancedhandbook",
+    "formerModIds": [],
+    "assetId": "31745"
+  },
+  {
+    "slug": "expandedfoods",
+    "name": "Expanded Foods: Core",
+    "kind": "Mod",
+    "modId": "expandedfoods",
+    "formerModIds": [],
+    "assetId": "28"
+  },
+  {
+    "slug": "expandedstomach",
+    "name": "Expanded Stomach",
+    "kind": "Mod",
+    "modId": "expandedstomach",
+    "formerModIds": [],
+    "assetId": "27056"
+  },
+  {
+    "slug": "explosives",
+    "name": "Explosives",
+    "kind": "Mod",
+    "modId": "explosive",
+    "formerModIds": [],
+    "assetId": "13739"
+  },
+  {
+    "slug": "farseer",
+    "name": "Farseer",
+    "kind": "Mod",
+    "modId": "farseer",
+    "formerModIds": [],
+    "assetId": "22371"
+  },
+  {
+    "slug": "feverstonehorses",
+    "name": "Feverstone's Horses",
+    "kind": "Mod",
+    "modId": "feverstonehorses",
+    "formerModIds": [],
+    "assetId": "2395"
+  },
+  {
+    "slug": "fieldsofsalt",
+    "name": "Fields of Salt",
+    "kind": "Mod",
+    "modId": "fieldsofsalt",
+    "formerModIds": [],
+    "assetId": "5633"
+  },
+  {
+    "slug": "firestarters",
+    "name": "Salty´s Firestarters",
+    "kind": "Mod",
+    "modId": "firestarters",
+    "formerModIds": [],
+    "assetId": "17112"
+  },
+  {
+    "slug": "foodshelves",
+    "name": "Food Shelves",
+    "kind": "Mod",
+    "modId": "foodshelves",
+    "formerModIds": [],
+    "assetId": "13865"
+  },
+  {
+    "slug": "fox",
+    "name": "Fox Taming",
+    "kind": "Mod",
+    "modId": "foxtaming",
+    "formerModIds": [],
+    "assetId": "3215"
+  },
+  {
+    "slug": "fromgoldencombs",
+    "name": "From Golden Combs",
+    "kind": "Mod",
+    "modId": "fromgoldencombs",
+    "formerModIds": [],
+    "assetId": "1373"
+  },
+  {
+    "slug": "fueledwearablelights",
+    "name": "Fueled Wearable Lights",
+    "kind": "Mod",
+    "modId": "fueledwearablelights",
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "genelib",
+    "name": "Genelib",
+    "kind": "Mod",
+    "modId": "genelib",
+    "formerModIds": [],
+    "assetId": "24171"
+  },
+  {
+    "slug": "geologyaddons",
+    "name": "Geology Additions",
+    "kind": "Mod",
+    "modId": "geoaddons",
+    "formerModIds": [],
+    "assetId": "8054"
+  },
+  {
+    "slug": "gourmand",
+    "name": "Gourmand",
+    "kind": "Mod",
+    "modId": "gourmand",
+    "formerModIds": [],
+    "assetId": "14390"
+  },
+  {
+    "slug": "harepet",
+    "name": "Pet Hare",
+    "kind": "Mod",
+    "modId": "harepet",
+    "formerModIds": [],
+    "assetId": "21182"
+  },
+  {
+    "slug": "heraldry",
+    "name": "Heraldry : Core",
+    "kind": "Mod",
+    "modId": "heraldry",
+    "formerModIds": [],
+    "assetId": "29070"
+  },
+  {
+    "slug": "heraldrybanners",
+    "name": "Heraldry : Banners",
+    "kind": "Mod",
+    "modId": "heraldrybanners",
+    "formerModIds": [],
+    "assetId": "30742"
+  },
+  {
+    "slug": "herbarium",
+    "name": "Herbarium",
+    "kind": "Mod",
+    "modId": "herbarium",
+    "formerModIds": [],
+    "assetId": "8496"
+  },
+  {
+    "slug": "hydrateordiedrate",
+    "name": "Hydrate or Diedrate",
+    "kind": "Mod",
+    "modId": "hydrateordiedrate",
+    "formerModIds": [],
+    "assetId": "13245"
+  },
+  {
+    "slug": "imgui",
+    "name": "ImGui",
+    "kind": "Mod",
+    "modId": "vsimgui",
+    "formerModIds": [],
+    "assetId": "9329"
+  },
+  {
+    "slug": "immersiverope",
+    "name": "Immersive Rope Crafting",
+    "kind": "Mod",
+    "modId": "immersiverope",
+    "formerModIds": [
+      "manualrope"
+    ],
+    "assetId": "29549"
+  },
+  {
+    "slug": "improvedhandbookrecipes",
+    "name": "Improved Handbook Recipes",
+    "kind": "Mod",
+    "modId": "improvedhandbookrecipes",
+    "formerModIds": [],
+    "assetId": "14885"
+  },
+  {
+    "slug": "indappledgroves",
+    "name": "In Dappled Groves",
+    "kind": "Mod",
+    "modId": "indappledgroves",
+    "formerModIds": [],
+    "assetId": "4353"
+  },
+  {
+    "slug": "jackscomposting",
+    "name": "Jack's Composting",
+    "kind": "Mod",
+    "modId": "jackscomposting",
+    "formerModIds": [],
+    "assetId": "15250"
+  },
+  {
+    "slug": "japanesearchitecture",
+    "name": "Japanese Architecture",
+    "kind": "Mod",
+    "modId": "japanesearchitecture",
+    "formerModIds": [],
+    "assetId": "23865"
+  },
+  {
+    "slug": "jaunt",
+    "name": "Jaunt: Entity Movement System",
+    "kind": "Mod",
+    "modId": "jaunt",
+    "formerModIds": [],
+    "assetId": "25170"
+  },
+  {
+    "slug": "jsonpatcheslib",
+    "name": "JSON Patches lib",
+    "kind": "Mod",
+    "modId": "jsonpatcheslib",
+    "formerModIds": [],
+    "assetId": "41772"
+  },
+  {
+    "slug": "materialneeds",
+    "name": "Material Needs",
+    "kind": "Mod",
+    "modId": "materialneeds",
+    "formerModIds": [
+      "morecolors"
+    ],
+    "assetId": "32360"
+  },
+  {
+    "slug": "materialneedsflowers",
+    "name": "Material Needs: Flowers",
+    "kind": "Mod",
+    "modId": "mnflowers",
+    "formerModIds": [],
+    "assetId": "37673"
+  },
+  {
+    "slug": "materialneedsgeology",
+    "name": "Material Needs: Geology",
+    "kind": "Mod",
+    "modId": "mngeology",
+    "formerModIds": [],
+    "assetId": "37407"
+  },
+  {
+    "slug": "mechanicalwoodsplitter",
+    "name": "Helve Axe addon for In Dappled Groves",
+    "kind": "Mod",
+    "modId": "mechanicalwoodsplitter",
+    "formerModIds": [],
+    "assetId": "15878"
+  },
+  {
+    "slug": "metaltongs",
+    "name": "Metal Tongs [OBSOLETE]",
+    "kind": "Mod",
+    "modId": "metaltongs",
+    "formerModIds": [],
+    "assetId": "6516"
+  },
+  {
+    "slug": "millwright",
+    "name": "Millwright",
+    "kind": "Mod",
+    "modId": "millwright",
+    "formerModIds": [],
+    "assetId": "7016"
+  },
+  {
+    "slug": "mycodiversity",
+    "name": "Mycodiversity",
+    "kind": "Mod",
+    "modId": "mycodiversity",
+    "formerModIds": [],
+    "assetId": "12066"
+  },
+  {
+    "slug": "nbcartographer",
+    "name": "Cartographer",
+    "kind": "Mod",
+    "modId": "nbcartographer",
+    "formerModIds": [],
+    "assetId": "10012"
+  },
+  {
+    "slug": "olla",
+    "name": "Olla",
+    "kind": "Mod",
+    "modId": "olla",
+    "formerModIds": [],
+    "assetId": "34157"
+  },
+  {
+    "slug": "overhaullib",
+    "name": "Overhaul lib",
+    "kind": "Mod",
+    "modId": "overhaullib",
+    "formerModIds": [],
+    "assetId": "22381"
+  },
+  {
+    "slug": "packyourshovel",
+    "name": "Pack Your Shovel",
+    "kind": "Mod",
+    "modId": "packyourshovel",
+    "formerModIds": [],
+    "assetId": "26593"
+  },
+  {
+    "slug": "palisadescontinued",
+    "name": "Palisades Continued",
+    "kind": "Mod",
+    "modId": "palisademod2",
+    "formerModIds": [],
+    "assetId": "30776"
+  },
+  {
+    "slug": "petai",
+    "name": "Pet AI",
+    "kind": "Mod",
+    "modId": "petai",
+    "formerModIds": [],
+    "assetId": "1618"
+  },
+  {
+    "slug": "playerlistrevived",
+    "name": "Playerlist Revived",
+    "kind": "Mod",
+    "modId": "playerlistrevived",
+    "formerModIds": [],
+    "assetId": "38228"
+  },
+  {
+    "slug": "postsandbeams",
+    "name": "Posts and Beams",
+    "kind": "Mod",
+    "modId": "postsandbeams",
+    "formerModIds": [],
+    "assetId": "5018"
+  },
+  {
+    "slug": "primitivesurvival",
+    "name": "Primitive Survival",
+    "kind": "Mod",
+    "modId": "primitivesurvival",
+    "formerModIds": [],
+    "assetId": "1238"
+  },
+  {
+    "slug": "purposefulstorage",
+    "name": "Purposeful Storage",
+    "kind": "Mod",
+    "modId": "purposefulstorage",
+    "formerModIds": [],
+    "assetId": "25347"
+  },
+  {
+    "slug": "quicklimepk",
+    "name": "Quicklime in Kiln",
+    "kind": "Mod",
+    "modId": "quicklimepk",
+    "formerModIds": [],
+    "assetId": "5380"
+  },
+  {
+    "slug": "quiversandsheaths",
+    "name": "Quivers And Sheaths",
+    "kind": "Mod",
+    "modId": "quiversandsheaths",
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "realgrapes",
+    "name": "Real Grapes",
+    "kind": "Mod",
+    "modId": "apegrapes",
+    "formerModIds": [],
+    "assetId": "15276"
+  },
+  {
+    "slug": "realsmoke",
+    "name": "Real Smoke",
+    "kind": "Mod",
+    "modId": "realsmoke",
+    "formerModIds": [],
+    "assetId": "27288"
+  },
+  {
+    "slug": "rebuildablebloomery",
+    "name": "Rebuildable Bloomery",
+    "kind": "Mod",
+    "modId": "rebuildablebloomery",
+    "formerModIds": [],
+    "assetId": "28386"
+  },
+  {
+    "slug": "respawninfo",
+    "name": "RespawnInfo",
+    "kind": "Mod",
+    "modId": "rpcommand",
+    "formerModIds": [],
+    "assetId": "7168"
+  },
+  {
+    "slug": "rottingstorage",
+    "name": "Rotting Storage",
+    "kind": "Mod",
+    "modId": "rottingstorage",
+    "formerModIds": [],
+    "assetId": "29647"
+  },
+  {
+    "slug": "seasonalbreeding",
+    "name": "Truth and Beauty: Seasonal Animal Breeding",
+    "kind": "Mod",
+    "modId": "seasonalbreeding",
+    "formerModIds": [],
+    "assetId": "33661"
+  },
+  {
+    "slug": "shearlib",
+    "name": "ShearLib",
+    "kind": "Mod",
+    "modId": "shearlib",
+    "formerModIds": [],
+    "assetId": "14656"
+  },
+  {
+    "slug": "simplemapmarkers",
+    "name": "Simple Map Markers",
+    "kind": "Mod",
+    "modId": "simplemapicons",
+    "formerModIds": [],
+    "assetId": "29327"
+  },
+  {
+    "slug": "slowtox",
+    "name": "SlowTox",
+    "kind": "Mod",
+    "modId": "slowtox",
+    "formerModIds": [],
+    "assetId": "26245"
+  },
+  {
+    "slug": "smithingplus",
+    "name": "Smithing Plus",
+    "kind": "Mod",
+    "modId": "smithingplus",
+    "formerModIds": [],
+    "assetId": "15312"
+  },
+  {
+    "slug": "snowshoes",
+    "name": "Snowshoes",
+    "kind": "Mod",
+    "modId": "snowshoes",
+    "formerModIds": [],
+    "assetId": "25362"
+  },
+  {
+    "slug": "spinningwheel",
+    "name": "Immersive Fibercraft",
+    "kind": "Mod",
+    "modId": "spinningwheel",
+    "formerModIds": [
+      "hpspinningwheel"
+    ],
+    "assetId": "34327"
+  },
+  {
+    "slug": "statushudcont",
+    "name": "Status Hud Continued",
+    "kind": "Mod",
+    "modId": "statushudcont",
+    "formerModIds": [],
+    "assetId": "9817"
+  },
+  {
+    "slug": "stonebakeoven",
+    "name": "Stone Bake Oven",
+    "kind": "Mod",
+    "modId": "stonebakeoven",
+    "formerModIds": [],
+    "assetId": "6038"
+  },
+  {
+    "slug": "stonequarry",
+    "name": "Stone Quarry",
+    "kind": "Mod",
+    "modId": "stonequarry",
+    "formerModIds": [],
+    "assetId": "1592"
+  },
+  {
+    "slug": "tailorsdelight",
+    "name": "Tailor's Delight",
+    "kind": "Mod",
+    "modId": "tailorsdelight",
+    "formerModIds": [],
+    "assetId": "8600"
+  },
+  {
+    "slug": "tameablelocusts",
+    "name": "Locust Taming",
+    "kind": "Mod",
+    "modId": "tameablelocusts",
+    "formerModIds": [],
+    "assetId": "15349"
+  },
+  {
+    "slug": "testdata-domykanie",
+    "name": "TESTDATA Domykanie",
+    "kind": "Mod",
+    "modId": "testdatadomykanie",
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "testdata-r2-zrodla",
+    "name": "TESTDATA r2 zrodla",
+    "kind": "Mod",
+    "modId": "testdatar2zrodla",
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "testdata-reczny",
+    "name": "TESTDATA Ręczny mod (edytowany)",
+    "kind": "Mod",
+    "modId": "testdatareczny2",
+    "formerModIds": [
+      "testdatareczny"
+    ],
+    "assetId": null
+  },
+  {
+    "slug": "togglemousecontrol",
+    "name": "Toggle Mouse Control",
+    "kind": "Mod",
+    "modId": "togglemousecontrol",
+    "formerModIds": [],
+    "assetId": "22330"
+  },
+  {
+    "slug": "toolsmith",
+    "name": "Toolsmith",
+    "kind": "Mod",
+    "modId": "toolsmith",
+    "formerModIds": [],
+    "assetId": "22096"
+  },
+  {
+    "slug": "vanillapanestorage",
+    "name": "Vanilla Pane Storage",
+    "kind": "Mod",
+    "modId": "vanillapanestorage",
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "vigor",
+    "name": "Vigor",
+    "kind": "Mod",
+    "modId": "vigor",
+    "formerModIds": [],
+    "assetId": "26142"
+  },
+  {
+    "slug": "vintage-story",
+    "name": "Vintage Story",
+    "kind": "Game",
+    "modId": null,
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "visorhelmets",
+    "name": "Visored Helmets",
+    "kind": "Mod",
+    "modId": "visorhelmets",
+    "formerModIds": [],
+    "assetId": "25742"
+  },
+  {
+    "slug": "vsairshipmod",
+    "name": "VS AIRSHIP MOD",
+    "kind": "Mod",
+    "modId": "vsairshipmod",
+    "formerModIds": [],
+    "assetId": "19992"
+  },
+  {
+    "slug": "vsroofing",
+    "name": "VS Roofing Mod",
+    "kind": "Mod",
+    "modId": "vsroofing",
+    "formerModIds": [],
+    "assetId": "30143"
+  },
+  {
+    "slug": "walkingstick",
+    "name": "Adventurer's Walking Stick",
+    "kind": "Mod",
+    "modId": "walkingstick",
+    "formerModIds": [],
+    "assetId": "34545"
+  },
+  {
+    "slug": "waysearchpoint",
+    "name": "WaySearchPoint",
+    "kind": "Mod",
+    "modId": "waysearchpoint",
+    "formerModIds": [],
+    "assetId": "25710"
+  },
+  {
+    "slug": "wearandtear",
+    "name": "Wear And Tear",
+    "kind": "Mod",
+    "modId": "wearandtear",
+    "formerModIds": [],
+    "assetId": "16026"
+  },
+  {
+    "slug": "wepatch",
+    "name": "Workbench Expansion Patch",
+    "kind": "Mod",
+    "modId": "workbenchexpansionpatch",
+    "formerModIds": [],
+    "assetId": "18548"
+  },
+  {
+    "slug": "wildcraftfruit",
+    "name": "Wildcraft: Fruits and Nuts",
+    "kind": "Mod",
+    "modId": "wildcraftfruit",
+    "formerModIds": [],
+    "assetId": "8515"
+  },
+  {
+    "slug": "wildcraftherb",
+    "name": "Wildcraft: Herbs and Spices",
+    "kind": "Mod",
+    "modId": "wildcraftherb",
+    "formerModIds": [],
+    "assetId": "10655"
+  },
+  {
+    "slug": "wildcrafttree",
+    "name": "Wildcraft: Trees and Shrubs",
+    "kind": "Mod",
+    "modId": "wildcrafttree",
+    "formerModIds": [],
+    "assetId": "9909"
+  },
+  {
+    "slug": "windchimes",
+    "name": "Wind Chimes",
+    "kind": "Mod",
+    "modId": "windchimes",
+    "formerModIds": [],
+    "assetId": "24373"
+  },
+  {
+    "slug": "windowstorage",
+    "name": "Window Storage",
+    "kind": "Mod",
+    "modId": "windowstorage",
+    "formerModIds": [],
+    "assetId": null
+  },
+  {
+    "slug": "wolftaming",
+    "name": "Wolf Taming",
+    "kind": "Mod",
+    "modId": "wolftaming",
+    "formerModIds": [],
+    "assetId": "1520"
+  },
+  {
+    "slug": "woodlathe",
+    "name": "Wood Lathe",
+    "kind": "Mod",
+    "modId": "lathemod",
+    "formerModIds": [],
+    "assetId": "29116"
+  },
+  {
+    "slug": "wool",
+    "name": "Wool \uD83D\uDE75 More",
+    "kind": "Mod",
+    "modId": "wool",
+    "formerModIds": [],
+    "assetId": "14220"
+  },
+  {
+    "slug": "wwaymarkers",
+    "name": "Wilderlands Waymarkers",
+    "kind": "Mod",
+    "modId": "wwaymarkers",
+    "formerModIds": [],
+    "assetId": "19736"
+  },
+  {
+    "slug": "xinvtweaks",
+    "name": "Xandus Inventory Tweaks",
+    "kind": "Mod",
+    "modId": "xinvtweaks",
+    "formerModIds": [],
+    "assetId": "367"
+  }
+]

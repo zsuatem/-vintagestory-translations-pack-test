@@ -1,0 +1,543 @@
+{
+  "project": "japanesearchitecture",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.8.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "aeeac4e37cdd8a938645529d93f8679f5accec881da14cac32b70d91a575ed5e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.0",
+          "version": "0.8.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-10T02:28:49Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "0.8.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "9ac13dbb7d73da54c9898a05d4dec88d8661efa16ac2e655ecc618e657bf41f0"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.1",
+          "version": "0.8.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-10T03:24:12Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.8.2",
+          "version": "0.8.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-10T14:33:56Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.8.3",
+          "version": "0.8.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-10T14:47:26Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "0.8.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "0046e5aeb3afa4ca1491b701445a99cf981d70442a72f7cc35091f230acd1a3c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.4",
+          "version": "0.8.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-14T01:54:47Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "0.8.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "6ce29061747f6e12cb70136a72e7eb680115cadc2f5974aec217c1241512fcfc"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.5",
+          "version": "0.8.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-18T17:11:38Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "0.8.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "4192e43268873964d1a739c977271120147769ce4a2d3764b99f69ce7740f0a0"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.6",
+          "version": "0.8.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-21T08:53:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "0.8.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "91f2917639259d10c458137c7f08849253019b36d9e1b9bade084583e0be96a6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.7",
+          "version": "0.8.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-21T10:37:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "0.8.8",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "3245d27860a5d39ae891ea6af2029bab7b35de591143c9acd23199479ec09e01"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.8",
+          "version": "0.8.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-30T05:05:43Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "0.8.9",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "68b56bd2abcdac025c5c0d1232e6ebeebc5fa83e30ae9f8c563a431e226f74f3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.9",
+          "version": "0.8.9",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-30T15:20:36Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "0.9.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "5d064c5219a5c05d22293b68cc76be58368373c7c5c57dacc162ada2bd9194f6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.0",
+          "version": "0.9.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-31T01:24:14Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "exportedFrom": "0.9.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "6ab142100b58878eb28792ffa76708997cbb2dc90f6a72ec036c7431b72f800c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.1",
+          "version": "0.9.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-07T14:32:43Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.9.2",
+          "version": "0.9.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-09T00:56:48Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            },
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "exportedFrom": "0.9.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "dfd015677e46c8ef440bca01e990656c5170e0915f917ffcceb539af32204820"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.3",
+          "version": "0.9.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-17T13:10:18Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            },
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.9.4",
+          "version": "0.9.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-07-07T21:15:26Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            },
+            {
+              "from": "1.20.12",
+              "to": null
+            },
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.9.5",
+          "version": "0.9.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-01-19T00:52:45Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.9.6",
+          "version": "0.9.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-09T06:36:46Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "exportedFrom": "0.9.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/japanesearchitecture/lang/en.json",
+          "sha256": "6819aacfbe3e1a024e3af9035552fb7466b240d1b48991c8912c8203085ce4e0"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.7",
+          "version": "0.9.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-21T14:00:33Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

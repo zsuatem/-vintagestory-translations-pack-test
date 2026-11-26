@@ -1,0 +1,250 @@
+{
+  "project": "mycodiversity",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/mycodiversity/lang/en.json",
+          "sha256": "9a28fb8ded8a1075f662f7720908867fc13de363f426f3e12d1edfb17df666df"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-04-21T11:43:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-04-21T21:04:28Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-04-25T01:24:34Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.0.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/mycodiversity/lang/en.json",
+          "sha256": "d27bc111000a030a6d7e418010af7fa8bb5d456bf7d475ef231b71d47acbf287"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.3",
+          "version": "1.0.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-02T21:10:25Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.4",
+          "version": "1.0.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-02T21:47:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.5",
+          "version": "1.0.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-29T02:08:39Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.0.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/mycodiversity/lang/en.json",
+          "sha256": "38c0e6de813861e22049a67ba6a0262e24383c3e1f1905ea1259111bd1c74d00"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.6",
+          "version": "1.0.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-03-19T03:08:15Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.0.7",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/mycodiversity/lang/en.json",
+          "sha256": "21742a7e5a8aa6f61707d8de8041ddfb46d0267b696a97bd31d451ba1e5885e7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.7",
+          "version": "1.0.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-25T19:23:54Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.0.9",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/mycodiversity/lang/en.json",
+          "sha256": "d7134530d56da76dc8baad8057712fd2de261be944b068dbdf7528c3f8bdd50f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.8",
+          "version": "1.0.8",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-07-22T03:27:14Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.9",
+          "version": "1.0.9",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-10-31T01:14:14Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

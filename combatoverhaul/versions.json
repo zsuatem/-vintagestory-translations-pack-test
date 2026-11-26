@@ -1,0 +1,4457 @@
+{
+  "project": "combatoverhaul",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.0.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "ee527df6d9b402ab61f736d0b9bc405b01ca1314158f4ef40e0bbcd1bf510d8a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.4",
+          "version": "0.0.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "0.0.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "f030a600eebe2849b152298ec7e4a0d793e3ab544aed84cc28e083d7da5ad0f9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.5",
+          "version": "0.0.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "0.0.8",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "19412372e34d86af7190cd074024c9603facecc740061b087941442985ccbbb3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.6",
+          "version": "0.0.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.7",
+          "version": "0.0.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.8",
+          "version": "0.0.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "0.0.9",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "62db452ccdb3b377d19b3422c2e463ff3eb7d5081d5e18e47e5400a02ce9523c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.9",
+          "version": "0.0.9",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "0.0.15",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "c7598908314669807ffcd37d81480df557d12ddd8b293da3d0047f10d24aaa96"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.10",
+          "version": "0.0.10",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.11",
+          "version": "0.0.11",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.12",
+          "version": "0.0.12",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.13",
+          "version": "0.0.13",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.14",
+          "version": "0.0.14",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.15",
+          "version": "0.0.15",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "0.0.16",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "569e91418b9c2f2a74e10c26f6a6d42c3a4328ea573949c6f686633182c93f16"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.16",
+          "version": "0.0.16",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "0.0.19",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "9d7b23920fb99dee4830fa82c9c86556a0bf0c4110e85f247c9983ac2b55343d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.17",
+          "version": "0.0.17",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.19",
+          "version": "0.0.19",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "0.0.20",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "a185f33f768d3010d5d14e5cad226b429f8f0482d140e9c312391b5b5c22eb97"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.20",
+          "version": "0.0.20",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "0.0.21",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "db59ad2bd3523577e2218534695ebda5c8cf3703bd27448dd861498aeb2f17dc"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.21",
+          "version": "0.0.21",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "exportedFrom": "0.0.28",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "e62c7abeb06f7df51acc8902b42795e84391e12960eb4cc5907ddde154e4a6c0"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.22",
+          "version": "0.0.22",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.23",
+          "version": "0.0.23",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.24",
+          "version": "0.0.24",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.25",
+          "version": "0.0.25",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.26",
+          "version": "0.0.26",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.27",
+          "version": "0.0.27",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.28",
+          "version": "0.0.28",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "exportedFrom": "0.0.30",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "68d6254d131d56e3922c19b99a66a26ac2bcbb4e48e445491612e8bc515dc5a5"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.29",
+          "version": "0.0.29",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.30",
+          "version": "0.0.30",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "exportedFrom": "0.0.31",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "5d93b72adea4f3266a7dcd7dc439803465c5fe1c5db8a106832bc665ae4ed741"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.31",
+          "version": "0.0.31",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "exportedFrom": "0.0.38",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "81890f80f5a1c7eb23140aee9846fca6f7a4084b1f5f5dd81c8b3aae4ee572f7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.32",
+          "version": "0.0.32",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.33",
+          "version": "0.0.33",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.34",
+          "version": "0.0.34",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.35",
+          "version": "0.0.35",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.36",
+          "version": "0.0.36",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.37",
+          "version": "0.0.37",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.38",
+          "version": "0.0.38",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "exportedFrom": "0.0.43",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "9b4846c264110472744f87e5a384d5687b0c7b7f1531d405c1b95c094e9be6fb"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.40",
+          "version": "0.0.40",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.41",
+          "version": "0.0.41",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.42",
+          "version": "0.0.42",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.43",
+          "version": "0.0.43",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "exportedFrom": "0.0.45",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "a9697c55eaecc3bd582445be07d2592238096974a20c0ecfe09f578f40def7d7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.44",
+          "version": "0.0.44",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.45",
+          "version": "0.0.45",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "exportedFrom": "0.0.49",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "fdb93765a9be1fe4d7cc85b3859f89e27dbe7a8ebb9df88eae33e007f78609d1"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.46",
+          "version": "0.0.46",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.47",
+          "version": "0.0.47",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.48",
+          "version": "0.0.48",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.49",
+          "version": "0.0.49",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "exportedFrom": "0.0.53",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "db981df501235f0a082be1cdb0026a8483d5e74dc57560246fa471067375a53b"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.50",
+          "version": "0.0.50",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.51",
+          "version": "0.0.51",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.52",
+          "version": "0.0.52",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.53",
+          "version": "0.0.53",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "exportedFrom": "0.0.54",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "2a42534b1546b7d1da09df801361ee3e2362b128a86ed3c37a0f91a92d37db24"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.54",
+          "version": "0.0.54",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "exportedFrom": "0.0.59",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "124c4303f3c0d58e6e05d260b869bbba0a14d1960c38fc75a110cc1af0fbaf3e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.55",
+          "version": "0.0.55",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.57",
+          "version": "0.0.57",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.58",
+          "version": "0.0.58",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.59",
+          "version": "0.0.59",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "exportedFrom": "0.0.62",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "6135564462b1d1d6eb37d191a8da477153dde25a636dd626bd8612e22a4c1016"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.60",
+          "version": "0.0.60",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.61",
+          "version": "0.0.61",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.62",
+          "version": "0.0.62",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "exportedFrom": "0.0.66",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "33014136db22277ec25c2db3c86944151f3bf45058db457736127fac2467b7c8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.63",
+          "version": "0.0.63",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.65",
+          "version": "0.0.65",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.66",
+          "version": "0.0.66",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "exportedFrom": "0.0.72",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "7deb457057493a484c63f6d29449e732f392d84e187e460435fa64ff1b2069b8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.67",
+          "version": "0.0.67",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.68",
+          "version": "0.0.68",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.69",
+          "version": "0.0.69",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.70",
+          "version": "0.0.70",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.71",
+          "version": "0.0.71",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.72",
+          "version": "0.0.72",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "exportedFrom": "0.0.75",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "6a3a600ed7b1b872f378fc4e8badb0da1e6855daae0a9fada0440e7c24b90612"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.73",
+          "version": "0.0.73",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.74",
+          "version": "0.0.74",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.75",
+          "version": "0.0.75",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "exportedFrom": "0.0.80",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "f9d67dab157b32ccbd41cde11e8a87ea03a8d5b27b696f3e109e8558ef4202e2"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.77",
+          "version": "0.0.77",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.79",
+          "version": "0.0.79",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.80",
+          "version": "0.0.80",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "exportedFrom": "0.0.92",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "2327063cb47104dd473f96c0ddc721740a2b6137039359513671af980929087e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.81",
+          "version": "0.0.81",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.82",
+          "version": "0.0.82",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.83",
+          "version": "0.0.83",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.85",
+          "version": "0.0.85",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.86",
+          "version": "0.0.86",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.87",
+          "version": "0.0.87",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.88",
+          "version": "0.0.88",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.89",
+          "version": "0.0.89",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.90",
+          "version": "0.0.90",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.91",
+          "version": "0.0.91",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.92",
+          "version": "0.0.92",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "exportedFrom": "0.0.93",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "f0acbffabfd92512e5420c7f59221ba16ad71eba5d7b1794932e107b0ea9ada1"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.93",
+          "version": "0.0.93",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "exportedFrom": "0.0.94",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "f0878efe7558cf5062a11cef4aa5165dde8d60a8fafe8923f953c3f558dfcb3d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.94",
+          "version": "0.0.94",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "exportedFrom": "0.0.95",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "1e7c86882f54134ec76485e0a599bbdf226a09db5d7c73d941bd633071c10a1a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.95",
+          "version": "0.0.95",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "exportedFrom": "0.0.96",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "30ccc7d54f1a2585ea259eeedb8389c0705f14aadecd9e1092244a8ca0bd84ec"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.96",
+          "version": "0.0.96",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "exportedFrom": "0.0.97",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "e29a109e3ae1d5a1f41924471836764331ba2a1f7f7642732636e067199d54e6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.97",
+          "version": "0.0.97",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "exportedFrom": "0.0.98",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "494c1b33f3cf00f1f9ddbabbda39b9117941c3e7e66b8a9f9220234317dfef7b"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.98",
+          "version": "0.0.98",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "exportedFrom": "0.0.99",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "0b8ca5d79b4740c7d0c16fc28aa0de1b1e13db1adda2413121649a7663735f1e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.99",
+          "version": "0.0.99",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "exportedFrom": "0.0.107",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "0f821ce1b72a170e2f0db7fd0a0e658065b7a6737fe4c4fbc42be8740f7babe3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.100",
+          "version": "0.0.100",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.101",
+          "version": "0.0.101",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.102",
+          "version": "0.0.102",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.103",
+          "version": "0.0.103",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.104",
+          "version": "0.0.104",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.105",
+          "version": "0.0.105",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.106",
+          "version": "0.0.106",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.107",
+          "version": "0.0.107",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "exportedFrom": "0.0.110",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "c39c09d7453f6ddc9cea57e6fba3980b5549132d07ea4eff5d43f945436c9a63"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.108",
+          "version": "0.0.108",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.109",
+          "version": "0.0.109",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.110",
+          "version": "0.0.110",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "exportedFrom": "0.0.113",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "4a8b6f130dfe4fc622c11819d97fb313333ec428340e0e3f7b7e50a2f976721d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.111",
+          "version": "0.0.111",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.112",
+          "version": "0.0.112",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.113",
+          "version": "0.0.113",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "exportedFrom": "0.0.133",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "ee6d852e06bdc316416f54ea5e43818eef25abeb2a53a7718efdd1355cc17838"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.114",
+          "version": "0.0.114",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.115",
+          "version": "0.0.115",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.116",
+          "version": "0.0.116",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.117",
+          "version": "0.0.117",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.118",
+          "version": "0.0.118",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.119",
+          "version": "0.0.119",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.122",
+          "version": "0.0.122",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.123",
+          "version": "0.0.123",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.124",
+          "version": "0.0.124",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.125",
+          "version": "0.0.125",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.126",
+          "version": "0.0.126",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.127",
+          "version": "0.0.127",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.128",
+          "version": "0.0.128",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.131",
+          "version": "0.0.131",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.132",
+          "version": "0.0.132",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.133",
+          "version": "0.0.133",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "exportedFrom": "0.0.136",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "e1aa12558a30c44a779fe823afb82cd6928117c1ba3e1b06ef43812ba9a05071"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.134",
+          "version": "0.0.134",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.135",
+          "version": "0.0.135",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.136",
+          "version": "0.0.136",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "exportedFrom": "0.0.141",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "48781ffcc276315384f20a81a33ac5d921454be8866f7ce05ffc2d4f22cd9547"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.138",
+          "version": "0.0.138",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.139",
+          "version": "0.0.139",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.141",
+          "version": "0.0.141",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "exportedFrom": "0.1.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "b0167b28023dc421a04ac631766db720f51956fb103b00e84c7ff331103bc1d3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.1.0",
+          "version": "0.1.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.1",
+          "version": "0.1.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.2",
+          "version": "0.1.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.3",
+          "version": "0.1.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.4",
+          "version": "0.1.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.5",
+          "version": "0.1.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.6",
+          "version": "0.1.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "exportedFrom": "0.1.9",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "669169eec88a0e0484ebee7066dd31922a62311021da62ce725c690f6810db9d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.1.8",
+          "version": "0.1.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.9",
+          "version": "0.1.9",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "exportedFrom": "0.1.30",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "e35b78d5157173048d04bc9726445e695703e9141b961506495d80bd2bf9ee38"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.1.10",
+          "version": "0.1.10",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.11",
+          "version": "0.1.11",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.12",
+          "version": "0.1.12",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.14",
+          "version": "0.1.14",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.15",
+          "version": "0.1.15",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.16",
+          "version": "0.1.16",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.17",
+          "version": "0.1.17",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.19",
+          "version": "0.1.19",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.20",
+          "version": "0.1.20",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.22",
+          "version": "0.1.22",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.23",
+          "version": "0.1.23",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.24",
+          "version": "0.1.24",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.25",
+          "version": "0.1.25",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.26",
+          "version": "0.1.26",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.27",
+          "version": "0.1.27",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.28",
+          "version": "0.1.28",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.29",
+          "version": "0.1.29",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.1.30",
+          "version": "0.1.30",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "exportedFrom": "0.2.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "1db08d393abb314473ce08c87484c6abd3bf4689a94e1a669923bf5a7bf59fff"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.2.0",
+          "version": "0.2.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.1",
+          "version": "0.2.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.2",
+          "version": "0.2.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "exportedFrom": "0.2.12",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "710e740be2bcadb9d3fa19e2a2a1ac699c86c3f31b3cc9a4c82cb74027cb49b9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.2.3",
+          "version": "0.2.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.4",
+          "version": "0.2.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.5",
+          "version": "0.2.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.6",
+          "version": "0.2.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.7",
+          "version": "0.2.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.8",
+          "version": "0.2.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.9",
+          "version": "0.2.9",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.10",
+          "version": "0.2.10",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.12",
+          "version": "0.2.12",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "exportedFrom": "0.2.17",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "44e8c32367d7e5a62b9e0b91ec20b3c67a304736033e057be5572a1f59c6e88d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.2.13",
+          "version": "0.2.13",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.14",
+          "version": "0.2.14",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.16",
+          "version": "0.2.16",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.2.17",
+          "version": "0.2.17",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "exportedFrom": "0.3.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "19dc15330779fc194dd089048bbe95856e6af68c240d99ad6b691dd5c94ab23a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.3.0",
+          "version": "0.3.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.3.1",
+          "version": "0.3.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.3.2",
+          "version": "0.3.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.3.3",
+          "version": "0.3.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.3.4",
+          "version": "0.3.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.3.5",
+          "version": "0.3.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.3.6",
+          "version": "0.3.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "exportedFrom": "0.3.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "c9a75f8455c82ce57c08ba853c7fb059a3f0abbf95eaaa095e3b432350a30d05"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.3.7",
+          "version": "0.3.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "exportedFrom": "0.4.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "e6f9a4ec03ac64966874f61f833e995293c81210af7e5ac8d844f526520822f4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.3.8",
+          "version": "0.3.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.3.9",
+          "version": "0.3.9",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.3.10",
+          "version": "0.3.10",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.4.0",
+          "version": "0.4.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "exportedFrom": "0.4.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "b09aa6f8a444719243ac6f54a6b146ab8e62ca7c6664743f3c6b87c76cb019ab"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.4.1",
+          "version": "0.4.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.4.2",
+          "version": "0.4.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.4.3",
+          "version": "0.4.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.4.4",
+          "version": "0.4.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "exportedFrom": "0.5.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "6d6554003beac82c5f2c10f96fa061988ef942c44dad99b5be08b1033ccd87f8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.4.5",
+          "version": "0.4.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.4.6",
+          "version": "0.4.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.5.0",
+          "version": "0.5.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.5.1",
+          "version": "0.5.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.5.2",
+          "version": "0.5.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "exportedFrom": "0.5.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "8ca14490699727c7ec5c97ef73e9358c4776664d7771858ddf2207e3c58cf0f5"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.5.3",
+          "version": "0.5.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.5.4",
+          "version": "0.5.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "exportedFrom": "0.5.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "3b8cf4e8708bbc1e914ae53c4c69953bde5edcd896e6c8fdc74e3334f19a6102"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.5.5",
+          "version": "0.5.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "exportedFrom": "0.6.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "021d0973e4297a6dc2fce4ebafa015cf56e7fd9e6bd99a8524aab80563ea299d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.6.0",
+          "version": "0.6.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "exportedFrom": "0.6.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "b9510ef70cb1598497ca5ae36bde2cdd274ca77f9d2c1f96baf906eb07c356d7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.6.1",
+          "version": "0.6.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.6.2",
+          "version": "0.6.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "exportedFrom": "0.6.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "3c137b188d9470afd6c02e8a57649261a3f3a794d329f821f40310cb23184add"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.6.3",
+          "version": "0.6.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.6.4",
+          "version": "0.6.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "exportedFrom": "0.7.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "3c72e9f014b5abfcf0c882f2aa3d95e02078e0e0e2269b350cbacff78a0ccaff"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.7.0",
+          "version": "0.7.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "exportedFrom": "0.7.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "462f4618fff86f70b036285fbfcf520cd3221560638fcf556a167e74265ae9e9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.7.1",
+          "version": "0.7.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "exportedFrom": "0.8.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "9092392bc4ac8b3b76be6e2c6863df76aef6fc58e7fb914fdd0423290414f652"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.0",
+          "version": "0.8.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "exportedFrom": "0.9.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "7a6109a8f2252ca527417c742c3c1d2bee6685865ad8676a8c520f825a579fb9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.1",
+          "version": "0.8.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.8.2",
+          "version": "0.8.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.8.3",
+          "version": "0.8.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.9.0",
+          "version": "0.9.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "exportedFrom": "0.9.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "0fde95835c55f21ecdad9d3c043afbd4906f3fc108d435659412bb75397dc5dd"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.1",
+          "version": "0.9.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "exportedFrom": "0.9.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "5b6e6fdfc4a66f8b28faedc3933fd33a41942b91412a945d968451fef5b039c7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.2",
+          "version": "0.9.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.9.3",
+          "version": "0.9.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.9.4",
+          "version": "0.9.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "exportedFrom": "0.9.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "d682c84ecc04864618d4417225283c186e9ca35a6de9f82d45e6449320b16314"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.5",
+          "version": "0.9.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.9.6",
+          "version": "0.9.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.9.7",
+          "version": "0.9.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "exportedFrom": "0.9.8",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "fa6171bd541f97513b5618be7ac2110ed2e272a08f08bee255a4d03ab1bed0c1"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.8",
+          "version": "0.9.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "exportedFrom": "0.10.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "8a196e410d905b9b86bd5e5dd5bba21d04505ec0adc52d47825792b68bcfb0e4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.9",
+          "version": "0.9.9",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.9.10",
+          "version": "0.9.10",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.9.11",
+          "version": "0.9.11",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.0",
+          "version": "0.10.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.1",
+          "version": "0.10.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.2",
+          "version": "0.10.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "exportedFrom": "0.10.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "91b0877a8cf18735ffd4bd1449c1c7ee668905acce88d2e18fb9b1995612fbc2"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.10.3",
+          "version": "0.10.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.4",
+          "version": "0.10.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.5",
+          "version": "0.10.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "exportedFrom": "0.10.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "482fc33ecb45a7d9e89d06609614e7555e323899b749709311cc6fa5fae0577d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.10.6",
+          "version": "0.10.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "exportedFrom": "0.10.10",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "3044f245547e1552b874cdcbfdcb97dc43a21ff5176c4b232ac6b27c3ebee00c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.10.7",
+          "version": "0.10.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.8",
+          "version": "0.10.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.9",
+          "version": "0.10.9",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.10",
+          "version": "0.10.10",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "exportedFrom": "0.10.19",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "122448e6e1365318abc3a7f2d9d7e27cca47b08bc91b35cb31b673ce98782307"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.10.11",
+          "version": "0.10.11",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.12",
+          "version": "0.10.12",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.13",
+          "version": "0.10.13",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.14",
+          "version": "0.10.14",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.15",
+          "version": "0.10.15",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.16",
+          "version": "0.10.16",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.17",
+          "version": "0.10.17",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.10.19",
+          "version": "0.10.19",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "exportedFrom": "0.11.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "2a77e3a6e9b3a8297ae540a3777d20e44446ad7d41a48b2782bc6e560936a7dd"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.11.0",
+          "version": "0.11.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "exportedFrom": "0.11.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "19b701bfcadc3b4d5007119b0813c95a96efe01b83a23840302420e47594deba"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.11.1",
+          "version": "0.11.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "exportedFrom": "0.11.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "192bca70707e0a73de71d95db2ae6d50e82dbf002febd15ff989c6e95a9222ee"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.11.2",
+          "version": "0.11.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "exportedFrom": "0.11.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "6cd9505b0eb9228884c2707345408c8c3764f8a7666fcfe1165ee35ccb92e43a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.11.3",
+          "version": "0.11.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.11.4",
+          "version": "0.11.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "exportedFrom": "0.11.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "8ff269dbedd3492d3a859fe24d52f9e061ac3335621d710cb8250b547c7641e6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.11.5",
+          "version": "0.11.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "exportedFrom": "0.11.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "010443b2ae6df02d73fa28cd10c8e3ac8ed0baec0f0deb67099bfd284b036911"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.11.6",
+          "version": "0.11.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "exportedFrom": "0.11.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "ab8e20b2f0b51f8babe2201ff362457e8aac745a67a25a6b11650c5b741c0a4c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.11.7",
+          "version": "0.11.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "exportedFrom": "0.12.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "c9715f153bfcc1f9b2aa10b67d19cc7ac7b0ec298de02a17dc65839f41ccec90"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.12.0",
+          "version": "0.12.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.12.1",
+          "version": "0.12.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.12.2",
+          "version": "0.12.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.12.3",
+          "version": "0.12.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.12.4",
+          "version": "0.12.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.12.5",
+          "version": "0.12.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "exportedFrom": "0.12.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "4e478aa9cc26dc87d23e5424dca18275c8efd5e9a967fa1ab8459171375daf0d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.12.6",
+          "version": "0.12.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.12.7",
+          "version": "0.12.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "exportedFrom": "0.13.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "c7e72aa0bce2e88035e59a852ab8c7b884805f3e70841088efce491100eac8b7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.13.0",
+          "version": "0.13.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.13.1",
+          "version": "0.13.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.13.2",
+          "version": "0.13.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.13.3",
+          "version": "0.13.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "exportedFrom": "0.15.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "a05ab210a16b8ccca32f572457627e04552c13b8b3d800fa52c19000c657c014"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.13.4",
+          "version": "0.13.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.14.0",
+          "version": "0.14.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.14.1",
+          "version": "0.14.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.14.2",
+          "version": "0.14.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.15.0",
+          "version": "0.15.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "exportedFrom": "0.16.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "d06474af4332d79ebd5f20c4780ad30291a166e6658c9cce19fb992d274e7dd3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.15.1",
+          "version": "0.15.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.15.2",
+          "version": "0.15.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.15.3",
+          "version": "0.15.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.15.4",
+          "version": "0.15.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.15.5",
+          "version": "0.15.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.0",
+          "version": "0.16.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.1",
+          "version": "0.16.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.2",
+          "version": "0.16.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "exportedFrom": "0.16.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "073944d2eec7fc65114d6b126cec1d579a67fd44aa5339856ed709624e48a063"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.16.3",
+          "version": "0.16.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "exportedFrom": "0.16.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "13939a3c5491838da32e0062140996b82a6ac4d9da958daece426f77c161d11a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.16.4",
+          "version": "0.16.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.5",
+          "version": "0.16.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.6",
+          "version": "0.16.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "exportedFrom": "0.16.10",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "f62adf5abbedd099d0a6c38da7475c62be5cb0d6e52eee5fcb75e5dbc15adbb4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.16.7",
+          "version": "0.16.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.8",
+          "version": "0.16.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.9",
+          "version": "0.16.9",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.10",
+          "version": "0.16.10",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "exportedFrom": "0.16.12",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "c9ccf32d644a7813c69afc62d4a576963195ae633d4ff0cd8155c20038b9a955"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.16.12",
+          "version": "0.16.12",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "exportedFrom": "0.16.16",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/combatoverhaul/lang/en.json",
+          "sha256": "c907b7826be61d449df54b6c262ee26241cbd14fc6987cfa5384c5bb329e323f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.16.13",
+          "version": "0.16.13",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.14",
+          "version": "0.16.14",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.15",
+          "version": "0.16.15",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.16.16",
+          "version": "0.16.16",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1335 @@
+{
+  "project": "wool",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "e99ee517986985ad23ff9d66927bac61b54babef5aa36fb403e9e1f6c21602b4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-08-30T17:52:28Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-01T07:15:12Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.1.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "eaf05b860d7158a126ad9e4f09f50ae47a6f9994e0105074588d0d3b2d5ad50d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-07T14:30:02Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.2.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "87c44edaa9995d41e3ab08d96c71954890ce5d06389ef355fab1f7584aede5e7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-29T13:28:58Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.2.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "1c543dc73e4e5e2542446013054286075c20cb8e073ace0c3f6b3f28431ea13e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.1",
+          "version": "1.2.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-21T06:57:37Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.3.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "9285ac42d503d4336627c9f0f9b70d391114d845abd776f0268d9f90dc972bd2"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.2",
+          "version": "1.2.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-28T07:27:24Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.0",
+          "version": "1.3.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-09T12:08:56Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.4.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "6f2fa5fb7055574fb6880212e0055a474dfbf1bd1f305bcd8e216d4e83dab44a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.0",
+          "version": "1.4.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-15T20:50:33Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.4.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "2aa7104e9e4e8a96ebb1bebcf106081c04f19d854b210f7ff41175b4ecbb74dd"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.1",
+          "version": "1.4.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-17T16:26:59Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.5.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "3419277b160f4df41d6ffd0942f0203bf5b950ef8a1673ad272e7c72fef95c5c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.0",
+          "version": "1.5.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-19T16:21:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "1.5.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "123cb3323c847602cceb7d9d5ebccb9233b6cf12d8f5ab730fbeac6abf50b67a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.1",
+          "version": "1.5.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-20T21:53:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "exportedFrom": "1.5.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "567c82b06c67f1cd0a11557320dc2179dbe3c5e073d1cb82ce3e6595551be108"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.2",
+          "version": "1.5.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-08T15:35:36Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "exportedFrom": "1.5.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "604154cc713977ffc6e1e34741154c48d0dda179b862c41cb5574930a9d55197"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.4",
+          "version": "1.5.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-17T11:28:14Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.5",
+          "version": "1.5.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-22T14:33:25Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.6",
+          "version": "1.5.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-27T11:43:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "exportedFrom": "1.6.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "bc18afff79480e2ba9ffce7fba9fb1678354970101b98cc02dad38a3c829f095"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.0",
+          "version": "1.6.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-02T16:01:16Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "exportedFrom": "1.6.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "fb30a1b01f74fd657b28c4a8a8d109cfeefa24495cf47daeb5f4137cd778f6da"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.1",
+          "version": "1.6.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-29T15:38:04Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.2",
+          "version": "1.6.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-12T14:06:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "exportedFrom": "1.6.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "07e15682cb55f76857c39d832ce8923c33c41181b26695492eafbe9640092010"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.3",
+          "version": "1.6.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-15T18:01:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.4",
+          "version": "1.6.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-06T08:11:08Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            },
+            {
+              "from": "1.20.12",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "exportedFrom": "1.7.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "bda64099176e9f2bee874db140117085a6d2b58abf99059b2e70e54328b76d73"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.0",
+          "version": "1.7.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-29T13:05:42Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.1",
+          "version": "1.7.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-11T16:36:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "exportedFrom": "1.7.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "31293b068b62a19aebf1c20b79759d377925afdc44cd0bf97324995114993ae3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.2",
+          "version": "1.7.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-26T20:50:14Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "exportedFrom": "1.8.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "6af224697ce0423bb6a56c8b02c1ce45a79dc9e5edf396d9ee8ed94a1c90ba97"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.8.0",
+          "version": "1.8.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-24T18:02:39Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.1",
+          "version": "1.8.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-08T16:07:15Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "exportedFrom": "1.9.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "bd9cfc48a058526dcc23a1e7e2803e82c3554b7f354437e4b43d71a3db69447d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.8.2",
+          "version": "1.8.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-06T15:04:48Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.3",
+          "version": "1.8.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-02-12T15:03:47Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.0-pre.1",
+          "version": "1.9.0-pre.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-04-20T19:52:01Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0-rc.10",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.0",
+          "version": "1.9.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-04-28T14:55:10Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "exportedFrom": "1.9.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "e42053710e3ab72cb0908144afacfa5d4b1250c1b757e79a1dc82adfd9e7732e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.9.1",
+          "version": "1.9.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-01T13:53:11Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "exportedFrom": "1.9.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "55dc3b0b6e7ee2d31c1eccf26c7599b0d4de978b3e79c7b21e6d9212fd629ab4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.9.2",
+          "version": "1.9.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-20T08:23:13Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.3",
+          "version": "1.9.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-20T11:41:45Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "exportedFrom": "1.9.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wool/lang/en.json",
+          "sha256": "99efd406529ab8b703bad8e4ae5510debcb7071a8f273e793d1ca98e99ee9615"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.9.4",
+          "version": "1.9.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-08-09T16:41:49Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.5",
+          "version": "1.9.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-08-21T13:40:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.6",
+          "version": "1.9.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-09-06T11:40:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

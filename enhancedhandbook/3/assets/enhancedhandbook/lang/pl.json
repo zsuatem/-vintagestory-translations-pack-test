@@ -1,0 +1,12 @@
+{
+	"button-create-category": "Utwórz kategorię",
+	"button-delete-category": "Usuń kategorię",
+	"tab-armor": "Zbroja",
+	"toggle-original-search": "Org. wyszukiwanie",
+	"toggle-recipes-only": "Tylko przepisy",
+	"dialog-create-category-title": "Nowa nazwa kategorii:",
+	"dialog-create-category-message": " ",
+	"dialog-create-category-placeholder": "Nazwa kategorii",
+	"dialog-create-category-ok": "OK",
+	"dialog-create-category-cancel": "Anuluj"
+}

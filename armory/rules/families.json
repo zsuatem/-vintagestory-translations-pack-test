@@ -1,0 +1,20 @@
+{
+  "decisions": [
+    {
+      "family": "item-hoe-{material}",
+      "identity": "item-hoe-{}",
+      "language": "pl",
+      "template": "{X} motyka",
+      "form": "adj.f",
+      "kind": "adj-noun",
+      "fallbacks": [
+        {
+          "template": "Motyka z {X}",
+          "form": "gen.sg"
+        }
+      ],
+      "note": "TESTDATA przymiotnik jak w grze; brązy w dopełniaczu"
+    }
+  ],
+  "exceptions": []
+}

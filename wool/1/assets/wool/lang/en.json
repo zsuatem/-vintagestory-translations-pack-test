@@ -1,0 +1,66 @@
+{
+	"game:handbook-item-usage":					"Usage",
+
+	"wool:item-fleece-mohair-plain":				"Mohair fleece",
+	"wool:item-fleece-muskox-brown":				"Qiviut fleece",
+	"wool:item-fleece-goat-plain":					"Goat fleece",
+	"wool:item-fleece-goat-black":					"Black goat fleece",
+	"wool:item-fleece-goat-brown":					"Brown goat fleece",
+	"wool:item-fleece-goat-gray":					"Gray goat fleece",
+	"wool:item-fleece-goat-yellow":					"Yellow goat fleece",
+	"wool:item-fleece-sheep-plain":					"Sheep fleece",
+	"wool:item-fleece-sheep-gray":					"Gray sheep fleece",
+
+	"wool:itemdesc-fleece-mohair-plain":				"Raw angora goat hair.",
+	"wool:itemdesc-fleece-muskox-brown":				"Raw brown musk ox fleece.",
+	"wool:itemdesc-fleece-goat-plain":				"Raw lightly-colored goat fleece.",
+	"wool:itemdesc-fleece-goat-black":				"Raw black goat fleece.",
+	"wool:itemdesc-fleece-goat-brown":				"Raw brown goat fleece.",
+	"wool:itemdesc-fleece-goat-gray":				"Raw gray goat fleece.",
+	"wool:itemdesc-fleece-goat-yellow":				"Raw yellow goat fleece, shimmering golden.",
+	"wool:itemdesc-fleece-sheep-plain":				"Raw sheep fleece.",
+	"wool:itemdesc-fleece-sheep-gray":				"Raw gray sheep fleece.",
+
+	"wool:handbook-item-fleece":					"Quite dirty and smelly, needs to be washed before it can be used.",
+
+
+	"wool:item-fibers-mohair-plain":				"Mohair fibers",
+	"wool:item-fibers-muskox-brown":				"Qiviut fibers",
+	"wool:item-fibers-goat-plain":					"Goat fibers",
+	"wool:item-fibers-goat-black":					"Black goat fibers",
+	"wool:item-fibers-goat-brown":					"Brown goat fibers",
+	"wool:item-fibers-goat-gray":					"Gray goat fibers",
+	"wool:item-fibers-goat-yellow":					"Yellow goat fibers",
+	"wool:item-fibers-sheep-plain":					"Sheep fibers",
+	"wool:item-fibers-sheep-gray":					"Gray sheep fibers",
+
+	"wool:itemdesc-fibers-mohair-plain":				"Lightweight and fluffy natural fibers from angora goats.",
+	"wool:itemdesc-fibers-muskox-brown":				"Lightweight and fluffy natural fibers from musk oxen.",
+	"wool:itemdesc-fibers-sheep-plain":				"Natural fibers from sheep.",
+	"wool:itemdesc-fibers-sheep-gray":				"Grayish natural fibers from sheep.",
+	"wool:itemdesc-fibers-goat-plain":				"Light natural fibers from goats.",
+	"wool:itemdesc-fibers-goat-black":				"Black natural fibers from goats.",
+	"wool:itemdesc-fibers-goat-brown":				"Brown natural fibers from goats.",
+	"wool:itemdesc-fibers-goat-gray":				"Grayish natural fibers from goats.",
+	"wool:itemdesc-fibers-goat-yellow":				"Yellow natural fibers from goats.",
+
+	"wool:handbook-item-fibers":					"Can be spun into twine and woolen cloth.",
+
+	"wool:item-twine-wool-plain":					"Wool twine",
+
+	"wool:item-twine-wool-black":					"Black wool twine",
+	"wool:item-twine-wool-blue":					"Blue wool twine",
+	"wool:item-twine-wool-brown":					"Brown wool twine",
+	"wool:item-twine-wool-gray":					"Gray wool twine",
+	"wool:item-twine-wool-green":					"Green wool twine",
+	"wool:item-twine-wool-orange":					"Orange wool twine",
+	"wool:item-twine-wool-pink":					"Pink wool twine",
+	"wool:item-twine-wool-purple":					"Purple wool twine",
+	"wool:item-twine-wool-red":					"Red wool twine",
+	"wool:item-twine-wool-white":					"White wool twine",
+	"wool:item-twine-wool-yellow":					"Yellow wool twine",
+
+	"wool:itemdesc-twine-wool-*":					"Finely spun wool twine",
+
+	"wool:handbook-item-twine":					"Not very strong, but creates wonderful fluffy and cozy wool."
+}

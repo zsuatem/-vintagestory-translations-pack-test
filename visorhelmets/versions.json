@@ -1,0 +1,298 @@
+{
+  "project": "visorhelmets",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/visorhelmets/lang/en.json",
+          "sha256": "b0ea03408789d02c66922265cce1982a6b6b482f613e1b7402040464b0050897"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-23T02:37:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-24T00:37:33Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.1.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/visorhelmets/lang/en.json",
+          "sha256": "63bf5eac6914f24b65d05fec3d3963704e40842b06fc1d1f5bf4e11bb4fef68b"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-07-01T04:01:46Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-31T18:10:51Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.1",
+          "version": "1.1.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-01T05:09:08Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.1.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/visorhelmets/lang/en.json",
+          "sha256": "64b392a05c7df3aa94f0b9d5e52528992cfbb2eeca5b21111d51010f72e92032"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.2",
+          "version": "1.1.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-08T06:54:54Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.3",
+          "version": "1.1.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-08T23:18:43Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.1.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/visorhelmets/lang/en.json",
+          "sha256": "4d6f3d73db15749fc04acce58b3c1784a27133853eb54b31b1ad59f94e3755e3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.4",
+          "version": "1.1.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-12T22:40:30Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.5",
+          "version": "1.1.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-03-04T04:11:54Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.0-pre.1",
+              "to": null
+            },
+            {
+              "from": "1.21.0-pre.2",
+              "to": null
+            },
+            {
+              "from": "1.21.0-pre.3",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.4",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.5",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.6",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.7",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

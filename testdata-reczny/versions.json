@@ -1,0 +1,140 @@
+{
+  "project": "testdata-reczny",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/testdatareczny/lang/en.json",
+          "sha256": "b6e0d380bd8ae756e81ee4d5abe34d3b69d548bddd46d5d9c0c774d3488f89b4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.1.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/testdatareczny2/lang/en.json",
+          "sha256": "0813971aaa578c50077141b07c81922e1f63e272416d544698a2f676642622d2"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.2.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/innymod/lang/en.json",
+          "sha256": "c5f823c0d51d30682ce9b12638f70e396ff54adf33bb61acff0f1a066d13f2f7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.3.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/testdatareczny2/lang/en.json",
+          "sha256": "3cfb3a4088132754be3928137b473312f3051bb289a60ae8915e5be0b9ad8461"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.3.0",
+          "version": "1.3.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.4.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/testdatareczny2/lang/en.json",
+          "sha256": "19d9d86d7b37d4dce9dccf2b1d0ac7a00168ac1d490214445679c67443e128e8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.0",
+          "version": "1.4.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    }
+  ]
+}

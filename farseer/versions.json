@@ -1,0 +1,800 @@
+{
+  "project": "farseer",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.1.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/farseer/lang/en.json",
+          "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-05T20:09:42Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-05T20:54:27Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-05T23:51:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-06T16:03:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.1",
+          "version": "1.1.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-06T16:28:42Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.2.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/farseer/lang/en.json",
+          "sha256": "ec6e764abb9dfa57709aa0e36c42bfa8902ed4034bc7bbd1e7e57e4cd137b53f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-07T20:17:35Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.2.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/farseer/lang/en.json",
+          "sha256": "870942b15f1d9e4f4419b938db3e519b77a97ed50bca5565996b9afb3a887b60"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.1",
+          "version": "1.2.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-07T21:50:22Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.2",
+          "version": "1.2.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-08T17:41:38Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.3",
+          "version": "1.2.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-08T20:50:32Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.2.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/farseer/lang/en.json",
+          "sha256": "6fbb6b8dc8f3a0484b0722996b5f544a88a5a204b10689d000cad98dd1c75e32"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.4",
+          "version": "1.2.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-09T15:49:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.2.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/farseer/lang/en.json",
+          "sha256": "008bea63852cbb1d0bd3584afeae77eeb38ec1bfafeba9f380659ae2895742c8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.5",
+          "version": "1.2.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-09T19:01:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.3.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/farseer/lang/en.json",
+          "sha256": "62a41258cab63edac0a06d83168db1cd2455f1afa649e71d726f70cea104d8b5"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.3.0",
+          "version": "1.3.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-13T19:16:36Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.1",
+          "version": "1.3.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-28T11:42:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.2",
+          "version": "1.3.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-26T16:25:48Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.4.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/farseer/lang/en.json",
+          "sha256": "0ae4ffc71b65c9aff9b49992eba56966f754cac58d97e6d73e282bebefa62126"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.3.3",
+          "version": "1.3.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-14T14:05:16Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.0",
+          "version": "1.4.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-04-26T16:55:14Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

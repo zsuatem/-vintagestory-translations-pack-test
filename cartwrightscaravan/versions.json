@@ -1,0 +1,603 @@
+{
+  "project": "cartwrightscaravan",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "51c5d29fddd79dcd50f31c747b0bba319345b1dd7f9a38e4e86f824b2d7a018d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-10T20:12:30Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-11T08:04:12Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.0.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "4ef1e705b5bde3e78e6709dadf937ef58850ff6166690eac78d5380568c7f5ef"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-12T21:38:19Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.1.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "e2194b08f616e3d87f155b44a992663fc3879e7a31d219c510c7b5634c0162e8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.3",
+          "version": "1.0.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-13T20:20:01Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.1",
+          "version": "1.1.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-15T00:51:00Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.2.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "8273b8f3a1dbe1ad6c61c7cb9f7463d3dd50269b71913a8ef2fb1f0b09dc8699"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-21T19:35:30Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.3.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "c7b699e2f4d12bddb716cdb895eca9aa9582029b2d64d41056d328e4d667f52d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.3.0",
+          "version": "1.3.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-16T23:48:45Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.4.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "99da4b2218d8fa2f72182ff24a739e8be5c4d4c003dd8b0e9b859050bbfdbcb6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.0",
+          "version": "1.4.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-20T22:40:13Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.5.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "6c9c683299e616e673f488adda9c6466a6b8dbcbb5c72a98f0a2dc5c86403c94"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.0",
+          "version": "1.5.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-10T17:28:20Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.5.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "958eb1524039786c2a71d2136f0a192553d8126fb581e43220f33965522b8ccc"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.1",
+          "version": "1.5.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-30T19:40:55Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            },
+            {
+              "from": "1.20.11-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.20.12",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.8-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.20.8-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "1.6.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "3b8f4a29bf3c32e844224c0f9ac0580ac958ea52f0330298556c5eb2b0dd6262"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.0",
+          "version": "1.6.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-01T19:50:30Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "exportedFrom": "1.7.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "9452973ed3ef6e63b8367804e7a316061be187fe386a10cb2a23eb7a0a4cb215"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.0",
+          "version": "1.7.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-13T16:55:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "exportedFrom": "1.7.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "da626b68933fb00e668a2b87bc47554774601a20b57f16a02c2de4b99c6a849a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.1",
+          "version": "1.7.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-13T23:30:00Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.2",
+          "version": "1.7.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-17T13:17:39Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.3",
+          "version": "1.7.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-05T16:41:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "exportedFrom": "1.9.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/cartwrightscaravan/lang/en.json",
+          "sha256": "07edef3ab38d38589ea80609fb0e95b2b73c91dd361d7e88f72b8001d541e80b"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.8.0",
+          "version": "1.8.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-12T23:41:40Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.0",
+          "version": "1.9.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-04-26T14:10:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.1",
+          "version": "1.9.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-14T07:52:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

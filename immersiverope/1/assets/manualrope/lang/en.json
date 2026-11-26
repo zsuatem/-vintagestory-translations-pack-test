@@ -1,0 +1,8 @@
+{
+  "manualrope:blockhelp-unfinishedrope-addfiber": "Add Fiber Item",
+  "manualrope:blockhelp-unfinishedrope-addfiberx5": "Add Fiber Item x 5",
+  "manualrope:blockhelp-loosestone-beginropecrafting": "Begin Braiding Rope",
+  "manualrope:blockhelp-unfinishedrope-braidrope": "Braid Rope (Faster if Sitting Down)",
+
+  "manualrope:block-unfinishedrope-*" : "Unfinished Rope"
+}

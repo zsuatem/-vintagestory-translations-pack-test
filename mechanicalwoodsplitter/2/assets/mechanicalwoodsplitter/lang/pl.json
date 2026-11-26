@@ -1,0 +1,16 @@
+{
+	"itemdesc-helveaxe-*": "Wykorzystuje energię mechaniczną do automatycznego rąbania drewna\n(wymaga pniaka do rąbania zamiast kowadła)",
+	"item-helveaxe-*": "Siekiera spadowa",
+	"item-helveaxe-tinbronze": "Siekiera spadowa z brązu cynowego",
+	"item-helveaxe-bismuthbronze": "Siekiera spadowa z brązu bizmutowego",
+	"item-helveaxe-blackbronze": "Siekiera spadowa z brązu korynckiego",
+	"item-helveaxe-iron": "Siekiera spadowa z żelaza",
+	"item-helveaxe-steel": "Siekiera spadowa ze stali",
+	"item-helveaxe-meteoriciron": "Siekiera spadowa z żelaza meteorytowego",
+	"item-helveaxehead-tinbronze": "Głownia siekiery spadowej z brązu cynowego",
+	"item-helveaxehead-bismuthbronze": "Głownia siekiery spadowej z brązu bizmutowego",
+	"item-helveaxehead-blackbronze": "Głownia siekiery spadowej z brązu korynckiego",
+	"item-helveaxehead-iron": "Głownia siekiery spadowej z żelaza",
+	"item-helveaxehead-steel": "Głownia siekiery spadowej ze stali",
+	"item-helveaxehead-meteoriciron": "Głownia siekiery spadowej z żelaza meteorytowego"
+}

@@ -1,0 +1,500 @@
+{
+  "project": "axleinblocks",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.19.8-rc.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/axleinblocks/lang/en.json",
+          "sha256": "a15186235aa141a0852945312520f88bb2896e49f962ae2c32c83e27d9b356e7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.11",
+          "version": "1.0.11",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-01-08T18:03:12Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.15.10",
+              "to": null
+            },
+            {
+              "from": "1.15.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.12",
+          "version": "1.0.12",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-01-08T18:03:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.0",
+              "to": null
+            },
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.13",
+          "version": "1.0.13",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2022-05-31T13:55:24Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.16.1",
+              "to": null
+            },
+            {
+              "from": "1.16.2",
+              "to": null
+            },
+            {
+              "from": "1.16.3",
+              "to": null
+            },
+            {
+              "from": "1.16.4",
+              "to": null
+            },
+            {
+              "from": "1.16.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.15",
+          "version": "1.0.15",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-06-24T00:19:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.6-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.16",
+          "version": "1.0.16",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-06-24T10:08:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.6-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.18.6-rc.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.17",
+          "version": "1.0.17",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-06-30T09:40:46Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.18",
+          "version": "1.0.18",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-07-20T20:52:39Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.19",
+          "version": "1.0.19",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-04-24T20:00:28Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.2",
+              "to": null
+            },
+            {
+              "from": "1.19.3",
+              "to": null
+            },
+            {
+              "from": "1.19.4",
+              "to": null
+            },
+            {
+              "from": "1.19.5",
+              "to": null
+            },
+            {
+              "from": "1.19.6",
+              "to": null
+            },
+            {
+              "from": "1.19.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.19.8-rc.1",
+          "version": "1.19.8-rc.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-08-03T13:54:54Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.6",
+              "to": null
+            },
+            {
+              "from": "1.19.7",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.20.1-rc.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/axleinblocks/lang/en.json",
+          "sha256": "e7fa8b329e73b0db24b8883046e23b4344764eb46eaed04680ff01009563aeba"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.1-rc.1",
+          "version": "1.20.1-rc.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-22T00:52:36Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.21.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/axleinblocks/lang/en.json",
+          "sha256": "9dd6def8cc51a99a3754cf5b2cab40ecc05a87aa4b4411beacdfde3054fb6fa5"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.1-rc.2",
+          "version": "1.20.1-rc.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-22T18:33:24Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.20.1-rc.3",
+          "version": "1.20.1-rc.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-26T17:55:05Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.20.1-rc.4",
+          "version": "1.20.1-rc.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-27T19:01:36Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.20.1-rc.5",
+          "version": "1.20.1-rc.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-04T01:07:59Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.21.0",
+          "version": "1.21.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-25T09:54:52Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            },
+            {
+              "from": "1.21.0-pre.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.21.1",
+          "version": "1.21.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-29T08:37:06Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.2",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.22.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/axleinblocks/lang/en.json",
+          "sha256": "817b52100184013fdcfff0061d471398b1a341fe15ab36aadac48832a0f6acaf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.3",
+          "version": "1.22.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-07-19T11:32:38Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.22.6",
+          "version": "1.22.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-08-01T19:06:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.22.7",
+          "version": "1.22.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-10-18T16:51:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+	"block-shojiwall-*": "Shōji Wall Panel",
+	"block-shojiwallext-*": "Shōji Wall Panel Extension",
+	"block-shojipillar-*": "Shōji Wall Pillar",
+	"block-shojiwallcorner-*": "Shōji Corner Wall Panel",
+	"block-shojiwallextcorner-*": "Shōji Corner Wall Panel Extension",
+	"block-shojidoor-*": "Shōji Door Panel",
+	"block-garasuwall-*": "Garasu Wall Panel",
+	"block-tatamihalf-*": "Tatami Mat End",
+	"block-tatamimid-*": "Tatami Mat Middle",
+	"item-oakframe": "Oak Frame Piece",
+	"item-daubpanel": "Daub Panel Piece"
+}

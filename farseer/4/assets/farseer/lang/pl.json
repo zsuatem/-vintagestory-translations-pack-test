@@ -1,0 +1,14 @@
+{
+	"config-title": "Ustawienia Farseer",
+	"toggle-config": "Przełącz okno ustawień Farseer",
+	"enabled": "Włącz odległy teren",
+	"view-distance": "Zasięg odległego terenu",
+	"sky-tint": "Kolor nieba",
+	"color-tint-r": "Odcień koloru (R)",
+	"color-tint-g": "Odcień koloru (G)",
+	"color-tint-b": "Odcień koloru (B)",
+	"color-tint-a": "Odcień koloru (A)",
+	"light-level-bias": "Wpływ poziomu oświetlenia",
+	"fade-bias": "Intensywność zanikania",
+	"reset": "Przywróć domyślne"
+}

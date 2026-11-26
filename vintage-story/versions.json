@@ -1,0 +1,2159 @@
+{
+  "project": "vintage-story",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.9.14",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "599b76bda228b8fa81a34c3eedf1bcdfd281fee2a92f9037c850fab941114fbe"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.9.14",
+          "version": "1.9.14",
+          "iteration": 1,
+          "line": "1.9",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.10.19",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "7f1f72d1c8dbe10579196b8a062a4bba82ffdd8105f9dbc8ae65b2b21f187391"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.10.19",
+          "version": "1.10.19",
+          "iteration": 1,
+          "line": "1.10",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.11.11",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "f191de961946f58d8c65738cf16b222cf55e9cab63b3a3e6e3cd273eaf862deb"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.11.11",
+          "version": "1.11.11",
+          "iteration": 1,
+          "line": "1.11",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.12.14",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "8e20b81568baeb9770d20ff0917164ea17c52f2a11377de2a6875f51f66faa8a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.12.14",
+          "version": "1.12.14",
+          "iteration": 1,
+          "line": "1.12",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.13.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "7d62b6bd01fef537ab11a6d3862f2d3ab64f6c08c5151f74238cc63fe2398e80"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.13.0",
+          "version": "1.13.0",
+          "iteration": 1,
+          "line": "1.13",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.13.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "ce8cc1da8a798cff1c9afd4f04e35d3103028fb3b447a717799ba8c56370594d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.13.1",
+          "version": "1.13.1",
+          "iteration": 1,
+          "line": "1.13",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.13.2",
+          "version": "1.13.2",
+          "iteration": 1,
+          "line": "1.13",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.13.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "b1c14cf27ce921d1010c5b746b2ed3561036dfbf567db4c037df06fbc58b5a94"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.13.3",
+          "version": "1.13.3",
+          "iteration": 1,
+          "line": "1.13",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.13.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "2e3bc643e1274cd76b4a7d10769b97a3eb7c27ffed6f381b970e5ce098968b62"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.13.4",
+          "version": "1.13.4",
+          "iteration": 1,
+          "line": "1.13",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "1.14.10",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "648dac5012a3dffe2fb3f0d75999620ca55b299aa8f09fd952b8505c89aa1f68"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.14.10",
+          "version": "1.14.10",
+          "iteration": 1,
+          "line": "1.14",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "exportedFrom": "1.15.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "ed9dbad688ce70c1b0f0616a37edacbe2bb4cf278b264a1dfc00ac474c52e797"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.15.0",
+          "version": "1.15.0",
+          "iteration": 1,
+          "line": "1.15",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "exportedFrom": "1.15.10",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "e8e38ebf2370c3acfbfef8a6a85eb13af82875f2e592a205e26a50bebc0c7b53"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.15.10",
+          "version": "1.15.10",
+          "iteration": 1,
+          "line": "1.15",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "exportedFrom": "1.16.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "dff8283e0226594222cabd8d7eb7162f255c0d1e7812295d09e4b10bf440e696"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.16.5",
+          "version": "1.16.5",
+          "iteration": 1,
+          "line": "1.16",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "exportedFrom": "1.17.12",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "9de22fa18a438573a0cd3b5f93a6798cae0becd6b2820d19ca662d7cbe87defc"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.17.12",
+          "version": "1.17.12",
+          "iteration": 1,
+          "line": "1.17",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "exportedFrom": "1.18.15",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "ae23f7c5a3e688e67ca2422ae65cd66e47ac931382f320cf88499c93659398ec"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.18.15",
+          "version": "1.18.15",
+          "iteration": 1,
+          "line": "1.18",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "exportedFrom": "1.19.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "88f4eacdb5a79951aa4b6008a1836afea65561fc5f7957312e6dc08967daf4ed"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.19.0",
+          "version": "1.19.0",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "exportedFrom": "1.19.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "7550d270f0c6e473aa79cd1620ea143e86bdf4362a395238e9f7194b917e26d7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.19.1",
+          "version": "1.19.1",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "exportedFrom": "1.19.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "4781d8280ddddae13030ea61da87166be64f6b469a4cfcab67271cc67870d48a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.19.2",
+          "version": "1.19.2",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "exportedFrom": "1.19.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "8f335f60859c07ea6fe2b24a600d0fa9822f8989b06d4b06597b6e7f4423a0f9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.19.3",
+          "version": "1.19.3",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "exportedFrom": "1.19.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "78dc9e27f7192233e693513720aa5039ddf9759a79a63a4e12ee9c9b495fbd14"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.19.4",
+          "version": "1.19.4",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "exportedFrom": "1.19.8",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "0b0a497433f78a018b81f21abedcfd0c30896b1ce9276c8aa11be668d9c23f5e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.19.5",
+          "version": "1.19.5",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.19.6",
+          "version": "1.19.6",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.19.7",
+          "version": "1.19.7",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.19.8",
+          "version": "1.19.8",
+          "iteration": 1,
+          "line": "1.19",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "exportedFrom": "1.20.0-rc.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "590e24fc288c381ab998d09694bd325269f852fbaa9918f299dd72fb95988987"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.0-rc.2",
+          "version": "1.20.0-rc.2",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.0-rc.3",
+          "version": "1.20.0-rc.3",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "exportedFrom": "1.20.0-rc.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "a1f818c3f36e64ee53918a19c3dec28f0a7181b610a95a9632a32712a2cc3d84"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.0-rc.4",
+          "version": "1.20.0-rc.4",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "exportedFrom": "1.20.0-rc.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "3a1ad09599219c398ec520976f2c5ce4e6ae534c5c304f36b94e451a47dd5307"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.0-rc.5",
+          "version": "1.20.0-rc.5",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "exportedFrom": "1.20.0-rc.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "423dbe2edd190b98b22db390f08dafa894cc6b748bfe9a4ab4e267e3f53c8c69"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.0-rc.6",
+          "version": "1.20.0-rc.6",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "exportedFrom": "1.20.0-rc.8",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "5ad1d43f3a2d54bcd5eaf2dbb063b052f814f0081b5e087f7c39675a3d769f44"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.0-rc.7",
+          "version": "1.20.0-rc.7",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.0-rc.8",
+          "version": "1.20.0-rc.8",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "exportedFrom": "1.20.0-rc.9",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "0bcde11f4b5fa02b72e250f9b77c364b9167d20be99eb7826868d36db46fd9e4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.0-rc.9",
+          "version": "1.20.0-rc.9",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "exportedFrom": "1.20.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "1d376e14bcaffc975b504f6979c9ecd4c95430d6bb2c5fcb8e9c07740196c8a2"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.0",
+          "version": "1.20.0",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "exportedFrom": "1.20.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "023908c25ea8a37380699561d922af9df276d5a8136844b30c470c4599e0b863"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.1",
+          "version": "1.20.1",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.2",
+          "version": "1.20.2",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.3",
+          "version": "1.20.3",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "exportedFrom": "1.20.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "85bda1c19903df1da22b2fa02bdead8a638ee2df313ea2ecdb36aa5ab3dbbdba"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.4-rc.1",
+          "version": "1.20.4-rc.1",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.4-rc.2",
+          "version": "1.20.4-rc.2",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.4-rc.3",
+          "version": "1.20.4-rc.3",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.4-rc.4",
+          "version": "1.20.4-rc.4",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.4",
+          "version": "1.20.4",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "exportedFrom": "1.20.8-rc.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "8c49be4e6c11b478397e3600c210b2c225aa3611d89629d999eb64c964accb79"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.5-rc.1",
+          "version": "1.20.5-rc.1",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.5-rc.2",
+          "version": "1.20.5-rc.2",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.5-rc.3",
+          "version": "1.20.5-rc.3",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.5",
+          "version": "1.20.5",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.6",
+          "version": "1.20.6",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.7",
+          "version": "1.20.7",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.8-rc.1",
+          "version": "1.20.8-rc.1",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "exportedFrom": "1.20.8-rc.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "b41a6da92303de7d3dfc89a2a730f579038f5ca7cb79e99df7675caf968b4312"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.8-rc.2",
+          "version": "1.20.8-rc.2",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "exportedFrom": "1.20.9",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "ccde389a778bde60095f1113cb3b4122725b8731b82409121d4036e2651e83bf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.8",
+          "version": "1.20.8",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.9",
+          "version": "1.20.9",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "exportedFrom": "1.20.12",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "166d7972ab93b0b15121629a0039b52030d170d4087e113e968528eb6d83d527"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.10",
+          "version": "1.20.10",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.11",
+          "version": "1.20.11",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.20.12",
+          "version": "1.20.12",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "exportedFrom": "1.21.0-rc.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "2d6b9cb64111073fa5f1a8d4740a9a7bd900759482abb2f053014cda50bedfe6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.0-rc.1",
+          "version": "1.21.0-rc.1",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "exportedFrom": "1.21.0-rc.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "1faee487ed0ba4c4d50ac4b99a9870066e3cb2023bb6b97e1b3cd439aad26f92"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.0-rc.2",
+          "version": "1.21.0-rc.2",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "exportedFrom": "1.21.0-rc.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "26ca780e7b85f70f259578a838d2dee160208edb7dbd922b0bf9709845478c14"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.0-rc.3",
+          "version": "1.21.0-rc.3",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "exportedFrom": "1.21.0-rc.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "4cd91a6e1d84b529514e2f63f1b80313713102613ed8410897633e53ea81c485"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.0-rc.4",
+          "version": "1.21.0-rc.4",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.0-rc.5",
+          "version": "1.21.0-rc.5",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.0-rc.6",
+          "version": "1.21.0-rc.6",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "exportedFrom": "1.21.0-rc.7",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "4e8cdda104c1a8a3c6ffac67801cc7530b7d7ed3340aec62e42bee88a4376b22"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.0-rc.7",
+          "version": "1.21.0-rc.7",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "exportedFrom": "1.21.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "be859bf79344d6b3d8c489ec86ae291b523e4a93d58cc4dc499f4cebafb56d51"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.0",
+          "version": "1.21.0",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "exportedFrom": "1.21.1-rc.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "45986a4bbd7f48299b0819cf067dbbf9cd92727995c0e6ecf785212ed9bcf63c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.1-rc.1",
+          "version": "1.21.1-rc.1",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "exportedFrom": "1.21.1-rc.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "5255720d8dba5e4a3e2242450aee3fc7f4ba841c6afa35d679f8764cf6579b0c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.1-rc.2",
+          "version": "1.21.1-rc.2",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "exportedFrom": "1.21.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "2bf718adf99090aa751acac4abdf93f31379f23b009d7c929e04a3fc7b7d5684"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.1",
+          "version": "1.21.1",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "exportedFrom": "1.21.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "59984efb7d00786378565c18e57a9713b1d58386a2f1fc9d7b1f0c4b4758b19d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.2-rc.1",
+          "version": "1.21.2-rc.1",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.2-rc.2",
+          "version": "1.21.2-rc.2",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.2",
+          "version": "1.21.2",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.3",
+          "version": "1.21.3",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.4",
+          "version": "1.21.4",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "exportedFrom": "1.21.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "9f0bb5e18a7610908c0d985a5aaef43ef2a507d040f56371d26c1087c443a9b1"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.5",
+          "version": "1.21.5",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "exportedFrom": "1.21.7",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "349a96f3e27c709555af0c9ed0adf0507c034b5eeda0e2b1d2d80f998562fe20"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.21.6-rc.1",
+          "version": "1.21.6-rc.1",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.6",
+          "version": "1.21.6",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.7",
+          "version": "1.21.7",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "exportedFrom": "1.22.0-rc.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "a8b51a460d4c752d88df03b218f21f160994e6dc442d00121d294d03c266b270"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.1",
+          "version": "1.22.0-rc.1",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "exportedFrom": "1.22.0-rc.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "96c1906a05eb901872744b6d0bf06fa533638521a74063ee124bff637f022ecb"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.2",
+          "version": "1.22.0-rc.2",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "exportedFrom": "1.22.0-rc.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "0812d68a9f1a2b25d8d7b228cbb3a19ec38e0e790d5432cf74f826254e1022e8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.3",
+          "version": "1.22.0-rc.3",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "exportedFrom": "1.22.0-rc.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "f9bf315a00615dc40c765c246458a7ec885af052859c1a0ee6a55f34c33265e6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.4",
+          "version": "1.22.0-rc.4",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "exportedFrom": "1.22.0-rc.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "3e85065aa56c26bf493a55b3203274e420d59fe4205615fef0695a65b566af18"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.6",
+          "version": "1.22.0-rc.6",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "exportedFrom": "1.22.0-rc.7",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "f72e68c4c48ad6440f4f2974ac2ac73e611eae4905e4cebca0cb9a3d04fe9c0c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.7",
+          "version": "1.22.0-rc.7",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "exportedFrom": "1.22.0-rc.8",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "f07b262967c8070405c4143422300eb9ef7871fa911735728913d0df79106024"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.8",
+          "version": "1.22.0-rc.8",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "exportedFrom": "1.22.0-rc.10",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "8a8bd9b09da97fa8881cfe7d321ee6d1f0848c90ca718c98bff9eaa3d49087ce"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.10",
+          "version": "1.22.0-rc.10",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "exportedFrom": "1.22.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "3feb6dbe6235c6ce23b61e897841273263242a0ba8aff312b4743578c3504ee6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0",
+          "version": "1.22.0",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "exportedFrom": "1.22.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "284459750973b528f8dce16cccd73779756885403dafd69e7c0c352a60bf99c8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.1",
+          "version": "1.22.1",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "exportedFrom": "1.22.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "b4d707f1efa24c5b2e9cd7f54df2795bcab8ee664bade6ee90b70f7fa74bd492"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.2",
+          "version": "1.22.2",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "exportedFrom": "1.22.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "ce7615bbee371664f66be26697c0293cd7527146de1585438ec623de7b2528eb"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.3",
+          "version": "1.22.3",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "exportedFrom": "1.22.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "13231098cb7d1253ec9addaee422a8f9a2169cfe9b22543d828b67b124d42476"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.4",
+          "version": "1.22.4",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.22.5",
+          "version": "1.22.5",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.22.6",
+          "version": "1.22.6",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "exportedFrom": "1.22.7",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "41332bcc7bd96be10e0294a82895a4de3dba66d38e219d6fe72ab9ffd1f50561"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.7",
+          "version": "1.22.7",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "stable",
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "exportedFrom": "1.22.0-pre.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "182a5994b26484af28f1822b0e9ef8e3121e4be35382ecd290b36a3f15145760"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-pre.1",
+          "version": "1.22.0-pre.1",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "exportedFrom": "1.22.0-pre.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "c19f5ad73c7ea9d5a4746e4b64c97defe11f5f083caa5d7c507350a9e347a119"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-pre.2",
+          "version": "1.22.0-pre.2",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "exportedFrom": "1.22.0-pre.3",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "c5c094aaf86538d2486782d93b56207991ff04a9a3f5eec30bd128fa288cd502"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-pre.3",
+          "version": "1.22.0-pre.3",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "exportedFrom": "1.22.0-pre.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "ec5a1191e324e848f11c0f0032d9d066efb3281f8cf74b702c34acaafe75d13e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-pre.4",
+          "version": "1.22.0-pre.4",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "exportedFrom": "1.22.0-pre.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "7bf59833a58a5eb99480ed2325afb06e472445320d41c5db7686eec0f92312c1"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-pre.5",
+          "version": "1.22.0-pre.5",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "exportedFrom": "1.23.0-pre.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "be29fad5b8e716d84a63cec9b54c5d9df0036d1eaa5daf90dcc81dd45d309ccb"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.23.0-pre.1",
+          "version": "1.23.0-pre.1",
+          "iteration": 1,
+          "line": "1.23",
+          "origin": "GameCatalog",
+          "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "exportedFrom": "1.23.0-pre.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "22d7a48dfee76fd4fc4703c64c084cfff77905d81421d101c16589167d9d3088"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.23.0-pre.2",
+          "version": "1.23.0-pre.2",
+          "iteration": 1,
+          "line": "1.23",
+          "origin": "GameCatalog",
+          "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    }
+  ]
+}

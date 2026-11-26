@@ -1,0 +1,8 @@
+{
+	"game:pristinecondition": "Ta część narzędzia jest w idealnym stanie!",
+	"game:partiallydamaged": "Ta część narzędzia ma około {0}% wytrzymałości.",
+	"game:toolhandledirections": "Wygląda na to, że nada się na dobry trzonek do narzędzia.",
+	"game:toolbindingdirections": "Wygląda na bardzo przydatne do związania części narzędzia.",
+	"toolsmith:block-grindstone-granite-north": "Kamień szlifierski z granitu",
+	"toolsmith:block-grindstone-sandstone-north": "Kamień szlifierski z piaskowca"
+}

@@ -1,0 +1,16 @@
+{
+  "game:tabname-visors": "Visored Helmets",
+
+  "item-armor-head-copper-*": "Visored Helmet (Copper)",
+  "item-armor-head-tinbronze-*": "Visored Helmet (Tin Bronze)",
+  "item-armor-head-bismuthbronze-*": "Visored Helmet (Bismuth Bronze)",
+  "item-armor-head-blackbronze-*": "Visored Helmet (Black Bronze)",
+  "item-armor-head-iron-*": "Visored Helmet (Iron)",
+  "item-armor-head-meteoriciron-*": "Visored Helmet (Meteoric Iron)",
+  "item-armor-head-steel-*": "Visored Helmet (Steel)",
+  "item-armor-head-silver-*": "Visored Helmet (Silver)",
+  "item-armor-head-gold-*": "Visored Helmet (Gold)",
+  
+  "visorhelmets:ingameerror-nohelmetinslot": "No helmet detected!",
+  "visorhelmets:ingameerror-novisorinslot": "Helmet does not have a functional visor"
+}

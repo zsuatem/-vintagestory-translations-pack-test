@@ -1,0 +1,174 @@
+{
+	"game:handbook-item-usage":					"Usage",
+	"wool:handbook-description":					"Description",
+
+	"wool:settings_shearable":					"Shearing",
+
+        "wool:setting_enable_sheep_shearable":				"Sheep shearable",
+        "wool:setting_enable_sheep_shearable_comment":			"Can bighorn sheep be sheared?",
+        "wool:setting_enable_goat_shearable":				"Goats shearable",
+        "wool:setting_enable_goat_shearable_comment":			"Can goats be sheared?",
+        "wool:setting_enable_gazelle_shearable":			"Gazelle shearable",
+        "wool:setting_enable_gazelle_shearable_comment":		"Can gazelle be sheared?",
+        "wool:setting_enable_deer_shearable":				"Deer & Elk sherable",
+        "wool:setting_enable_deer_shearable_comment":			"Can deer including elks be sheared?",
+        "wool:setting_enable_moose_shearable":				"Moose shearable",
+        "wool:setting_enable_moose_shearable_comment":			"Can moose be sheared?",
+
+	"hideandfabric:gamemechanicinfo-animalshearing-title":		" ",
+	"hideandfabric:gamemechanicinfo-animalshearing-text":		" ",
+	"wool:gamemechanicinfo-animalshearing-title":			"Game Mechanic: Animal Shearing",
+	"wool:gamemechanicinfo-animalshearing-text": 			"<strong>Animal Husbandry - Wool and Shearing</strong><br><br>Some domesticated animals can be sheared for their fleece. <br>The animal must be at least of generation 3 and be alive, but fleece can be still harvested from dead animals. <br>Use shears for best results. Alternatively, a knife can be used, however, this has a higher chance to injure the animal during shearing. <br>Animals will take some time to regrow their fleece. Higher generations of animals grow fleece faster and are less likely to be injured during shearing.<br><br>The kind and color of fleece depends on the animal species. Some even produce two colors at once!<br><br><strong>Configuraton</strong><br><br>Which species of animal can be sheared depends on your mod config. To configure this, and to activate the config, <strong><font color='#4080a0'>ConfigLib</font></strong> and <strong><font color='#4080a0'>ImGui</font></strong> need to be installed. <br>By default, bighorn sheep, goats, gazelle, elks, moose as well as deer can be shorn.",
+
+	"wool:gamemechanicinfo-woolknitting-title":			"Game Mechanic: Colored Wool & Knitting",
+	"wool:gamemechanicinfo-woolknitting-text": 			"<strong>Wool and Knitting</strong><br><br>To craft wool, wash raw animal fleece with lime water. The resulting wool fibers can then be combined into wool twine, or sometimes used directly for knitting. <br><br><strong>Colored Wool</strong><br><br>To dye wool, you need either wool twine or wool cloth. Then mordant these with either diluted borax, chromite or cassiterite in a barrel. The mordanted twine or cloth can then be sealed in a barrel with a dye of your choice.",
+
+	"wool:item-fleece-mohair-plain":				"Mohair fleece",
+	"wool:item-fleece-muskox-brown":				"Qiviut fleece",
+	"wool:item-fleece-goat-plain":					"Goat fleece",
+	"wool:item-fleece-goat-black":					"Black goat fleece",
+	"wool:item-fleece-goat-brown":					"Brown goat fleece",
+	"wool:item-fleece-goat-gray":					"Gray goat fleece",
+	"wool:item-fleece-goat-yellow":					"Yellow goat fleece",
+	"wool:item-fleece-sheep-plain":					"Sheep fleece",
+	"wool:item-fleece-sheep-gray":					"Gray sheep fleece",
+
+	"wool:item-fleece-moose-brown":					"Moose fleece",
+	"wool:item-fleece-gazelle-plain":				"Gazelle fleece",
+	"wool:item-fleece-gazelle-yellow":				"Yellow gazelle fleece",
+	"wool:item-fleece-deer-lightbrown":				"Lightbrown deer fleece",
+	"wool:item-fleece-deer-redbrown":				"Redbrown deer fleece",
+
+	"wool:itemdesc-fleece-mohair-plain":				"Raw angora goat hair.",
+	"wool:itemdesc-fleece-muskox-brown":				"Raw brown musk ox fleece.",
+	"wool:itemdesc-fleece-goat-plain":				"Raw lightly-colored goat fleece.",
+	"wool:itemdesc-fleece-goat-black":				"Raw black goat fleece.",
+	"wool:itemdesc-fleece-goat-brown":				"Raw brown goat fleece.",
+	"wool:itemdesc-fleece-goat-gray":				"Raw gray goat fleece.",
+	"wool:itemdesc-fleece-goat-yellow":				"Raw yellow goat fleece, shimmering golden.",
+	"wool:itemdesc-fleece-sheep-plain":				"Raw sheep fleece.",
+	"wool:itemdesc-fleece-sheep-gray":				"Raw gray sheep fleece.",
+
+	"wool:itemdesc-fleece-moose-brown":				"Raw moose hair.",
+	"wool:itemdesc-fleece-deer-lightbrown":				"Raw soft, lighter colored deer hair, usually from the underbelly.",
+	"wool:itemdesc-fleece-deer-redbrown":				"Raw soft reddish brown deer hair.",
+	"wool:itemdesc-fleece-gazelle-plain":				"Raw soft gazelle hair from the underbelly.",
+	"wool:itemdesc-fleece-gazelle-yellow":				"Raw short yellow gazelle hair.",
+
+	"wool:handbook-item-fleece":					"Quite dirty and smelly, needs to be washed before it can be used.",
+
+
+	"wool:item-fibers-mohair-plain":				"Mohair fibers",
+	"wool:item-fibers-muskox-brown":				"Qiviut fibers",
+	"wool:item-fibers-goat-plain":					"Goat fibers",
+	"wool:item-fibers-goat-black":					"Black goat fibers",
+	"wool:item-fibers-goat-brown":					"Brown goat fibers",
+	"wool:item-fibers-goat-gray":					"Gray goat fibers",
+	"wool:item-fibers-goat-yellow":					"Yellow goat fibers",
+	"wool:item-fibers-sheep-plain":					"Sheep fibers",
+	"wool:item-fibers-sheep-gray":					"Gray sheep fibers",
+
+	"wool:item-fibers-moose-brown":					"Moose fibers",
+	"wool:item-fibers-gazelle-plain":				"Gazelle fibers",
+	"wool:item-fibers-gazelle-yellow":				"Yellow gazelle fibers",
+	"wool:item-fibers-deer-lightbrown":				"Lightbrown deer fibers",
+	"wool:item-fibers-deer-redbrown":				"Redbrown deer fibers",
+
+	"wool:itemdesc-fibers-mohair-plain":				"Lightweight and fluffy natural fibers from angora goats.",
+	"wool:itemdesc-fibers-muskox-brown":				"Lightweight and fluffy natural fibers from musk oxen.",
+	"wool:itemdesc-fibers-sheep-plain":				"Natural fibers from sheep.",
+	"wool:itemdesc-fibers-sheep-gray":				"Grayish natural fibers from sheep.",
+	"wool:itemdesc-fibers-goat-plain":				"Light natural fibers from goats.",
+	"wool:itemdesc-fibers-goat-black":				"Black natural fibers from goats.",
+	"wool:itemdesc-fibers-goat-brown":				"Brown natural fibers from goats.",
+	"wool:itemdesc-fibers-goat-gray":				"Grayish natural fibers from goats.",
+	"wool:itemdesc-fibers-goat-yellow":				"Yellow natural fibers from goats.",
+
+	"wool:itemdesc-fibers-moose-brown":				"Natural fibers from a moose",
+	"wool:itemdesc-fibers-gazelle-plain":				"Natural underbelly gazelle fibers",
+	"wool:itemdesc-fibers-gazelle-yellow":				"Natural upperside gazelle fibers",
+	"wool:itemdesc-fibers-deer-lightbrown":				"Natural fibers from a lightbrown deer coat",
+	"wool:itemdesc-fibers-deer-redbrown":				"Natural fibers from a redbrown deer coat",
+
+	"wool:handbook-item-fibers":					"Can be spun into twine and woolen cloth.",
+
+	"wool:item-twine-wool-mordant":					"Mordanted wool twine",
+
+	"wool:item-twine-wool-plain":					"Wool twine",
+	"wool:item-twine-wool-black":					"Black wool twine",
+	"wool:item-twine-wool-blue":					"Blue wool twine",
+	"wool:item-twine-wool-brown":					"Brown wool twine",
+	"wool:item-twine-wool-gray":					"Gray wool twine",
+	"wool:item-twine-wool-green":					"Green wool twine",
+	"wool:item-twine-wool-orange":					"Orange wool twine",
+	"wool:item-twine-wool-pink":					"Pink wool twine",
+	"wool:item-twine-wool-purple":					"Purple wool twine",
+	"wool:item-twine-wool-red":					"Red wool twine",
+	"wool:item-twine-wool-white":					"White wool twine",
+	"wool:item-twine-wool-yellow":					"Yellow wool twine",
+
+	"wool:itemdesc-twine-wool-*":					"Finely spun wool twine",
+
+	"wool:handbook-item-twine":					"Not very strong, but creates wonderful fluffy and cozy wool.",
+
+	"wool:item-clothes-upperbodyover-sweater-mohair-plain-white":		"White mohair sweater",
+	"wool:itemdesc-clothes-upperbodyover-sweater-mohair-*":			"<font color='#99c9f9'><i>Very fluffy!</i></font><br>",
+	"game:handbook-sweater-mohair-plain-white":				"Knitted from the finest white angora goat wool.",
+
+	"wool:item-clothes-upperbodyover-sweater-wool-plain-pinkgray":		"Pink-gray sweater",
+	"wool:item-clothes-upperbodyover-sweater-wool-plain-brown":		"Plain brown sweater",
+	"wool:item-clothes-upperbodyover-sweater-wool-plain-bluebrown":		"Blue-and-brown sweater",
+	"wool:item-clothes-upperbodyover-sweater-wool-plain-gray":		"Gray sweater",
+	"wool:item-clothes-upperbodyover-sweater-wool-plain-white":		"Lightgrey sweater",
+
+	"wool:itemdesc-clothes-upperbodyover-sweater-wool-plain-gray":		"<font color='#99c9f9'><i>Herder's durable workwear for cold days.</i></font><br>",
+	"wool:itemdesc-clothes-upperbodyover-sweater-wool-plain-white":		"<font color='#99c9f9'><i>Only worn on Sundays.</i></font><br>",
+
+	"wool:item-clothes-upperbodyover-sweater-wool-plain-bluered":		"Nordic sweater",
+	"wool:itemdesc-clothes-upperbodyover-sweater-wool-plain-bluered":	"<font color='#99c9f9'><i>Dark blue like the cold northern nights, bright like the snow in the forests, dark red like the blood of the animals spilled on the ground.</i></font><br>",
+	"game:handbook-sweater-wool-plain-bluered":				"Protects from frosty nights in the polar regions and elsewhere.",
+
+	"wool:item-clothes-upperbodyover-sweater-wool-fishbone-brown":		"Very fine brown sweater",
+	"wool:itemdesc-clothes-upperbodyover-sweater-wool-fishbone-*":		"<font color='#99c9f9'><i>Very stylish.</i></font><br>",
+	"game:handbook-sweater-wool-fishbone-brown":				"Three different expensive wool types combined into one fine piece of knitwear.",
+
+	"wool:item-clothes-upperbodyover-sweater-qivuit-plain-brown":		"Lightbrown sweater",
+	"wool:itemdesc-clothes-upperbodyover-sweater-qivuit-plain-brown":	"<font color='#c99979'><i>Smells manly.</i></font><br>",
+	"game:handbook-sweater-qivuit-plain-brown":				"Rare and expensive musk ox wool knitted into excellence.",
+
+	"game:handbook-sweater":						"Knitted from warm and cozy wool.",
+
+	"wool:blockdesc-wool-*":						"Can be used as decor.",
+
+	"wool:block-wool-plain":						"Plain wool",
+	"wool:block-wool-black":						"Black wool",
+	"wool:block-wool-blue":							"Blue wool",
+	"wool:block-wool-brown":						"Brown wool",
+	"wool:block-wool-gray":							"Gray wool",
+	"wool:block-wool-green":						"Green wool",
+	"wool:block-wool-orange":						"Orange wool",
+	"wool:block-wool-pink":							"Pink wool",
+	"wool:block-wool-purple":						"Purple wool",
+	"wool:block-wool-red":							"Red wool",
+	"wool:block-wool-white":						"White wool",
+	"wool:block-wool-yellow":						"Yellow wool",
+
+	"wool:item-cloth-wool-mordant":						"Mordanted wool cloth",
+
+	"wool:item-cloth-wool-plain":						"Plain wool cloth",
+	"wool:item-cloth-wool-black":						"Black wool cloth",
+	"wool:item-cloth-wool-blue":						"Blue wool cloth",
+	"wool:item-cloth-wool-brown":						"Brown wool cloth",
+	"wool:item-cloth-wool-gray":						"Gray wool cloth",
+	"wool:item-cloth-wool-green":						"Green wool cloth",
+	"wool:item-cloth-wool-orange":						"Orange wool cloth",
+	"wool:item-cloth-wool-pink":						"Pink wool cloth",
+	"wool:item-cloth-wool-purple":						"Purple wool cloth",
+	"wool:item-cloth-wool-red":						"Red wool cloth",
+	"wool:item-cloth-wool-white":						"White wool cloth",
+	"wool:item-cloth-wool-yellow":						"Yellow wool cloth",
+
+	"wool:item-kneedle-wood":						"Knitting needles (Wood)",
+	"wool:item-kneedle-horn":						"Knitting needles (Horn)",
+	"wool:item-kneedle-bone":						"Knitting needles (Bone)"
+}

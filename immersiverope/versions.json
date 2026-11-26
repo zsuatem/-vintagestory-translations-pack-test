@@ -1,0 +1,263 @@
+{
+  "project": "immersiverope",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.0.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/manualrope/lang/en.json",
+          "sha256": "5f206fd67deb6a06122baa30acd216dc36e9a4f462e047f003495477e62dea65"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.4",
+          "version": "0.0.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-11T12:16:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.0.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/manualrope/lang/en.json",
+          "sha256": "2fc10ea44c59e8ccf7e19c69c7a740e0f3456cae7dd8818cce1043a3336d2938"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-07T13:03:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-07T21:23:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-09T10:58:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.3",
+          "version": "1.0.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-10T18:23:22Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.0.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/manualrope/lang/en.json",
+          "sha256": "afea7cf7c4097b19cbf11ef1dd87f4cb43461948e4862615c2f63f3f2524382d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.4",
+          "version": "1.0.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-15T10:58:16Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.0.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/immersiverope/lang/en.json",
+          "sha256": "49072956f5b0f619e31cb8e5b9f840df78e40aa84611f4eae1a6b0daf46e0cf9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.5",
+          "version": "1.0.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-16T11:32:45Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.6",
+          "version": "1.0.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-16T16:51:27Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.0.7",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/immersiverope/lang/en.json",
+          "sha256": "4fd00d46ce31de68d9fe0f2a2935c58b117d644220d527a82bce2a59a3a40ce6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.7",
+          "version": "1.0.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-21T12:56:10Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

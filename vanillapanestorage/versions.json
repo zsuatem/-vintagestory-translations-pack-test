@@ -1,0 +1,488 @@
+{
+  "project": "vanillapanestorage",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.0.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "6cb0924530c5805e3734170478f07e77f4c9c7c8afe75638680d473fb136c644"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.2",
+          "version": "0.0.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "0.0.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "bf45523f84636a14947f051d3bad7cdd737bcfa516cfbec33e2d6784404c751f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.3",
+          "version": "0.0.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.4",
+          "version": "0.0.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.5",
+          "version": "0.0.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.6",
+          "version": "0.0.6",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "0.0.8",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "cfa5ca934381579587fb3a4ba65bf335cfe02c2106adff3d1c92886728ac025d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.7",
+          "version": "0.0.7",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.8",
+          "version": "0.0.8",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.0.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "92eabf4de4613d0b40e270887e8c15aa297a648388898de68f6f018b1d059130"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.5.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "8b2a69cd0ca50eaadd374dad374ab5b1dc02765a7be5cbe59c5438e68179abb9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.0",
+          "version": "1.5.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.5.2",
+          "version": "1.5.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.5.45",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "08fbddd1d8f3406afaa87e0f3a1e388d957cc3d80fb550be85096c210b2999fe"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.3",
+          "version": "1.5.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.5.4",
+          "version": "1.5.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.5.5",
+          "version": "1.5.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.5.6",
+          "version": "1.5.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.5.45",
+          "version": "1.5.45",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.6.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "ff7aecd437e0776cf2770c75e2d30cf84ebe98a10196032c1c42bc36cb395c69"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.0",
+          "version": "1.6.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.6.1",
+          "version": "1.6.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.8.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "3ea497638474a4d093d3bf492b9915237f1c88a3515975203cd820527d7f1123"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.0",
+          "version": "1.7.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.7.1",
+          "version": "1.7.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.7.2",
+          "version": "1.7.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.7.3",
+          "version": "1.7.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.8.0",
+          "version": "1.8.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.8.1",
+          "version": "1.8.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.8.2",
+          "version": "1.8.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.8.3",
+          "version": "1.8.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.8.4",
+          "version": "1.8.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "1.8.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/vanillapanestorage/lang/en.json",
+          "sha256": "45d971d198f4a37c25f0b18345f67f707590d44acfa62035d5a44a1d18b8d5df"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.8.5",
+          "version": "1.8.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    }
+  ]
+}
