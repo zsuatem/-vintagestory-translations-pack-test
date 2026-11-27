@@ -1,0 +1,13 @@
+{
+ "item-apple": "Red apple",
+ "item-pear": "Pear",
+ "hint-greeting": "Hello <font color=\"red\">world",
+ "item-fishcount": "Found {0} fish",
+ "item-copperpick": "Copper pick",
+ "item-hoe-copper": "Copper hoe",
+ "item-hoe-iron": "Iron hoe",
+ "item-hoe-tin": "Tin hoe",
+ "item-hoe-silver": "Silver hoe",
+ "item-hoe-gold": "Gold hoe",
+ "item-hoe-steel": "Steel hoe"
+}

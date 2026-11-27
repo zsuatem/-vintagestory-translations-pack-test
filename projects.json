@@ -3,6 +3,7 @@
     "slug": "aculinaryartillery",
     "name": "A Culinary Artillery",
     "kind": "Mod",
+    "path": "mods/aculinaryartillery",
     "modId": "aculinaryartillery",
     "formerModIds": [],
     "assetId": "4151"
@@ -11,6 +12,7 @@
     "slug": "ageofflax",
     "name": "Age of Flax",
     "kind": "Mod",
+    "path": "mods/ageofflax",
     "modId": "ageofflax",
     "formerModIds": [],
     "assetId": "33768"
@@ -19,6 +21,7 @@
     "slug": "allclasses",
     "name": "All Classes",
     "kind": "Mod",
+    "path": "mods/allclasses",
     "modId": "allclasses",
     "formerModIds": [
       "Allclasses"
@@ -29,6 +32,7 @@
     "slug": "ancientarmory",
     "name": "Ancient Armory",
     "kind": "Mod",
+    "path": "mods/ancientarmory",
     "modId": "ancientarmory",
     "formerModIds": [],
     "assetId": "11246"
@@ -37,6 +41,7 @@
     "slug": "apanserbjornstory",
     "name": "A Panserbjørn Story",
     "kind": "Mod",
+    "path": "mods/apanserbjornstory",
     "modId": "apanserbjornstory",
     "formerModIds": [],
     "assetId": "10288"
@@ -45,6 +50,7 @@
     "slug": "apelanterns",
     "name": "More Lanterns",
     "kind": "Mod",
+    "path": "mods/apelanterns",
     "modId": "apelanterns",
     "formerModIds": [],
     "assetId": "14471"
@@ -53,6 +59,7 @@
     "slug": "armory",
     "name": "Combat Overhaul Armory",
     "kind": "Mod",
+    "path": "mods/armory",
     "modId": "armory",
     "formerModIds": [],
     "assetId": null
@@ -61,6 +68,7 @@
     "slug": "arrowbarrels",
     "name": "Arrow Barrels",
     "kind": "Mod",
+    "path": "mods/arrowbarrels",
     "modId": "arrowbarrels",
     "formerModIds": [],
     "assetId": "28197"
@@ -69,6 +77,7 @@
     "slug": "attributerenderinglibrary",
     "name": "Attribute Rendering Library",
     "kind": "Mod",
+    "path": "mods/attributerenderinglibrary",
     "modId": "attributerenderinglibrary",
     "formerModIds": [],
     "assetId": "26831"
@@ -77,6 +86,7 @@
     "slug": "atwatersedge",
     "name": "At Waters Edge",
     "kind": "Mod",
+    "path": "mods/atwatersedge",
     "modId": "atwatersedge",
     "formerModIds": [],
     "assetId": "4593"
@@ -85,6 +95,7 @@
     "slug": "automapmarkers",
     "name": "Auto Map Markers",
     "kind": "Mod",
+    "path": "mods/automapmarkers",
     "modId": "egocaribautomapmarkers",
     "formerModIds": [],
     "assetId": "797"
@@ -93,6 +104,7 @@
     "slug": "axleinblocks",
     "name": "Axle in blocks",
     "kind": "Mod",
+    "path": "mods/axleinblocks",
     "modId": "axleinblocks",
     "formerModIds": [],
     "assetId": "1809"
@@ -101,6 +113,7 @@
     "slug": "bauxitealuminum",
     "name": "Aluminum From Bauxite",
     "kind": "Mod",
+    "path": "mods/bauxitealuminum",
     "modId": "bauxitealuminum",
     "formerModIds": [],
     "assetId": "27432"
@@ -109,6 +122,7 @@
     "slug": "bookbinders",
     "name": "Bookbinders",
     "kind": "Mod",
+    "path": "mods/bookbinders",
     "modId": "bookbinders",
     "formerModIds": [],
     "assetId": "13898"
@@ -117,6 +131,7 @@
     "slug": "bradyladders",
     "name": "Improved Ladders",
     "kind": "Mod",
+    "path": "mods/bradyladders",
     "modId": "bradyladder",
     "formerModIds": [],
     "assetId": "16048"
@@ -125,6 +140,7 @@
     "slug": "brainfreeze",
     "name": "Brain Freeze",
     "kind": "Mod",
+    "path": "mods/brainfreeze",
     "modId": "brainfreeze",
     "formerModIds": [],
     "assetId": "17150"
@@ -133,6 +149,7 @@
     "slug": "braziers",
     "name": "Braziers",
     "kind": "Mod",
+    "path": "mods/braziers",
     "modId": "hqzlights",
     "formerModIds": [],
     "assetId": "371"
@@ -141,6 +158,7 @@
     "slug": "brickmold",
     "name": "Brick and Shingles Mold",
     "kind": "Mod",
+    "path": "mods/brickmold",
     "modId": "brickmold",
     "formerModIds": [],
     "assetId": "15935"
@@ -149,6 +167,7 @@
     "slug": "bulkmoldsmod",
     "name": "Bulk Molds",
     "kind": "Mod",
+    "path": "mods/bulkmoldsmod",
     "modId": "bulkmoldsmod",
     "formerModIds": [],
     "assetId": "38101"
@@ -157,6 +176,7 @@
     "slug": "butchering",
     "name": "Butchering",
     "kind": "Mod",
+    "path": "mods/butchering",
     "modId": "butchering",
     "formerModIds": [],
     "assetId": "7966"
@@ -165,6 +185,7 @@
     "slug": "canjewelry",
     "name": "C&N Jewelry",
     "kind": "Mod",
+    "path": "mods/canjewelry",
     "modId": "canjewelry",
     "formerModIds": [],
     "assetId": "5539"
@@ -173,6 +194,7 @@
     "slug": "capes",
     "name": "Heraldry : Capes",
     "kind": "Mod",
+    "path": "mods/capes",
     "modId": "capes",
     "formerModIds": [],
     "assetId": "28940"
@@ -181,6 +203,7 @@
     "slug": "cartwrightscaravan",
     "name": "Cartwright´s Caravan",
     "kind": "Mod",
+    "path": "mods/cartwrightscaravan",
     "modId": "cartwrightscaravan",
     "formerModIds": [],
     "assetId": "20899"
@@ -189,6 +212,7 @@
     "slug": "cats",
     "name": "Cats",
     "kind": "Mod",
+    "path": "mods/cats",
     "modId": "cats",
     "formerModIds": [],
     "assetId": "1622"
@@ -197,6 +221,7 @@
     "slug": "clothiersheirlooms",
     "name": "Clothier's Heirlooms",
     "kind": "Mod",
+    "path": "mods/clothiersheirlooms",
     "modId": "clothierheirloomsmod",
     "formerModIds": [],
     "assetId": "35308"
@@ -205,6 +230,7 @@
     "slug": "combatoverhaul",
     "name": "Combat Overhaul",
     "kind": "Mod",
+    "path": "mods/combatoverhaul",
     "modId": "combatoverhaul",
     "formerModIds": [],
     "assetId": null
@@ -213,6 +239,7 @@
     "slug": "configlib",
     "name": "Config lib",
     "kind": "Mod",
+    "path": "mods/configlib",
     "modId": "configlib",
     "formerModIds": [],
     "assetId": "9551"
@@ -221,6 +248,7 @@
     "slug": "craftablecartographyfork",
     "name": "Craftable Cartography Fork",
     "kind": "Mod",
+    "path": "mods/craftablecartographyfork",
     "modId": "craftablecartographyfork",
     "formerModIds": [
       "CraftableCartography_fork"
@@ -231,6 +259,7 @@
     "slug": "deepveinasbestos",
     "name": "Deepvein: Asbestos",
     "kind": "Mod",
+    "path": "mods/deepveinasbestos",
     "modId": "deepveinasbestos",
     "formerModIds": [],
     "assetId": "27244"
@@ -239,6 +268,7 @@
     "slug": "destroyeverthing",
     "name": "Some Disassembly Required (WIP)",
     "kind": "Mod",
+    "path": "mods/destroyeverthing",
     "modId": "somedisassemblyrequired",
     "formerModIds": [],
     "assetId": "22104"
@@ -247,6 +277,7 @@
     "slug": "detailedanimals",
     "name": "Truth and Beauty: Detailed Animals",
     "kind": "Mod",
+    "path": "mods/detailedanimals",
     "modId": "detailedanimals",
     "formerModIds": [],
     "assetId": "14707"
@@ -255,6 +286,7 @@
     "slug": "dressmakers",
     "name": "Dressmakers",
     "kind": "Mod",
+    "path": "mods/dressmakers",
     "modId": "dressmakers",
     "formerModIds": [],
     "assetId": "12621"
@@ -263,6 +295,7 @@
     "slug": "em",
     "name": "Expanded Matter",
     "kind": "Mod",
+    "path": "mods/em",
     "modId": "em",
     "formerModIds": [],
     "assetId": "2086"
@@ -271,6 +304,7 @@
     "slug": "enhancedhandbook",
     "name": "Enhanced Handbook",
     "kind": "Mod",
+    "path": "mods/enhancedhandbook",
     "modId": "enhancedhandbook",
     "formerModIds": [],
     "assetId": "31745"
@@ -279,6 +313,7 @@
     "slug": "expandedfoods",
     "name": "Expanded Foods: Core",
     "kind": "Mod",
+    "path": "mods/expandedfoods",
     "modId": "expandedfoods",
     "formerModIds": [],
     "assetId": "28"
@@ -287,6 +322,7 @@
     "slug": "expandedstomach",
     "name": "Expanded Stomach",
     "kind": "Mod",
+    "path": "mods/expandedstomach",
     "modId": "expandedstomach",
     "formerModIds": [],
     "assetId": "27056"
@@ -295,6 +331,7 @@
     "slug": "explosives",
     "name": "Explosives",
     "kind": "Mod",
+    "path": "mods/explosives",
     "modId": "explosive",
     "formerModIds": [],
     "assetId": "13739"
@@ -303,6 +340,7 @@
     "slug": "farseer",
     "name": "Farseer",
     "kind": "Mod",
+    "path": "mods/farseer",
     "modId": "farseer",
     "formerModIds": [],
     "assetId": "22371"
@@ -311,6 +349,7 @@
     "slug": "feverstonehorses",
     "name": "Feverstone's Horses",
     "kind": "Mod",
+    "path": "mods/feverstonehorses",
     "modId": "feverstonehorses",
     "formerModIds": [],
     "assetId": "2395"
@@ -319,6 +358,7 @@
     "slug": "fieldsofsalt",
     "name": "Fields of Salt",
     "kind": "Mod",
+    "path": "mods/fieldsofsalt",
     "modId": "fieldsofsalt",
     "formerModIds": [],
     "assetId": "5633"
@@ -327,6 +367,7 @@
     "slug": "firestarters",
     "name": "Salty´s Firestarters",
     "kind": "Mod",
+    "path": "mods/firestarters",
     "modId": "firestarters",
     "formerModIds": [],
     "assetId": "17112"
@@ -335,6 +376,7 @@
     "slug": "foodshelves",
     "name": "Food Shelves",
     "kind": "Mod",
+    "path": "mods/foodshelves",
     "modId": "foodshelves",
     "formerModIds": [],
     "assetId": "13865"
@@ -343,6 +385,7 @@
     "slug": "fox",
     "name": "Fox Taming",
     "kind": "Mod",
+    "path": "mods/fox",
     "modId": "foxtaming",
     "formerModIds": [],
     "assetId": "3215"
@@ -351,6 +394,7 @@
     "slug": "fromgoldencombs",
     "name": "From Golden Combs",
     "kind": "Mod",
+    "path": "mods/fromgoldencombs",
     "modId": "fromgoldencombs",
     "formerModIds": [],
     "assetId": "1373"
@@ -359,6 +403,7 @@
     "slug": "fueledwearablelights",
     "name": "Fueled Wearable Lights",
     "kind": "Mod",
+    "path": "mods/fueledwearablelights",
     "modId": "fueledwearablelights",
     "formerModIds": [],
     "assetId": null
@@ -367,6 +412,7 @@
     "slug": "genelib",
     "name": "Genelib",
     "kind": "Mod",
+    "path": "mods/genelib",
     "modId": "genelib",
     "formerModIds": [],
     "assetId": "24171"
@@ -375,6 +421,7 @@
     "slug": "geologyaddons",
     "name": "Geology Additions",
     "kind": "Mod",
+    "path": "mods/geologyaddons",
     "modId": "geoaddons",
     "formerModIds": [],
     "assetId": "8054"
@@ -383,6 +430,7 @@
     "slug": "gourmand",
     "name": "Gourmand",
     "kind": "Mod",
+    "path": "mods/gourmand",
     "modId": "gourmand",
     "formerModIds": [],
     "assetId": "14390"
@@ -391,6 +439,7 @@
     "slug": "harepet",
     "name": "Pet Hare",
     "kind": "Mod",
+    "path": "mods/harepet",
     "modId": "harepet",
     "formerModIds": [],
     "assetId": "21182"
@@ -399,6 +448,7 @@
     "slug": "heraldry",
     "name": "Heraldry : Core",
     "kind": "Mod",
+    "path": "mods/heraldry",
     "modId": "heraldry",
     "formerModIds": [],
     "assetId": "29070"
@@ -407,6 +457,7 @@
     "slug": "heraldrybanners",
     "name": "Heraldry : Banners",
     "kind": "Mod",
+    "path": "mods/heraldrybanners",
     "modId": "heraldrybanners",
     "formerModIds": [],
     "assetId": "30742"
@@ -415,6 +466,7 @@
     "slug": "herbarium",
     "name": "Herbarium",
     "kind": "Mod",
+    "path": "mods/herbarium",
     "modId": "herbarium",
     "formerModIds": [],
     "assetId": "8496"
@@ -423,6 +475,7 @@
     "slug": "hydrateordiedrate",
     "name": "Hydrate or Diedrate",
     "kind": "Mod",
+    "path": "mods/hydrateordiedrate",
     "modId": "hydrateordiedrate",
     "formerModIds": [],
     "assetId": "13245"
@@ -431,6 +484,7 @@
     "slug": "imgui",
     "name": "ImGui",
     "kind": "Mod",
+    "path": "mods/imgui",
     "modId": "vsimgui",
     "formerModIds": [],
     "assetId": "9329"
@@ -439,6 +493,7 @@
     "slug": "immersiverope",
     "name": "Immersive Rope Crafting",
     "kind": "Mod",
+    "path": "mods/immersiverope",
     "modId": "immersiverope",
     "formerModIds": [
       "manualrope"
@@ -449,6 +504,7 @@
     "slug": "improvedhandbookrecipes",
     "name": "Improved Handbook Recipes",
     "kind": "Mod",
+    "path": "mods/improvedhandbookrecipes",
     "modId": "improvedhandbookrecipes",
     "formerModIds": [],
     "assetId": "14885"
@@ -457,6 +513,7 @@
     "slug": "indappledgroves",
     "name": "In Dappled Groves",
     "kind": "Mod",
+    "path": "mods/indappledgroves",
     "modId": "indappledgroves",
     "formerModIds": [],
     "assetId": "4353"
@@ -465,6 +522,7 @@
     "slug": "jackscomposting",
     "name": "Jack's Composting",
     "kind": "Mod",
+    "path": "mods/jackscomposting",
     "modId": "jackscomposting",
     "formerModIds": [],
     "assetId": "15250"
@@ -473,6 +531,7 @@
     "slug": "japanesearchitecture",
     "name": "Japanese Architecture",
     "kind": "Mod",
+    "path": "mods/japanesearchitecture",
     "modId": "japanesearchitecture",
     "formerModIds": [],
     "assetId": "23865"
@@ -481,6 +540,7 @@
     "slug": "jaunt",
     "name": "Jaunt: Entity Movement System",
     "kind": "Mod",
+    "path": "mods/jaunt",
     "modId": "jaunt",
     "formerModIds": [],
     "assetId": "25170"
@@ -489,6 +549,7 @@
     "slug": "jsonpatcheslib",
     "name": "JSON Patches lib",
     "kind": "Mod",
+    "path": "mods/jsonpatcheslib",
     "modId": "jsonpatcheslib",
     "formerModIds": [],
     "assetId": "41772"
@@ -497,6 +558,7 @@
     "slug": "materialneeds",
     "name": "Material Needs",
     "kind": "Mod",
+    "path": "mods/materialneeds",
     "modId": "materialneeds",
     "formerModIds": [
       "morecolors"
@@ -507,6 +569,7 @@
     "slug": "materialneedsflowers",
     "name": "Material Needs: Flowers",
     "kind": "Mod",
+    "path": "mods/materialneedsflowers",
     "modId": "mnflowers",
     "formerModIds": [],
     "assetId": "37673"
@@ -515,6 +578,7 @@
     "slug": "materialneedsgeology",
     "name": "Material Needs: Geology",
     "kind": "Mod",
+    "path": "mods/materialneedsgeology",
     "modId": "mngeology",
     "formerModIds": [],
     "assetId": "37407"
@@ -523,6 +587,7 @@
     "slug": "mechanicalwoodsplitter",
     "name": "Helve Axe addon for In Dappled Groves",
     "kind": "Mod",
+    "path": "mods/mechanicalwoodsplitter",
     "modId": "mechanicalwoodsplitter",
     "formerModIds": [],
     "assetId": "15878"
@@ -531,6 +596,7 @@
     "slug": "metaltongs",
     "name": "Metal Tongs [OBSOLETE]",
     "kind": "Mod",
+    "path": "mods/metaltongs",
     "modId": "metaltongs",
     "formerModIds": [],
     "assetId": "6516"
@@ -539,6 +605,7 @@
     "slug": "millwright",
     "name": "Millwright",
     "kind": "Mod",
+    "path": "mods/millwright",
     "modId": "millwright",
     "formerModIds": [],
     "assetId": "7016"
@@ -547,6 +614,7 @@
     "slug": "mycodiversity",
     "name": "Mycodiversity",
     "kind": "Mod",
+    "path": "mods/mycodiversity",
     "modId": "mycodiversity",
     "formerModIds": [],
     "assetId": "12066"
@@ -555,6 +623,7 @@
     "slug": "nbcartographer",
     "name": "Cartographer",
     "kind": "Mod",
+    "path": "mods/nbcartographer",
     "modId": "nbcartographer",
     "formerModIds": [],
     "assetId": "10012"
@@ -563,6 +632,7 @@
     "slug": "olla",
     "name": "Olla",
     "kind": "Mod",
+    "path": "mods/olla",
     "modId": "olla",
     "formerModIds": [],
     "assetId": "34157"
@@ -571,6 +641,7 @@
     "slug": "overhaullib",
     "name": "Overhaul lib",
     "kind": "Mod",
+    "path": "mods/overhaullib",
     "modId": "overhaullib",
     "formerModIds": [],
     "assetId": "22381"
@@ -579,6 +650,7 @@
     "slug": "packyourshovel",
     "name": "Pack Your Shovel",
     "kind": "Mod",
+    "path": "mods/packyourshovel",
     "modId": "packyourshovel",
     "formerModIds": [],
     "assetId": "26593"
@@ -587,6 +659,7 @@
     "slug": "palisadescontinued",
     "name": "Palisades Continued",
     "kind": "Mod",
+    "path": "mods/palisadescontinued",
     "modId": "palisademod2",
     "formerModIds": [],
     "assetId": "30776"
@@ -595,6 +668,7 @@
     "slug": "petai",
     "name": "Pet AI",
     "kind": "Mod",
+    "path": "mods/petai",
     "modId": "petai",
     "formerModIds": [],
     "assetId": "1618"
@@ -603,6 +677,7 @@
     "slug": "playerlistrevived",
     "name": "Playerlist Revived",
     "kind": "Mod",
+    "path": "mods/playerlistrevived",
     "modId": "playerlistrevived",
     "formerModIds": [],
     "assetId": "38228"
@@ -611,6 +686,7 @@
     "slug": "postsandbeams",
     "name": "Posts and Beams",
     "kind": "Mod",
+    "path": "mods/postsandbeams",
     "modId": "postsandbeams",
     "formerModIds": [],
     "assetId": "5018"
@@ -619,6 +695,7 @@
     "slug": "primitivesurvival",
     "name": "Primitive Survival",
     "kind": "Mod",
+    "path": "mods/primitivesurvival",
     "modId": "primitivesurvival",
     "formerModIds": [],
     "assetId": "1238"
@@ -627,6 +704,7 @@
     "slug": "purposefulstorage",
     "name": "Purposeful Storage",
     "kind": "Mod",
+    "path": "mods/purposefulstorage",
     "modId": "purposefulstorage",
     "formerModIds": [],
     "assetId": "25347"
@@ -635,6 +713,7 @@
     "slug": "quicklimepk",
     "name": "Quicklime in Kiln",
     "kind": "Mod",
+    "path": "mods/quicklimepk",
     "modId": "quicklimepk",
     "formerModIds": [],
     "assetId": "5380"
@@ -643,6 +722,7 @@
     "slug": "quiversandsheaths",
     "name": "Quivers And Sheaths",
     "kind": "Mod",
+    "path": "mods/quiversandsheaths",
     "modId": "quiversandsheaths",
     "formerModIds": [],
     "assetId": null
@@ -651,6 +731,7 @@
     "slug": "realgrapes",
     "name": "Real Grapes",
     "kind": "Mod",
+    "path": "mods/realgrapes",
     "modId": "apegrapes",
     "formerModIds": [],
     "assetId": "15276"
@@ -659,6 +740,7 @@
     "slug": "realsmoke",
     "name": "Real Smoke",
     "kind": "Mod",
+    "path": "mods/realsmoke",
     "modId": "realsmoke",
     "formerModIds": [],
     "assetId": "27288"
@@ -667,6 +749,7 @@
     "slug": "rebuildablebloomery",
     "name": "Rebuildable Bloomery",
     "kind": "Mod",
+    "path": "mods/rebuildablebloomery",
     "modId": "rebuildablebloomery",
     "formerModIds": [],
     "assetId": "28386"
@@ -675,6 +758,7 @@
     "slug": "respawninfo",
     "name": "RespawnInfo",
     "kind": "Mod",
+    "path": "mods/respawninfo",
     "modId": "rpcommand",
     "formerModIds": [],
     "assetId": "7168"
@@ -683,6 +767,7 @@
     "slug": "rottingstorage",
     "name": "Rotting Storage",
     "kind": "Mod",
+    "path": "mods/rottingstorage",
     "modId": "rottingstorage",
     "formerModIds": [],
     "assetId": "29647"
@@ -691,6 +776,7 @@
     "slug": "seasonalbreeding",
     "name": "Truth and Beauty: Seasonal Animal Breeding",
     "kind": "Mod",
+    "path": "mods/seasonalbreeding",
     "modId": "seasonalbreeding",
     "formerModIds": [],
     "assetId": "33661"
@@ -699,6 +785,7 @@
     "slug": "shearlib",
     "name": "ShearLib",
     "kind": "Mod",
+    "path": "mods/shearlib",
     "modId": "shearlib",
     "formerModIds": [],
     "assetId": "14656"
@@ -707,6 +794,7 @@
     "slug": "simplemapmarkers",
     "name": "Simple Map Markers",
     "kind": "Mod",
+    "path": "mods/simplemapmarkers",
     "modId": "simplemapicons",
     "formerModIds": [],
     "assetId": "29327"
@@ -715,6 +803,7 @@
     "slug": "slowtox",
     "name": "SlowTox",
     "kind": "Mod",
+    "path": "mods/slowtox",
     "modId": "slowtox",
     "formerModIds": [],
     "assetId": "26245"
@@ -723,6 +812,7 @@
     "slug": "smithingplus",
     "name": "Smithing Plus",
     "kind": "Mod",
+    "path": "mods/smithingplus",
     "modId": "smithingplus",
     "formerModIds": [],
     "assetId": "15312"
@@ -731,6 +821,7 @@
     "slug": "snowshoes",
     "name": "Snowshoes",
     "kind": "Mod",
+    "path": "mods/snowshoes",
     "modId": "snowshoes",
     "formerModIds": [],
     "assetId": "25362"
@@ -739,6 +830,7 @@
     "slug": "spinningwheel",
     "name": "Immersive Fibercraft",
     "kind": "Mod",
+    "path": "mods/spinningwheel",
     "modId": "spinningwheel",
     "formerModIds": [
       "hpspinningwheel"
@@ -749,6 +841,7 @@
     "slug": "statushudcont",
     "name": "Status Hud Continued",
     "kind": "Mod",
+    "path": "mods/statushudcont",
     "modId": "statushudcont",
     "formerModIds": [],
     "assetId": "9817"
@@ -757,6 +850,7 @@
     "slug": "stonebakeoven",
     "name": "Stone Bake Oven",
     "kind": "Mod",
+    "path": "mods/stonebakeoven",
     "modId": "stonebakeoven",
     "formerModIds": [],
     "assetId": "6038"
@@ -765,6 +859,7 @@
     "slug": "stonequarry",
     "name": "Stone Quarry",
     "kind": "Mod",
+    "path": "mods/stonequarry",
     "modId": "stonequarry",
     "formerModIds": [],
     "assetId": "1592"
@@ -773,6 +868,7 @@
     "slug": "tailorsdelight",
     "name": "Tailor's Delight",
     "kind": "Mod",
+    "path": "mods/tailorsdelight",
     "modId": "tailorsdelight",
     "formerModIds": [],
     "assetId": "8600"
@@ -781,6 +877,7 @@
     "slug": "tameablelocusts",
     "name": "Locust Taming",
     "kind": "Mod",
+    "path": "mods/tameablelocusts",
     "modId": "tameablelocusts",
     "formerModIds": [],
     "assetId": "15349"
@@ -789,6 +886,7 @@
     "slug": "testdata-domykanie",
     "name": "TESTDATA Domykanie",
     "kind": "Mod",
+    "path": "mods/testdata-domykanie",
     "modId": "testdatadomykanie",
     "formerModIds": [],
     "assetId": null
@@ -797,6 +895,7 @@
     "slug": "testdata-r2-zrodla",
     "name": "TESTDATA r2 zrodla",
     "kind": "Mod",
+    "path": "mods/testdata-r2-zrodla",
     "modId": "testdatar2zrodla",
     "formerModIds": [],
     "assetId": null
@@ -805,6 +904,7 @@
     "slug": "testdata-reczny",
     "name": "TESTDATA Ręczny mod (edytowany)",
     "kind": "Mod",
+    "path": "mods/testdata-reczny",
     "modId": "testdatareczny2",
     "formerModIds": [
       "testdatareczny"
@@ -815,6 +915,7 @@
     "slug": "togglemousecontrol",
     "name": "Toggle Mouse Control",
     "kind": "Mod",
+    "path": "mods/togglemousecontrol",
     "modId": "togglemousecontrol",
     "formerModIds": [],
     "assetId": "22330"
@@ -823,6 +924,7 @@
     "slug": "toolsmith",
     "name": "Toolsmith",
     "kind": "Mod",
+    "path": "mods/toolsmith",
     "modId": "toolsmith",
     "formerModIds": [],
     "assetId": "22096"
@@ -831,6 +933,7 @@
     "slug": "vanillapanestorage",
     "name": "Vanilla Pane Storage",
     "kind": "Mod",
+    "path": "mods/vanillapanestorage",
     "modId": "vanillapanestorage",
     "formerModIds": [],
     "assetId": null
@@ -839,6 +942,7 @@
     "slug": "vigor",
     "name": "Vigor",
     "kind": "Mod",
+    "path": "mods/vigor",
     "modId": "vigor",
     "formerModIds": [],
     "assetId": "26142"
@@ -847,6 +951,7 @@
     "slug": "vintage-story",
     "name": "Vintage Story",
     "kind": "Game",
+    "path": "game/vintage-story",
     "modId": null,
     "formerModIds": [],
     "assetId": null
@@ -855,6 +960,7 @@
     "slug": "visorhelmets",
     "name": "Visored Helmets",
     "kind": "Mod",
+    "path": "mods/visorhelmets",
     "modId": "visorhelmets",
     "formerModIds": [],
     "assetId": "25742"
@@ -863,6 +969,7 @@
     "slug": "vsairshipmod",
     "name": "VS AIRSHIP MOD",
     "kind": "Mod",
+    "path": "mods/vsairshipmod",
     "modId": "vsairshipmod",
     "formerModIds": [],
     "assetId": "19992"
@@ -871,6 +978,7 @@
     "slug": "vsroofing",
     "name": "VS Roofing Mod",
     "kind": "Mod",
+    "path": "mods/vsroofing",
     "modId": "vsroofing",
     "formerModIds": [],
     "assetId": "30143"
@@ -879,6 +987,7 @@
     "slug": "walkingstick",
     "name": "Adventurer's Walking Stick",
     "kind": "Mod",
+    "path": "mods/walkingstick",
     "modId": "walkingstick",
     "formerModIds": [],
     "assetId": "34545"
@@ -887,6 +996,7 @@
     "slug": "waysearchpoint",
     "name": "WaySearchPoint",
     "kind": "Mod",
+    "path": "mods/waysearchpoint",
     "modId": "waysearchpoint",
     "formerModIds": [],
     "assetId": "25710"
@@ -895,6 +1005,7 @@
     "slug": "wearandtear",
     "name": "Wear And Tear",
     "kind": "Mod",
+    "path": "mods/wearandtear",
     "modId": "wearandtear",
     "formerModIds": [],
     "assetId": "16026"
@@ -903,6 +1014,7 @@
     "slug": "wepatch",
     "name": "Workbench Expansion Patch",
     "kind": "Mod",
+    "path": "mods/wepatch",
     "modId": "workbenchexpansionpatch",
     "formerModIds": [],
     "assetId": "18548"
@@ -911,6 +1023,7 @@
     "slug": "wildcraftfruit",
     "name": "Wildcraft: Fruits and Nuts",
     "kind": "Mod",
+    "path": "mods/wildcraftfruit",
     "modId": "wildcraftfruit",
     "formerModIds": [],
     "assetId": "8515"
@@ -919,6 +1032,7 @@
     "slug": "wildcraftherb",
     "name": "Wildcraft: Herbs and Spices",
     "kind": "Mod",
+    "path": "mods/wildcraftherb",
     "modId": "wildcraftherb",
     "formerModIds": [],
     "assetId": "10655"
@@ -927,6 +1041,7 @@
     "slug": "wildcrafttree",
     "name": "Wildcraft: Trees and Shrubs",
     "kind": "Mod",
+    "path": "mods/wildcrafttree",
     "modId": "wildcrafttree",
     "formerModIds": [],
     "assetId": "9909"
@@ -935,6 +1050,7 @@
     "slug": "windchimes",
     "name": "Wind Chimes",
     "kind": "Mod",
+    "path": "mods/windchimes",
     "modId": "windchimes",
     "formerModIds": [],
     "assetId": "24373"
@@ -943,6 +1059,7 @@
     "slug": "windowstorage",
     "name": "Window Storage",
     "kind": "Mod",
+    "path": "mods/windowstorage",
     "modId": "windowstorage",
     "formerModIds": [],
     "assetId": null
@@ -951,6 +1068,7 @@
     "slug": "wolftaming",
     "name": "Wolf Taming",
     "kind": "Mod",
+    "path": "mods/wolftaming",
     "modId": "wolftaming",
     "formerModIds": [],
     "assetId": "1520"
@@ -959,6 +1077,7 @@
     "slug": "woodlathe",
     "name": "Wood Lathe",
     "kind": "Mod",
+    "path": "mods/woodlathe",
     "modId": "lathemod",
     "formerModIds": [],
     "assetId": "29116"
@@ -967,6 +1086,7 @@
     "slug": "wool",
     "name": "Wool \uD83D\uDE75 More",
     "kind": "Mod",
+    "path": "mods/wool",
     "modId": "wool",
     "formerModIds": [],
     "assetId": "14220"
@@ -975,6 +1095,7 @@
     "slug": "wwaymarkers",
     "name": "Wilderlands Waymarkers",
     "kind": "Mod",
+    "path": "mods/wwaymarkers",
     "modId": "wwaymarkers",
     "formerModIds": [],
     "assetId": "19736"
@@ -983,6 +1104,7 @@
     "slug": "xinvtweaks",
     "name": "Xandus Inventory Tweaks",
     "kind": "Mod",
+    "path": "mods/xinvtweaks",
     "modId": "xinvtweaks",
     "formerModIds": [],
     "assetId": "367"

@@ -1,0 +1,189 @@
+{
+    "game:tabname-windowstorage": "Window Storage",
+    "block-windowstorage-aged-north": "Aged Sliding Window with Storage Shelf",
+    "block-windowstorage-acacia-north": "Acacia Sliding Window with Storage Shelf",
+    "block-windowstorage-baldcypress-north": "Baldcypress Sliding Window with Storage Shelf",
+    "block-windowstorage-birch-north": "Birch Sliding Window with Storage Shelf",
+    "block-windowstorage-ebony-north": "Ebony Sliding Window with Storage Shelf",
+    "block-windowstorage-kapok-north": "Kapok Sliding Window with Storage Shelf",
+    "block-windowstorage-larch-north": "Larch Sliding Window with Storage Shelf",
+    "block-windowstorage-maple-north": "Maple Sliding Window with Storage Shelf",
+    "block-windowstorage-oak-north": "Oak Sliding Window with Storage Shelf",
+    "block-windowstorage-pine-north": "Pine Sliding Window with Storage Shelf",
+    "block-windowstorage-purpleheart-north": "Purpleheart Sliding Window with Storage Shelf",
+    "block-windowstorage-redwood-north": "Redwood Sliding Window with Storage Shelf",
+    "block-windowstorage-walnut-north": "Walnut Sliding Window with Storage Shelf",
+    "blockdesc-windowstorage-aged-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-acacia-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-baldcypress-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-birch-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-ebony-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-kapok-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-larch-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-maple-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-oak-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-pine-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-purpleheart-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-redwood-north": "Can store 5 compatible items",
+    "blockdesc-windowstorage-walnut-north": "Can store 5 compatible items",
+
+    "block-windowstoragehopper-aged-north": "Aged Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-acacia-north": "Acacia Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-baldcypress-north": "Baldcypress Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-birch-north": "Birch Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-ebony-north": "Ebony Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-kapok-north": "Kapok Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-larch-north": "Larch Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-maple-north": "Maple Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-oak-north": "Oak Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-pine-north": "Pine Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-purpleheart-north": "Purpleheart Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-redwood-north": "Redwood Hopper Window with Storage Shelf",
+    "block-windowstoragehopper-walnut-north": "Walnut Hopper Window with Storage Shelf",
+    "blockdesc-windowstoragehopper-aged-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-acacia-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-baldcypress-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-birch-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-ebony-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-kapok-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-larch-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-maple-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-oak-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-pine-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-purpleheart-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-redwood-north": "Can store 5 compatible items",
+    "blockdesc-windowstoragehopper-walnut-north": "Can store 5 compatible items",
+
+    "block-windowstorage-sycamore-north": "Sycamore Window with Storage Shelf",
+    "blockdesc-windowstorage-sycamore-north": "Can store 5 compatible items",
+
+    "block-windowstorage-honeylocust-north": "Honey Locust Window with Storage Shelf",
+    "blockdesc-windowstorage-honeylocust-north": "Can store 5 compatible items",
+
+    "block-windowstorage-elm-north": "Elm Window with Storage Shelf",
+    "blockdesc-windowstorage-elm-north": "Can store 5 compatible items",
+
+    "block-windowstorage-beech-north": "Beech Window with Storage Shelf",
+    "blockdesc-windowstorage-beech-north": "Can store 5 compatible items",
+
+    "block-windowstorage-bearnut-north": "Bear Nut Window with Storage Shelf",
+    "blockdesc-windowstorage-bearnut-north": "Can store 5 compatible items",
+
+    "block-windowstorage-willow-north": "Willow Window with Storage Shelf",
+    "blockdesc-windowstorage-willow-north": "Can store 5 compatible items",
+
+    "block-windowstorage-poplar-north": "Poplar Window with Storage Shelf",
+    "blockdesc-windowstorage-poplar-north": "Can store 5 compatible items",
+
+    "block-windowstorage-linden-north": "Linden Window with Storage Shelf",
+    "blockdesc-windowstorage-linden-north": "Can store 5 compatible items",
+
+    "block-windowstorage-horsechestnut-north": "Horse Chestnut Window with Storage Shelf",
+    "blockdesc-windowstorage-horsechestnut-north": "Can store 5 compatible items",
+
+    "block-windowstorage-ash-north": "Ash Window with Storage Shelf",
+    "blockdesc-windowstorage-ash-north": "Can store 5 compatible items",
+
+    "block-windowstorage-chlorociboria-north": "Chlorociboria Window with Storage Shelf",
+    "blockdesc-windowstorage-chlorociboria-north": "Can store 5 compatible items",
+
+    "block-windowstorage-petrified-north": "Petrified Wood Window with Storage Shelf",
+    "blockdesc-windowstorage-petrified-north": "Can store 5 compatible items",
+
+    "block-windowstorage-empresstree-north": "Empress Tree Window with Storage Shelf",
+    "blockdesc-windowstorage-empresstree-north": "Can store 5 compatible items",
+
+    "block-windowstorage-kauri-north": "Kauri Window with Storage Shelf",
+    "blockdesc-windowstorage-kauri-north": "Can store 5 compatible items",
+
+    "block-windowstorage-umnini-north": "Um Nini Window with Storage Shelf",
+    "blockdesc-windowstorage-umnini-north": "Can store 5 compatible items",
+
+    "block-windowstorage-banyan-north": "Banyan Window with Storage Shelf",
+    "blockdesc-windowstorage-banyan-north": "Can store 5 compatible items",
+
+    "block-windowstorage-tamanu-north": "Tamanu Window with Storage Shelf",
+    "blockdesc-windowstorage-tamanu-north": "Can store 5 compatible items",
+
+    "block-windowstorage-azobe-north": "Azobe Window with Storage Shelf",
+    "blockdesc-windowstorage-azobe-north": "Can store 5 compatible items",
+
+    "block-windowstorage-guajacum-north": "Guajacum Window with Storage Shelf",
+    "blockdesc-windowstorage-guajacum-north": "Can store 5 compatible items",
+
+    "block-windowstorage-eucalyptus-north": "Eucalyptus Window with Storage Shelf",
+    "blockdesc-windowstorage-eucalyptus-north": "Can store 5 compatible items",
+
+    "block-windowstorage-ghostgum-north": "Ghost Gum Window with Storage Shelf",
+    "blockdesc-windowstorage-ghostgum-north": "Can store 5 compatible items",
+
+    "block-windowstorage-ohia-north": "Ohia Window with Storage Shelf",
+    "blockdesc-windowstorage-ohia-north": "Can store 5 compatible items",
+
+    "block-windowstorage-satinash-north": "Satinash Window with Storage Shelf",
+    "blockdesc-windowstorage-satinash-north": "Can store 5 compatible items",
+
+    "block-windowstorage-leadwood-north": "Leadwood Window with Storage Shelf",
+    "blockdesc-windowstorage-leadwood-north": "Can store 5 compatible items",
+
+    "block-windowstorage-bluemahoe-north": "Blue Mahoe Window with Storage Shelf",
+    "blockdesc-windowstorage-bluemahoe-north": "Can store 5 compatible items",
+
+    "block-windowstorage-sal-north": "Sal Window with Storage Shelf",
+    "blockdesc-windowstorage-sal-north": "Can store 5 compatible items",
+
+    "block-windowstorage-tigerwood-north": "Tigerwood Window with Storage Shelf",
+    "blockdesc-windowstorage-tigerwood-north": "Can store 5 compatible items",
+
+    "block-windowstorage-mahogany-north": "Mahogany Window with Storage Shelf",
+    "blockdesc-windowstorage-mahogany-north": "Can store 5 compatible items",
+
+    "block-windowstorage-sapele-north": "Sapele Window with Storage Shelf",
+    "blockdesc-windowstorage-sapele-north": "Can store 5 compatible items",
+
+    "block-windowstorage-catalpa-north": "Catalpa Window with Storage Shelf",
+    "blockdesc-windowstorage-catalpa-north": "Can store 5 compatible items",
+
+    "block-windowstorage-jacaranda-north": "Jacaranda Window with Storage Shelf",
+    "blockdesc-windowstorage-jacaranda-north": "Can store 5 compatible items",
+
+    "block-windowstorage-mangrove-north": "Mangrove Window with Storage Shelf",
+    "blockdesc-windowstorage-mangrove-north": "Can store 5 compatible items",
+
+    "block-windowstorage-dalbergia-north": "Dalbergia Window with Storage Shelf",
+    "blockdesc-windowstorage-dalbergia-north": "Can store 5 compatible items",
+
+    "block-windowstorage-spurgetree-north": "Spurge Tree Window with Storage Shelf",
+    "blockdesc-windowstorage-spurgetree-north": "Can store 5 compatible items",
+
+    "block-windowstorage-saxaul-north": "Saxaul Window with Storage Shelf",
+    "blockdesc-windowstorage-saxaul-north": "Can store 5 compatible items",
+
+    "block-windowstorage-cedar-north": "Cedar Window with Storage Shelf",
+    "blockdesc-windowstorage-cedar-north": "Can store 5 compatible items",
+
+    "block-windowstorage-fir-north": "Fir Window with Storage Shelf",
+    "blockdesc-windowstorage-fir-north": "Can store 5 compatible items",
+
+    "block-windowstorage-spruce-north": "Spruce Window with Storage Shelf",
+    "blockdesc-windowstorage-spruce-north": "Can store 5 compatible items",
+
+    "block-windowstorage-douglasfir-north": "Douglas Fir Window with Storage Shelf",
+    "blockdesc-windowstorage-douglasfir-north": "Can store 5 compatible items",
+
+    "block-windowstorage-tuja-north": "Tuja Window with Storage Shelf",
+    "blockdesc-windowstorage-tuja-north": "Can store 5 compatible items",
+
+    "block-windowstorage-redcedar-north": "Red Cedar Window with Storage Shelf",
+    "blockdesc-windowstorage-redcedar-north": "Can store 5 compatible items",
+
+    "block-windowstorage-yew-north": "Yew Window with Storage Shelf",
+    "blockdesc-windowstorage-yew-north": "Can store 5 compatible items",
+
+    "block-windowstorage-ginkgo-north": "Ginkgo Window with Storage Shelf",
+    "blockdesc-windowstorage-ginkgo-north": "Can store 5 compatible items",
+
+    "block-windowstorage-charred-north": "Charred Window with Storage Shelf",
+    "blockdesc-windowstorage-charred-north": "Can store 5 compatible items"
+
+}

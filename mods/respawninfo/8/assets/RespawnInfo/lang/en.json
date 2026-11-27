@@ -1,0 +1,10 @@
+{
+  "rp": "Remaining respawns: {0}",
+  "infrp": "Infinite respawns",
+  "norp": "No respawn point set!",
+  "rpcoord": "Respawn coordinates:\n{0}, {1}, {2}",
+  "rpwinname": "Respawn",
+  "rpguion": "Respawn interface enabled",
+  "rpguioff": "Respawn interface disabled",
+  "rpguiinfo": "You can use these commands in chat:\n<strong>/rp</strong> Displays the number of remaining respawns\n<strong>.rpguireset</strong> Resets the window position\n<strong>.rpguioff</strong> Disables the `Respawn` window\n<strong>.rpguion</strong> Enables the `Respawn` window again\n\n<font size=18><strong>Spawn point:</strong></font>\n<font size=15>When a player starts a game or joins a server, their character appears at the world's initial spawn point. Each time the character dies, they respawn near that initial point until they obtain a <a href=\"handbook://item-gear-temporal\">temporal gear</a>. Using this item allows the player to choose any location as their spawn point. Each player must obtain their own temporal gear, and resetting one player's spawn point does not affect another player's spawn point. A player can redefine their spawn point at any time by using another temporal gear. </font>\r\n\r\n<font size=18><strong>Resetting:</strong></font>\r\n<font size=15>Place the temporal gear in an empty hotbar slot. Hold it in your right hand, aim at a block, and hold the right mouse button to activate it. During activation, your screen will shake quite dramatically. Once the temporal gear has been consumed, the shaking will stop and your spawn point will have been reset. </font>"
+}

@@ -1,0 +1,13 @@
+{
+	"item-apple": "Jabłko",
+	"item-pear": "Gruszka",
+	"hint-greeting": "Witaj świecie",
+	"item-fishcount": "Złowiono {0} ryb",
+	"item-copperpick": "Miedziany kilof",
+	"item-hoe-copper": "Miedziana motyka",
+	"item-hoe-iron": "Żelazna motyka",
+	"item-hoe-tin": "Cynowa motyka",
+	"item-hoe-silver": "Srebrna motyka",
+	"item-hoe-gold": "Złota motyka",
+	"item-hoe-steel": "Motyka ze stali"
+}

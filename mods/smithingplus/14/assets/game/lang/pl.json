@@ -1,0 +1,14 @@
+{
+	"trait-sp:smith": "<font color=\"#84ff84\">• Kowal </font>",
+	"trait-sp:drosshand": "<font color=\"#ff8484\">• Dwie lewe ręce </font>",
+	"traitname-sp:smith": "Kowal",
+	"traitname-sp:drosshand": "Dwie lewe ręce",
+	"traitdesc-sp:smith": "Kowal z krwi i kości, ma mniejszy koszt naprawy i większą jakość kucia",
+	"traitdesc-sp:drosshand": "Kucie nie jest twoją mocną stroną, większe koszty naprawy i mniejsza jakość kucia",
+	"charattribute-sp:toolRepairPenalty-0.2": "Zmniejsza kary napraw o 20%",
+	"charattribute-sp:toolRepairPenalty--0.1": "Zwiększa kary napraw o 10%",
+	"charattribute-sp:smithingQuality-0.2": "Zwiększa wytrzymałość przedmiotów kutych o 20%",
+	"charattribute-sp:smithingQuality--0.1": "Zmniejsza wytrzymałość przedmiotów kutych o 10%",
+	"Mold for": "Forma na",
+	"Requires for casting": "Wymagane do odlewania"
+}

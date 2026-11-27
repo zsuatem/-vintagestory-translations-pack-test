@@ -1,0 +1,325 @@
+{
+  "project": "bookbinders",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/bookbinders/lang/en.json",
+          "sha256": "daecad3146150d371d3111bd171e020ac6b8988614648f91ab9cfcb19ac9bf78"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-08-15T09:51:47Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.1.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/bookbinders/lang/en.json",
+          "sha256": "2255b61862760985ec7d534ac279b6b7b2845112176646cdb89deb03cca991b3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-08-25T12:15:02Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.4.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/bookbinders/lang/en.json",
+          "sha256": "4d060977533ede0eaf95501ad6803472f827e8ef1c0f72e64cd983d3062f3ecd"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.1",
+          "version": "1.1.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-08-30T18:41:33Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.7",
+              "to": null
+            },
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-17T16:16:26Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            },
+            {
+              "from": "1.20.0-pre.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.1",
+          "version": "1.3.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-02T21:43:40Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            },
+            {
+              "from": "1.20.1",
+              "to": null
+            },
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.11",
+              "to": null
+            },
+            {
+              "from": "1.20.12",
+              "to": null
+            },
+            {
+              "from": "1.20.2",
+              "to": null
+            },
+            {
+              "from": "1.20.3",
+              "to": null
+            },
+            {
+              "from": "1.20.4",
+              "to": null
+            },
+            {
+              "from": "1.20.5",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.0",
+          "version": "1.4.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-25T15:38:01Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.5.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/bookbinders/lang/en.json",
+          "sha256": "733220b377bd51f6a7d34aa3cf5ae966748130be33cd9852e9d5b409a99ddb66"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.0",
+          "version": "1.5.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-27T20:08:54Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.1",
+          "version": "1.5.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-28T21:07:27Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

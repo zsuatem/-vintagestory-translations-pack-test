@@ -1,0 +1,19 @@
+{
+  "languages": [
+    {
+      "language": "pl",
+      "people": [
+        {
+          "name": "Administrator (podgląd)",
+          "translations": 4,
+          "reviews": 0
+        },
+        {
+          "name": "Korektor (podgląd)",
+          "translations": 0,
+          "reviews": 2
+        }
+      ]
+    }
+  ]
+}

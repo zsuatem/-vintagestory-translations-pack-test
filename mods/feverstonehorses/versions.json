@@ -1,0 +1,454 @@
+{
+  "project": "feverstonehorses",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.6.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/feverstonehorses/lang/en.json",
+          "sha256": "4a8cb7e601585de66abe4c74d3cb4ac45c37cec466a354e668aee6d241f87d38"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.1",
+          "version": "1.6.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-03-24T21:21:06Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.4",
+              "to": null
+            },
+            {
+              "from": "1.19.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "2.0.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/feverstonehorses/lang/en.json",
+          "sha256": "b9bf17e05b0515669e2a3e0280b597b98404aa9cded33ff72e5a583405dd5da8"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.5",
+          "version": "2.0.5",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-05T22:12:27Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.6",
+          "version": "2.0.6",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-11T10:26:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "2.4.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/feverstonehorses/lang/en.json",
+          "sha256": "fa0a4306c6cf23c6fa79d95d335051cad07ecf72da3852c5960f0a635687a078"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.7",
+          "version": "2.0.7",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-13T06:17:14Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.8",
+          "version": "2.0.8",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-15T16:11:04Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.9",
+          "version": "2.0.9",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-16T05:51:50Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.10",
+          "version": "2.0.10",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-17T00:21:50Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.11-rc.1",
+          "version": "2.0.11-rc.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-21T22:31:51Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.1.0",
+          "version": "2.1.0",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-05T00:31:25Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.2.0",
+          "version": "2.2.0",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-05T00:40:42Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.3.0-rc.1",
+          "version": "2.3.0-rc.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-12T01:01:30Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.3.0-rc.2",
+          "version": "2.3.0-rc.2",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-14T21:14:54Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.3.0",
+          "version": "2.3.0",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-18T23:42:40Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.3.1",
+          "version": "2.3.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-13T20:19:20Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.4.0-rc.1",
+          "version": "2.4.0-rc.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-23T15:17:06Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.4.0",
+          "version": "2.4.0",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-13T13:19:00Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.4.1",
+          "version": "2.4.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-08-30T17:48:22Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.4.2",
+          "version": "2.4.2",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-10-04T17:38:10Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

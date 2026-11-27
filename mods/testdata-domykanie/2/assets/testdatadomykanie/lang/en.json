@@ -1,0 +1,7 @@
+{
+ "item-apple": "Apple",
+ "item-pear": "Pear",
+ "hint-greeting": "Hello <font color=\"red\">world",
+ "item-fishcount": "Found {0} fish",
+ "item-copperpick": "Copper pickaxe"
+}

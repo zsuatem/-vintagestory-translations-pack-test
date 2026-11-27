@@ -1,0 +1,35 @@
+{
+  "project": "materialneedsflowers",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "2.0.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/mnflowers/lang/en.json",
+          "sha256": "ac91e49cb9fe5f78de4eceaf7906b3d4a277eec461375eddb9ddf531454908f9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0",
+          "version": "2.0.0",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-07-19T01:34:24Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

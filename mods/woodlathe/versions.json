@@ -1,0 +1,99 @@
+{
+  "project": "woodlathe",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/lathemod/lang/en.json",
+          "sha256": "2af64d0db043e4ed14c399024e3d0f7cf4e11f0c42991f9f97b3a41bba26cfab"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-02T00:04:43Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-02T02:44:12Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-02T03:36:58Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.0.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/lathemod/lang/en.json",
+          "sha256": "1b3698f7526ee710af4a3938065647019724ea546802d73250fd5413e4f23e28"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.3",
+          "version": "1.0.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-06T03:51:34Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

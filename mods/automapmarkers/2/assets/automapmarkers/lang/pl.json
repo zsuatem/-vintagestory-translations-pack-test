@@ -1,0 +1,20 @@
+{
+	"egocarib-mapmarkers:config-keybind-name": "Konfiguracja Auto Map Markers",
+	"egocarib-mapmarkers:config-menu-title": "Ustawienia Auto Map Markers",
+	"egocarib-mapmarkers:config-menu-section-header1": "Automatyczne znaczniki mapy",
+	"egocarib-mapmarkers:icon": "Ikona",
+	"egocarib-mapmarkers:color": "Kolor",
+	"egocarib-mapmarkers:name": "Nazwa",
+	"egocarib-mapmarkers:disabled": "Wyłączony",
+	"egocarib-mapmarkers:not-saved-warning": "Ustawienia Auto Map Markers nie zostały zapisane: Ustawienia zawierają nieprawidłowe kolory lub nazwy.",
+	"egocarib-mapmarkers:surface-ore": "Złoża powierzchniowe",
+	"egocarib-mapmarkers:traders": "Handlarze",
+	"egocarib-mapmarkers:copy-setting-to-all-traders": "Kopiuj ikonę i kolor z \"{0}\" do wszystkich",
+	"egocarib-mapmarkers:copper-ore-bits": "Kawałki miedzi",
+	"egocarib-mapmarkers:gold-ore-bits": "Kawałki złota",
+	"egocarib-mapmarkers:silver-ore-bits": "Kawałki srebra",
+	"egocarib-mapmarkers:ui": "UI",
+	"egocarib-mapmarkers:disable-mod": "Tymczasowo wyłącz modyfikację Auto Map Markers",
+	"egocarib-mapmarkers:re-enable-mod": "Kliknij, aby włączyć modyfikację Auto Map Markers",
+	"egocarib-mapmarkers:server-warning": "Mod Auto Map Markers nie mógł połączyć się z serwerem i może nie działać zgodnie z oczekiwaniami. Jeśli jesteś na serwerze wieloosobowym, mod musi być zainstalowany na serwerze, aby działał."
+}

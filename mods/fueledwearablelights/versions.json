@@ -1,0 +1,399 @@
+{
+  "project": "fueledwearablelights",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.0.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "707979e1cf75b6703768237b32f0eeeddb5dc943227f81b3dffec16099611756"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.1",
+          "version": "0.0.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.2",
+          "version": "0.0.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.0.3",
+          "version": "0.0.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "0.1.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "792515c7d0e0c7783b9957a8d0768b1c662235bc48a027b591faeb541d2afce1"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.1.0",
+          "version": "0.1.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "0.2.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "d6ccb6e69af3ed8eff54be3f4016525aa78ba5e5df3ebb637e9bc99aa483349c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.2.0",
+          "version": "0.2.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "0.2.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "01b04c47a64088e783115a44cadce5fc39eff6614474e6ba4badb3b122060b20"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.2.1",
+          "version": "0.2.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "0.3.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "e04fda5b46547a617313803ba81e8558ad1e6145de0d8da12183a2ff26803001"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.3.0",
+          "version": "0.3.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "0.4.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "191cd75627b96e36766c9ccf99038494c4ad182a2057adf2ed1410f61a4cf572"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.3.1",
+          "version": "0.3.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.4.0",
+          "version": "0.4.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "0.4.1",
+          "version": "0.4.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.0.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "2ff8a8f426e3efb3dafec211940ee0ecad4f260a0590452f2b07c032ee799e9c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.0.3",
+          "version": "1.0.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.1.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "15d7b1a9e5e8d912ac2faab857d2379c2dbf908292e9be7a68fdf1e040e4ef42"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.4",
+          "version": "1.0.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.0.5",
+          "version": "1.0.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.1.1",
+          "version": "1.1.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.1.2",
+          "version": "1.1.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.1.3",
+          "version": "1.1.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "1.1.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "bfd19ee5c7fba16fee2aaded6b34a2157e93b93566eb287b8313e02671619d04"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.4",
+          "version": "1.1.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "exportedFrom": "1.2.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/fueledwearablelights/lang/en.json",
+          "sha256": "e5130c83dfd20f93f44e941e3a9300e12657eb57cf215bd31367718fb2eb5435"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "Manual",
+          "channel": null,
+          "publishedAt": null,
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    }
+  ]
+}

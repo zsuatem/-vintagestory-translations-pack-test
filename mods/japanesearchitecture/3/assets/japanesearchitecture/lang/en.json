@@ -1,0 +1,16 @@
+{
+	"block-byobo-*": "Byōbu Wall Divider",
+	"block-garasuwall-*": "Garasu Wall Panel",
+	"block-shojidoor": "Shōji Door Panel",
+	"block-shojipillar-*": "Shōji Wall Pillar",
+	"block-shojiwallcorner-*": "Shōji Corner Wall Panel",
+	"block-shojiwall-*": "Shōji Wall Panel",
+	"block-shojiwallext-*": "Shōji Wall Panel Extension",
+	"block-shojiwallextcorner-*": "Shōji Corner Wall Panel Extension",
+	"block-tatamihalf-*": "Tatami Mat End",
+	"block-tatamimid-*": "Tatami Mat Middle",
+	"item-byobopanel": "Byōbu Panel",
+	"item-byobopanelpainted": "Painted Byōbu Panel",
+	"item-daubpanel": "Daub Panel Piece",
+	"item-oakframe": "Oak Frame Piece"
+}

@@ -1,0 +1,7 @@
+{
+	"dressmakers:setting_enable_common_clothing":		"Enable common clothing",
+	"dressmakers:setting_enable_class_clothing":		"Enable class-specific clothing",
+	"dressmakers:setting_enable_common_clothing_comment":	"Enable recipes for common VS clothing items",
+	"dressmakers:setting_enable_class_clothing_comment":	"Enable recipes for class-specific VS clothing items",
+	"dressmakers:settings_title_clothing_recipes":		"Dressmakers recipes for vanilla clothing"
+}

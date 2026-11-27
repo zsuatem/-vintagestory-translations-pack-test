@@ -1,0 +1,120 @@
+{
+  "project": "xinvtweaks",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.6.13",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/xinvtweaks/lang/en.json",
+          "sha256": "4faacfe64b7dfe4d59b18b4d13d8ef2791614baf6f7432968fdec566200ad30e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.13",
+          "version": "1.6.13",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-27T16:22:54Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "1.8.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/xinvtweaks/lang/en.json",
+          "sha256": "718ead3d32abe77297c1a15c3cf62d807123b688f7517bc38074be27a9a73b3a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.0",
+          "version": "1.7.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-02T18:04:01Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.1",
+          "version": "1.7.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-11T14:59:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.0",
+          "version": "1.8.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-03-18T10:11:15Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.1",
+          "version": "1.8.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-28T14:24:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

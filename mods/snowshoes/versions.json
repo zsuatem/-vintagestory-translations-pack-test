@@ -1,0 +1,248 @@
+{
+  "project": "snowshoes",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "1.0.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/snowshoes/lang/en.json",
+          "sha256": "02045a383f83ed8691f05c678d02e088fb8990211e28e72ca490f1148c01bcfe"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-12T20:10:50Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-15T11:12:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.2",
+          "version": "1.0.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-04T08:07:57Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "2.0.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/snowshoes/lang/en.json",
+          "sha256": "3f61bec5b59bc4437d176a165745ed8782bf1c29a56d0546798a64473d7b0f3c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0",
+          "version": "2.0.0",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-17T13:07:18Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "2.0.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/snowshoes/lang/en.json",
+          "sha256": "92da0545fbda0a7280a5528d5f90b7fac53fda1ddb2c4a9364b3b09b65a91c7e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.1",
+          "version": "2.0.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-21T15:36:46Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            },
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "2.0.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/snowshoes/lang/en.json",
+          "sha256": "f0d08aaa40801606b85389833a6c254218f2d08c2435fca268b7b3048056eed0"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.2",
+          "version": "2.0.2",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-29T19:33:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "2.1.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/snowshoes/lang/en.json",
+          "sha256": "9133adef450b488065568768f23cdce3675b5c957277900abb9106c382a93cfb"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.1.0",
+          "version": "2.1.0",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-05T19:05:22Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.1.1",
+          "version": "2.1.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-05T20:23:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.1.2",
+          "version": "2.1.2",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-06T16:37:04Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.1.3",
+          "version": "2.1.3",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-18T16:27:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

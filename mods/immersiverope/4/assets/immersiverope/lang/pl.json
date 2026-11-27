@@ -1,0 +1,12 @@
+{
+	"immersiverope:blockhelp-unfinishedrope-addfiber": "Dodaj włókno",
+	"immersiverope:blockhelp-unfinishedrope-addfiberx5": "Dodaj 5 włókien",
+	"immersiverope:blockhelp-loosestone-beginropecrafting": "Rozpocznij wyplatanie liny",
+	"immersiverope:blockhelp-unfinishedrope-braidrope": "Wyplataj linę (szybciej, jeśli siedzisz)",
+	"immersiverope:block-unfinishedrope-*": "Niedokończona lina",
+	"immersiverope:error-invalidfibersource": "Ten przedmiot nie jest odpowiednim źródłem włókien!",
+	"immersiverope:error-notemptyhanded": "Aby wyplatać linę, musisz mieć wolne obie ręce!",
+	"immersiverope:error-notenoughfiber": "Masz za mało włókien, by kontynuować wyplatanie liny. Dodaj więcej!",
+	"immersiverope:manualropecrafting_title": "Immersive Rope Crafting",
+	"immersiverope:manualropecrafting_text": "Możesz stworzyć linę, plotąc ją bezpośrednio w świecie! Aby to zrobić, kliknij <hk>shift</hk> +<hk>secondarymouse</hk> na luźny kamień trzymając w ręce źródło włókien (najedź kursorem na kamień, by sprawdzić, jakich materiałów można użyć). Następnie, mając puste ręce, przytrzymaj <hk>secondarymouse</hk>, aby wyplatać linę, o ile w niedokończonej linie znajduje się wystarczająco włókien. Gdy zapleciesz ją odpowiednią liczbę razy, powstanie gotowa lina."
+}

@@ -1,0 +1,1238 @@
+{
+  "project": "wearandtear",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.5.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "88f6bd20a3d6bf76220f1bbc6b5e6b3ce704469a331c6bd892f07678e142756f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.5.0",
+          "version": "0.5.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-26T22:31:13Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.5.1",
+          "version": "0.5.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-27T09:18:29Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "0.8.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "e6a9c2d2c5aa788bd3baba11459a5a2b70161740136d62db846dbb2786b746ae"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.0",
+          "version": "0.8.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-08T01:30:59Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.3.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "c4c06bd43c9ec0bd7e1c9328ae4f38806f9f5e519b6ac686048eae6eb672f620"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.0",
+          "version": "0.9.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-11T16:18:57Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-04T21:27:39Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.1",
+          "version": "1.1.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-12T17:52:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.5",
+          "version": "1.1.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-18T21:58:13Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.1.6",
+          "version": "1.1.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-22T17:55:28Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-27T20:00:32Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.2",
+          "version": "1.2.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-28T18:13:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.0",
+          "version": "1.3.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-31T19:29:32Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.1",
+          "version": "1.3.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-31T20:14:51Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.2",
+          "version": "1.3.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-02T14:12:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.3",
+          "version": "1.3.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-03T22:16:34Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.4",
+          "version": "1.3.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-05T11:37:22Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.3.7",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "7240d7b74b1a5da727f0b90dd81981fe2c2e1b6e60a9a5a94ed8214db9b19215"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.3.5",
+          "version": "1.3.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-12T21:42:55Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.6",
+          "version": "1.3.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-16T20:14:25Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.7",
+          "version": "1.3.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-18T18:45:41Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.4.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "f6e98aef322bd59f82de6c413755f69b2d8b28e5d1c3c7387089e53f5669cd5e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.0",
+          "version": "1.4.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-05T17:38:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.4.2",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "b06520d9fc2fb040d112aaa4fbfe8d06ead4b2b6585db314a7f7a7335d56fdec"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.1",
+          "version": "1.4.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-05T19:38:22Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.2",
+          "version": "1.4.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-06T09:13:08Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.5.6",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "b89e3e89f97b45051f12165173df8d2dc896726fd93b8b872ab033aea9711fd9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.0",
+          "version": "1.5.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-09T15:22:38Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.1",
+          "version": "1.5.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-12T17:44:25Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.2",
+          "version": "1.5.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-15T17:17:52Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.3",
+          "version": "1.5.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-28T14:11:57Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.11",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.4",
+          "version": "1.5.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-29T11:59:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.11",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.5",
+          "version": "1.5.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-08T22:03:15Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.6",
+          "version": "1.5.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-10T10:56:25Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.5.23",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "eac1e4b3139d788cc08cc5512516ed1c898c903d3d9c054e010f37dc0877445d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.5.7",
+          "version": "1.5.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-17T17:35:32Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.8",
+          "version": "1.5.8",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-06-19T17:55:43Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.9",
+          "version": "1.5.9",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-07-02T21:17:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.10",
+          "version": "1.5.10",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-20T09:18:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.11",
+          "version": "1.5.11",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-22T14:34:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.12",
+          "version": "1.5.12",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-30T19:36:59Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.13",
+          "version": "1.5.13",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-02T09:06:03Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.14",
+          "version": "1.5.14",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-03T21:47:53Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.15",
+          "version": "1.5.15",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-07T09:46:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.16",
+          "version": "1.5.16",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-14T16:00:07Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.17",
+          "version": "1.5.17",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-04T20:26:32Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.0-pre.1",
+              "to": null
+            },
+            {
+              "from": "1.21.0-pre.2",
+              "to": null
+            },
+            {
+              "from": "1.21.0-pre.3",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.4",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.5",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.6",
+              "to": null
+            },
+            {
+              "from": "1.21.0-rc.7",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.19-pre.1",
+          "version": "1.5.19-pre.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-03-10T11:17:49Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0-pre.1",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.2",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.3",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.4",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.5",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.20",
+          "version": "1.5.20",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-04-28T21:39:38Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.21",
+          "version": "1.5.21",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-10T17:36:49Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.22",
+          "version": "1.5.22",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-04T22:32:09Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.23",
+          "version": "1.5.23",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-20T09:26:33Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "1.6.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/wearandtear/lang/en.json",
+          "sha256": "f4d924ef74d7d3c2ba65e6ff6f5598e5cb2da8ded6a472f2f66623a5e6acb92f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.0",
+          "version": "1.6.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-09-23T15:13:08Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.1",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.2",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.3",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.4",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.5",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.10",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.4",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.5",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.6",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.7",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.8",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.9",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.1",
+          "version": "1.6.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-10-07T18:01:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.1",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.2",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.3",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.4",
+              "to": null
+            },
+            {
+              "from": "1.22.0-pre.5",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.10",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.4",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.5",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.6",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.7",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.8",
+              "to": null
+            },
+            {
+              "from": "1.22.0-rc.9",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

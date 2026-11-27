@@ -1,0 +1,10 @@
+{
+	"item-testsword": "Test longsword",
+	"itemdesc-testsword": "A sword that deals {0} damage",
+	"block-teststone": "Polished test stone",
+	"hint-test": "Press <hk>sprint</hk> to run fast",
+	"item-sword-copper": "Copper broadsword",
+	"item-sword-tin": "Tin sword",
+	"item-sword-iron": "Iron sword",
+	"item-sword-cupronickel": "Cupronickel sword"
+}

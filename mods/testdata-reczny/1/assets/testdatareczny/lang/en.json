@@ -1,0 +1,9 @@
+{
+  "item-testsword": "Test sword",
+  "itemdesc-testsword": "A sword that deals {0} damage",
+  "block-teststone": "Test stone",
+  "block-teststone": "Test stone (duplicate)",
+  "hint-test": "Press <hk>sprint</hk> to run",
+  "broken-markup": "Hello <font color=\"red\">world",
+  "item-sword-copper": "Copper sword"
+}

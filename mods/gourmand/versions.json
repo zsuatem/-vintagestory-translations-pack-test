@@ -1,0 +1,1727 @@
+{
+  "project": "gourmand",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.9.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "a8a41cc001bba4e74dce08d7419df94f5e355e31b0c5d8bf55b7769ad9db9b6e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.0",
+          "version": "0.8.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-07T21:51:54Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.9.0",
+          "version": "0.9.0",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-08T03:45:02Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "0.9.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "3b36835cccec6eecee7c7fcdcee105c34d1df13a1b1dd255f163aa3416e42037"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.9.1",
+          "version": "0.9.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-08T08:45:57Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.0.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "a3e8c62f2893780791acb4f0433920dcc7f1a44a46d26e7b3f1a6716923b59c2"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-16T00:39:47Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-17T03:36:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.1.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "e533d3eeb06c8aa6de0ced59ed9ac08b705e9de13dbe40cba102c305bb1857a0"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.1.0",
+          "version": "1.1.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-28T03:48:30Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.2.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "cacfd79ffeedfa2f6d2d90b23d14e87c72b954adaa471c09e8349924465ef2dc"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.0",
+          "version": "1.2.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-01T07:39:20Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.1",
+          "version": "1.2.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-02T03:43:16Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.2",
+          "version": "1.2.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-02T06:01:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.2.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "bcdbd3f5abfa60c1f6bebba734db2c70f91644c075af351d4de592f83d98789d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.2.3",
+          "version": "1.2.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-02T08:21:09Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.4",
+          "version": "1.2.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-09T05:07:57Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.5",
+          "version": "1.2.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-11-16T07:08:27Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.6",
+          "version": "1.2.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-05T06:30:48Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.2.7",
+          "version": "1.2.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-09T04:35:43Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "exportedFrom": "1.3.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "637d6649373b9e52f4ade2791cfb82caeef298d851b7b65b12f57de7a858e1c2"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.3.0",
+          "version": "1.3.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-26T01:05:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.1",
+          "version": "1.3.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-27T23:53:55Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.2",
+          "version": "1.3.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-12-31T03:19:41Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.6",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.3.3",
+          "version": "1.3.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-09T04:26:51Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.4.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "bd2b75b1416f6fb08a551e062b8dc985975220b24fafdc7975755ad05a2f7b31"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.0",
+          "version": "1.4.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-11T19:38:24Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.1",
+          "version": "1.4.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-12T04:46:28Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "1.5.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "df81f4f67e59bfffff87906f0aa3865347555c6bdcceb12c8c966f03cc2bc290"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.2",
+          "version": "1.4.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-13T07:28:57Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.3",
+          "version": "1.4.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-13T08:10:04Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.4",
+          "version": "1.4.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-14T02:29:40Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.4.5",
+          "version": "1.4.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-15T03:13:56Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.5.0",
+          "version": "1.5.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-16T15:42:54Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.0-rc.9",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "exportedFrom": "1.6.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "c62cffda770456d57fa2a99ddbaec9e91acff9479ccb69a4503c6aa6546d1280"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.0",
+          "version": "1.6.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-26T08:07:48Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "exportedFrom": "1.6.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "629ec6ce426a17a4d0d8262adf074957d435a75bab348f9ef27be4a24ca3cfde"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.1",
+          "version": "1.6.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-01T18:53:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.2",
+          "version": "1.6.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-02T22:34:19Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "exportedFrom": "1.6.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "990e568a570affe298a22bdea13e0d2a736a4848368b08b98f8c7ceb4a91cecc"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.3",
+          "version": "1.6.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-03T05:45:07Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.4",
+          "version": "1.6.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-15T04:45:00Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "exportedFrom": "1.6.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "b167edd344b64ae3611ab598708e19ba099c5e90d60e953e09c92cf4130029b6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.5",
+          "version": "1.6.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-15T20:27:14Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "exportedFrom": "1.6.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "8d2422c50f562c109ca51148ddeb4eadce49a034a0dae8b1da1c348b746a8007"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.6",
+          "version": "1.6.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-20T03:58:52Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "exportedFrom": "1.6.9",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "736e054abc9fe8e793753ba20a4770af3f99671df9afecf679d41ffcc38b3150"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.6.7",
+          "version": "1.6.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-27T00:01:30Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.8",
+          "version": "1.6.8",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-04-28T17:10:16Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.6.9",
+          "version": "1.6.9",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-06T07:47:41Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "exportedFrom": "1.7.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "60b958558c3592b834269c6edfe2631216486c81d82ef9305f4455c120a7d508"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.0",
+          "version": "1.7.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-05-13T06:11:21Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.10",
+              "to": null
+            },
+            {
+              "from": "1.20.6",
+              "to": null
+            },
+            {
+              "from": "1.20.7",
+              "to": null
+            },
+            {
+              "from": "1.20.8",
+              "to": null
+            },
+            {
+              "from": "1.20.9",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.1",
+          "version": "1.7.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-08-06T21:54:16Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0-rc.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.2",
+          "version": "1.7.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-03T03:46:57Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "exportedFrom": "1.7.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "3fc83fb32dbd816d6cc4834eda88d24a95b790f4874b2e33b66783a7e26e9135"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.3",
+          "version": "1.7.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-09T05:05:11Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "exportedFrom": "1.7.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "f559c13aaaf18ee101a8421cbf09ff0fa463c99d672c6be056d36edca20c6046"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.4",
+          "version": "1.7.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-13T05:47:45Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.5",
+          "version": "1.7.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-23T00:58:18Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "exportedFrom": "1.7.10",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "3d35411f68742e7d763f7f736ec9ac7b43b3dc1c144d2b8e2f76fbc443f887aa"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.6",
+          "version": "1.7.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-30T21:09:34Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.7",
+          "version": "1.7.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-09-30T22:39:52Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.8",
+          "version": "1.7.8",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-08T02:25:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.9",
+          "version": "1.7.9",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-11T04:30:36Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.1-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.2",
+              "to": null
+            },
+            {
+              "from": "1.21.2-rc.3",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.10",
+          "version": "1.7.10",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-15T04:01:42Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.0",
+              "to": null
+            },
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "exportedFrom": "1.8.12",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "5db9b7720a083719be79373f0c0db8c512c6bbefa7ba4bf2b577f3b6f67a430d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.8.0",
+          "version": "1.8.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-03T05:36:00Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.1",
+          "version": "1.8.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-10T20:36:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.2",
+          "version": "1.8.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-13T09:06:33Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.3",
+          "version": "1.8.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-19T04:09:30Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.4",
+          "version": "1.8.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-30T06:49:34Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.5",
+          "version": "1.8.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-01-06T03:50:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.6",
+          "version": "1.8.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-03-07T03:21:56Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            },
+            {
+              "from": "1.21.6-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.7",
+          "version": "1.8.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-03-15T00:23:46Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0-rc.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.8",
+          "version": "1.8.8",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-03-15T05:54:01Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0-rc.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.9",
+          "version": "1.8.9",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-29T15:31:06Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.10",
+          "version": "1.8.10",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-16T05:21:38Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.11",
+          "version": "1.8.11",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-17T04:38:54Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.8.12",
+          "version": "1.8.12",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-18T07:38:34Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "exportedFrom": "1.9.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/gourmand/lang/en.json",
+          "sha256": "0a4c5d2204373acfdb735fada063f88eaf2108c8aa2b6867a8f904bd4c77c1d6"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.9.1",
+          "version": "1.9.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-09-09T06:40:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.2",
+          "version": "1.9.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-09-12T22:33:31Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.3",
+          "version": "1.9.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-09-26T23:24:24Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.4",
+          "version": "1.9.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-10-11T01:04:45Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.5",
+          "version": "1.9.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-10-24T07:14:04Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.9.6",
+          "version": "1.9.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-10-31T03:23:15Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

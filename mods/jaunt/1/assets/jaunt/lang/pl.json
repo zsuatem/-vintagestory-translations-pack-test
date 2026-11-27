@@ -1,0 +1,8 @@
+{
+	"debug-stamina-init": "[Jaunt] Inicjalizowanie zachowania wytrzymałości dla jednostki {0}",
+	"debug-rideable-init": "[Jaunt] Inicjalizowanie zachowania umożliwiającego ujeżdżanie dla jednostki {0}",
+	"ingame-error-too-wild": "To zwierzę jest zbyt dzikie, by na nim jeździć",
+	"infotext-stamina-state": "Wytrzymałość: {0:0.#}/{1:0.#}",
+	"infotext-stamina-sprint-fatigue": "Zmęczenie sprintem: {0}",
+	"infotext-stamina-swim-fatigue": "Zmęczenie pływaniem: {0}"
+}

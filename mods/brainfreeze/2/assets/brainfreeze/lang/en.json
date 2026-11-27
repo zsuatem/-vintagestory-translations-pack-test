@@ -1,0 +1,31 @@
+{
+  //Error
+  "liquid-frozen": "Liquid is frozen",
+  "consumable-frozen": "Too frozen to consume",
+
+  //Transition
+  "itemstack-freeze": "<font color=\"burlywood\">Freezable.</font>",
+  "itemstack-freeze-progression": "<font color=\"burlywood\">Freezable.</font> {0}% frozen",
+  "itemstack-freeze-duration-years": "Will <font color=\"burlywood\">freeze</font> in {p0:less than a year|# year|# years}",
+  "itemstack-freeze-duration-days": "Will <font color=\"burlywood\">freeze</font> in {p0:less than a day|# day|# days}",
+  "itemstack-freeze-duration-hours": "Will <font color=\"burlywood\">freeze</font> in {p0:less than an hour|# hour|# hours}",
+  "itemstack-freeze-handbook": "Freezes into",
+  "itemstack-thaw": "<font color=\"burlywood\">Thawable.</font>",
+  "itemstack-thaw-progression": "<font color=\"burlywood\">Thawable.</font> {0}% thawed",
+  "itemstack-thaw-duration-days": "Will <font color=\"burlywood\">thaw</font> in {p0:less than a day|# day|# days}",
+  "itemstack-thaw-duration-hours": "Will <font color=\"burlywood\">thaw</font> in {p0:less than an hour|# hour|# hours}",
+  "itemstack-thaw-handbook": "Thaws into",
+  //Tabnames
+  "game:tabname-brainfreeze": "Brain Freeze",
+
+  //Interaction
+  "break-ice": "Turn into Ice Cubes",
+
+  "frozen": "Frozen",
+  //Item
+  "item-icecubes": "Ice Cubes",
+  "icecubes-dynamicdesc": "Made by chiseling {0} into small pieces",
+
+  //Ice Cube
+  "icecubes-dye-*": "How colorful!"
+}

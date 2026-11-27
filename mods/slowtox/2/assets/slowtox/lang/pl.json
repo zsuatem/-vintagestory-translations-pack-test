@@ -1,0 +1,7 @@
+{
+	"slowtox:Config.Setting.Enabled": "Włącz działanie systemu zatruć SlowTox",
+	"slowtox:Config.Setting.IntoxicationSpeed": "Ogólna szybkość przetwarzania środków odurzających",
+	"slowtox:Config.Setting.IntakeRate": "Tempo narastania odurzenia (parametr precyzyjnie dostrojony, zaleca się regulować IntoxicationSpeed)",
+	"slowtox:Config.Setting.DecayRate": "Tempo zanikania odurzenia (parametr precyzyjnie dostrojony, zaleca się regulować IntoxicationSpeed)",
+	"slowtox:Config.Setting.OverintoxicationThreshold": "Próg, po którego przekroczeniu odurzenie powoduje otrzymywanie obrażeń"
+}
