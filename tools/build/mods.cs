@@ -4,7 +4,8 @@
 
 // Builds the translations pack from the files Rusty Scriptorium pushes into this repository (README.md):
 // pack.json lists the projects of the pack with their working version, the numbered directory <path>/<N>/ (mods/<slug>/<N>/) holding the English
-// files and the exported translations, and per language whether the project enters the pack (also a partly translated one). Nothing is downloaded and no file of the workbench is changed here.
+// files and the exported translations, and per language whether the project enters the pack (complete, or partly translated and forced by the
+// team). Nothing is downloaded and no file of the workbench is changed here.
 
 using System;
 using System.IO;
@@ -212,6 +213,8 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
     Log($"🏗️  Building pack {packName}...", ConsoleColor.Blue);
 
     var modStats = new List<(string name, string version, string hash, int translated, int total, double percent, bool complete)>();
+    // The projects of the pack the workshop left out in this language for missing texts (not forced, D-934 of Rusty Scriptorium).
+    var skippedMods = new List<(string name, string version, double percent)>();
     var mergedFiles = new Dictionary<string, NJson.Linq.JObject>(StringComparer.Ordinal);
     var packedDirectories = new List<string>();
 
@@ -247,7 +250,8 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
         }
         if (plFiles.Length == 0)
         {
-            Log($"⚠️  {modName}: no {language}.json – skipping.", ConsoleColor.DarkYellow);
+            Log($"⚠️  {modName}: no {language}.json (nothing translated) – skipping.", ConsoleColor.DarkYellow);
+            skippedMods.Add((modName, modVersion, 0));
             continue;
         }
 
@@ -255,14 +259,18 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
         var plJson = MergeJsons(modName, plFiles);
         var (total, translated) = CountTranslated(enJson, plJson);
         var complete = total > 0 && translated == total;
-        // The workshop decides whether the project enters in this language (pack.json "languages", D-875 of Rusty Scriptorium): every project with at
-        // least one translated text. The texts without a translation are simply absent from pl.json, so the game shows them in English.
+        // The workshop decides whether the project enters in this language (pack.json "languages" → "included", D-875 and D-934 of Rusty Scriptorium):
+        // a complete one, or one the team forced ("forced": true) with at least one translated text. The tool has no rule of its own; only a pack.json
+        // of an older push without "languages" falls back to the same rule. The texts without a translation are simply absent from pl.json, so the game
+        // shows them in English.
+        var forced = entry["forced"]?.Type == NJson.Linq.JTokenType.Boolean && (bool)entry["forced"]!;
         var state = (entry["languages"] as NJson.Linq.JArray ?? []).OfType<NJson.Linq.JObject>().FirstOrDefault(l => l["language"]?.ToString() == language);
-        var included = state?["included"]?.Type == NJson.Linq.JTokenType.Boolean ? (bool)state["included"]! : translated > 0;
+        var included = state?["included"]?.Type == NJson.Linq.JTokenType.Boolean ? (bool)state["included"]! : complete || (forced && translated > 0);
         var percent = total == 0 ? 0 : Math.Floor(translated * 1000.0 / total) / 10;
         if (!included)
         {
-            Log($"⚠️  {modName}: not in the pack in {language} ({(state is null ? "nothing translated" : "pack.json: included false")}) – skipping.", ConsoleColor.DarkYellow);
+            Log($"⚠️  {modName}: not in the pack in {language} ({(translated == 0 ? "nothing translated" : $"incomplete, {Percent(percent)}, not forced")}) – skipping.", ConsoleColor.DarkYellow);
+            skippedMods.Add((modName, modVersion, translated == 0 ? 0 : percent));
             continue;
         }
 
@@ -273,7 +281,7 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
         }
         else
         {
-            Log($"🟡 {modName}: partly translated, {Percent(percent)} ({translated}/{total}, the missing {total - translated} stay in English)", ConsoleColor.DarkYellow);
+            Log($"🟡 {modName}: forced, partly translated, {Percent(percent)} ({translated}/{total}, the missing {total - translated} stay in English)", ConsoleColor.DarkYellow);
         }
         packedDirectories.Add(modFolder);
         foreach (var plFile in plFiles)
@@ -315,7 +323,8 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
 
     var packedMods = modStats.OrderBy(s => s.name, StringComparer.Ordinal).ToList();
     var incompleteMods = packedMods.Where(s => !s.complete).ToList();
-    var (changelogForZip, changelogForDist) = BuildChangelog(version, packedMods, incompleteMods, distDir);
+    var leftOut = skippedMods.OrderBy(s => s.name, StringComparer.Ordinal).ToList();
+    var (changelogForZip, changelogForDist) = BuildChangelog(version, packedMods, incompleteMods, leftOut, distDir);
     var changelogFilePath = Path.Combine(distDir, $"changelog_{version}.txt");
     File.WriteAllText(changelogFilePath, changelogForDist, new UTF8Encoding(false));
     File.WriteAllText(Path.Combine(buildDir, "changelog.txt"), changelogForZip, new UTF8Encoding(false));
@@ -354,10 +363,14 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
 
     Log($"\n✅ Built pack: {zipPath}", ConsoleColor.Green);
     Log($"📝 Changelog: {changelogFilePath}", ConsoleColor.Gray);
-    Log($"\n✅ Packed mods ({packedMods.Count}), of them partly translated ({incompleteMods.Count})", ConsoleColor.Gray);
+    Log($"\n✅ Packed mods ({packedMods.Count}), of them forced partly translated ({incompleteMods.Count})", ConsoleColor.Gray);
     foreach (var stat in incompleteMods)
     {
         Log($"   - {stat.name}: {Percent(stat.percent)} ({stat.translated}/{stat.total} translated)", ConsoleColor.Gray);
+    }
+    if (leftOut.Count > 0)
+    {
+        Log($"⏭️  Left out for missing texts ({leftOut.Count}): {string.Join(", ", leftOut.Select(s => s.name))}", ConsoleColor.Gray);
     }
 }
 
@@ -373,6 +386,7 @@ void AddFile(ZipArchive archive, string entryName, string path)
     string version,
     List<(string name, string version, string hash, int translated, int total, double percent, bool complete)> packedMods,
     List<(string name, string version, string hash, int translated, int total, double percent, bool complete)> incompleteMods,
+    List<(string name, string version, double percent)> leftOut,
     string distDir)
 {
     var historyPath = Path.Combine(distDir, Paths.BuildHistory);
@@ -444,16 +458,27 @@ void AddFile(ZipArchive archive, string entryName, string path)
     }
     foreach (var mod in packedMods)
     {
-        zipReport.AppendLine($"- {mod.name} v{mod.version}" + (mod.complete ? "" : $" ({Percent(mod.percent)})"));
+        zipReport.AppendLine($"- {mod.name} v{mod.version}" + (mod.complete ? "" : $" (partly: {Percent(mod.percent)})"));
     }
     if (incompleteMods.Count > 0)
     {
-        // D-875 of Rusty Scriptorium: partly translated mods are in the pack with what is translated; the rest shows in English in the game.
+        // D-875 and D-934 of Rusty Scriptorium: a partly translated mod is in the pack only when the team forced it, with what is translated; the rest
+        // shows in English in the game.
         zipReport.AppendLine();
         zipReport.AppendLine("🟡 Partly translated (the untranslated texts stay in English):");
         foreach (var mod in incompleteMods)
         {
-            zipReport.AppendLine($"- {mod.name} v{mod.version}: {Percent(mod.percent)} ({mod.translated}/{mod.total})");
+            zipReport.AppendLine($"- {mod.name} v{mod.version}: partly: {Percent(mod.percent)} ({mod.translated}/{mod.total})");
+        }
+    }
+    if (leftOut.Count > 0)
+    {
+        // Short: the name and version, the share only when something is translated.
+        zipReport.AppendLine();
+        zipReport.AppendLine("⏭️ Not in this release (translation incomplete):");
+        foreach (var mod in leftOut)
+        {
+            zipReport.AppendLine($"- {mod.name} v{mod.version}" + (mod.percent > 0 ? $" ({Percent(mod.percent)})" : ""));
         }
     }
 

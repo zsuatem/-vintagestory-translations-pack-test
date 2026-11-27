@@ -16,7 +16,7 @@ tools/…            the build tool of the pack (this repository)
 
 | Path | Written by | Content |
 | --- | --- | --- |
-| `pack.json` | workshop | The projects of the pack: `slug`, `name`, `kind`, `path` (the directory of the project, e.g. `mods/carryon`), `modId`, `version` (the working version), `directory` (its numbered directory under `path`) and `languages` (per language `total`, `translated`, `percent` and `included`: whether the project enters the pack in that language). Which projects are in the pack is set in the workshop (*Administration → Git*, switch *In the pack*), not here. |
+| `pack.json` | workshop | The projects of the pack: `slug`, `name`, `kind`, `path` (the directory of the project, e.g. `mods/carryon`), `modId`, `version` (the working version), `directory` (its numbered directory under `path`), `forced` (the team took the project in also when it is translated in part) and `languages` (per language `total`, `translated`, `percent` and `included`: whether the project enters the pack in that language). Which projects are in the pack, and which of them go in also incomplete, is set in the workshop (*Administration → Git*, switches *In the pack* and *Also incomplete*), not here. |
 | `mods/<slug>/<N>/assets/<domain>/lang/` | workshop | `en.json` of the mod version and the exported `pl.json`. |
 | `mods/<slug>/<N>/contributors.json` | workshop | The people who translated that version (display names). |
 | `projects.json`, `glossary.json`, `CONTRIBUTORS.md`, the rest of `game/` and `mods/` | workshop | The rest of the synchronization (see the workshop documentation, `docs/git.md`). |
@@ -52,11 +52,13 @@ dotnet tools/build/mods.cs build 1.7.0
 ```
 
 `build <version> [--no-history] [--language pl]` takes a SemVer version (`1.7.0`, a test build `1.7.0-test.<stamp>`; the game warns about any other form), reads `pack.json`, takes every project of the pack whose working version has a directory, and
-packs every mod the workshop marks `included` for the language: also a **partly translated** one, with what is translated (in the workshop: at
-least one translated text). The texts without a translation are absent from `pl.json`, so the game shows them in English (it falls back to `en`
-for a missing key) or uses the mod's own translation; English is never written as a translation. The changelog and the console list the partly
-translated mods with their share (`Olla v1.4.2: 40.9% (9/22)`). Without `languages` in `pack.json` (an older push) a mod enters when anything
-of it is translated. It writes `tools/dist/PolishTranslationsPack_v<version>.zip` with `modinfo.json` (authors: the names of `contributors.json` of the packed
+packs every mod the workshop marks `included` for the language. By default only a **fully translated** mod is included; a **partly translated**
+one goes in only when the team forced it (`forced: true`, *Also incomplete* in the workshop), with what is translated (at least one translated
+text). The texts without a translation are absent from `pl.json`, so the game shows them in English (it falls back to `en` for a missing key) or
+uses the mod's own translation; English is never written as a translation. The changelog (in the zip and in `tools/dist/`) and the console list the
+forced partly translated mods with their share (`Olla v1.4.2: partly: 40.9% (9/22)`) and, shortly, the mods of the pack left out for missing
+texts (`Olla v1.4.2 (40.9%)`; no share when nothing is translated). Without `languages` in `pack.json` (an older push) the tool applies the same
+rule: a complete mod, or a forced one with anything translated. It writes `tools/dist/PolishTranslationsPack_v<version>.zip` with `modinfo.json` (authors: the names of `contributors.json` of the packed
 directories, then `tools/build/translators.txt`), the `pl.json` files under `assets/<domain>/lang/`, `changelog.txt`, `modicon.png` and
 `TranslationReloader.dll`. A release (without `--no-history`) is added to `tools/dist/build-history.json`, and the changelog compares it with the
 previous release: added mods, mods with a new version and translation fixes (the same version, a changed hash of `pl.json`, also a partly
