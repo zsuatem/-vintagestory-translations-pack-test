@@ -1,0 +1,68 @@
+📦 Polish Translations Pack v1.5.0
+
+✅ Added translations:
+- Bookbinders v1.4.0
+- Posts and Beams v1.5.0
+
+🔄 Updated translations:
+- Butchering: v1.10.17 → v1.12.0
+- Expanded Matter: v3.4.1 → v3.4.2
+- Hydrate or Diedrate: v2.3.6 → v2.3.7
+- Immersive Fibercraft: v1.1.4 → v1.1.61
+- Playerlist Revived: v2.3.6 → v2.3.7
+- Real Smoke: v1.1.10 → v1.1.12
+- SlowTox: v4.0.1 → v4.0.3
+- Wool & More: v1.8.2 → v1.8.3
+
+
+📋 Full list of included mods:
+- All Classes v2.0.6
+- Arrow Barrels v1.4.0
+- At Waters Edge v1.5.1
+- Auto Map Markers v4.0.3
+- Bookbinders v1.4.0
+- Brain Freeze v1.3.5
+- Brick and Shingles Mold v1.3.1
+- Butchering v1.12.0
+- Cartographer v2.2.1
+- Clothier's Heirlooms v1.0.2
+- Craftable Cartography Fork v0.1.10
+- Dressmakers v1.7.5
+- Enhanced Handbook v1.7.1
+- Expanded Matter v3.4.2
+- Expanded Stomach v1.2.7
+- Explosives v0.1.2
+- Farseer v1.3.3
+- Fields of Salt v1.2.4
+- Food Shelves v2.3.3
+- From Golden Combs v1.9.4
+- Helve Axe addon for In dappled Groves v1.1.2
+- Hydrate or Diedrate v2.3.7
+- ImGui v1.1.16
+- Immersive Fibercraft v1.1.61
+- Immersive Rope Crafting v1.0.7
+- Improved Handbook Recipes v1.1.3
+- Improved Ladders v1.1.0
+- In Dappled Groves v2.2.1-rc.1
+- Jack's Composting v1.2.1
+- Millwright v1.3.1
+- Olla v1.0.0
+- Playerlist Revived v2.3.7
+- Posts and Beams v1.5.0
+- Purposeful Storage v1.5.1
+- Quicklime in Kiln v1.1.1
+- Real Smoke v1.1.12
+- Rebuildable Bloomery v1.0.6
+- RespawnInfo v2.0.1
+- Rotting Storage v1.0.2
+- ShearLib v1.2.0
+- Simple Map Markers v3.0.0
+- SlowTox v4.0.3
+- Smithing Plus v1.8.3
+- Tailor's Delight v2.1.2
+- Toggle Mouse Control v1.3.0
+- Toolsmith v1.2.14
+- WaySearchPoint v1.0.3
+- Wear And Tear v1.5.17
+- Wool & More v1.8.3
+- Xandus Inventory Tweaks v1.8.1

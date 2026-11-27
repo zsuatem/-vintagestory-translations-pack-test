@@ -1,0 +1,6 @@
+<!-- No central package management here: tools/build/mods.cs pins its package in #:package. -->
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+</Project>

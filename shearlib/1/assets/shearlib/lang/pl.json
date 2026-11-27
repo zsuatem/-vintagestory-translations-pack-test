@@ -1,5 +1,0 @@
-{
-	"shearlib:animalinsufficientwoolclient": "Zwierzę nie ma jeszcze wystarczająco odrośniętego runa, aby można było je ostrzyc. Potrzebne jest co najmniej {0} jednostek, aby możliwe było strzyżenie.",
-	"shearlib:dropnotfound": "ShearLib: Nie można znaleźć '{0}', aby upuścić podczas strzyżenia.",
-	"shearlib:dropsecondnotfound": "ShearLib: Nie można znaleźć '{0}', aby upuścić jako drugi przedmiot podczas strzyżenia."
-}

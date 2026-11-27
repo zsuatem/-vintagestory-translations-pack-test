@@ -1,0 +1,11 @@
+# Build outputs (the history of releases and their changelogs are committed)
+tools/dist/*.zip
+tools/dist/PolishTranslationsPack_*/
+tools/TranslationReloader/bin/
+tools/TranslationReloader/obj/
+*.user
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

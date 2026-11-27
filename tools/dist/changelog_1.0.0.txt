@@ -1,0 +1,8 @@
+📦 Polish Translations Pack v1.0.0
+
+✅ Added translations:
+- Auto Map Markers v4.0.3
+- Food Shelves v2.3.1
+- From Golden Combs v1.9.4
+- Purposeful Storage v1.4.1
+- Toggle Mouse Control v1.3.0

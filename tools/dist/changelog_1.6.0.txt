@@ -1,0 +1,154 @@
+📦 Polish Translations Pack v1.6.0
+
+🔄 Updated translations:
+- Arrow Barrels: v1.4.0 → v1.5.0
+- Auto Map Markers: v4.0.3 → v5.0.3
+- Brain Freeze: v1.3.5 → v1.3.7
+- Butchering: v1.12.0 → v1.13.3
+- Cartographer: v2.2.1 → v2.3.0
+- Clothier's Heirlooms: v1.0.2 → v1.1.0
+- Craftable Cartography Fork: v0.1.10 → v0.1.11
+- Dressmakers: v1.7.5 → v1.8.0
+- Enhanced Handbook: v1.7.1 → v1.8.0
+- Expanded Matter: v3.4.2 → v3.5.3
+- Expanded Stomach: v1.2.7 → v1.4.1
+- Explosives: v0.1.2 → v0.2.0
+- Farseer: v1.3.3 → v1.4.0
+- Food Shelves: v2.3.3 → v3.0.2
+- From Golden Combs: v1.9.4 → v2.0.1
+- Helve Axe addon for In dappled Groves: v1.1.2 → v1.2.3
+- Hydrate or Diedrate: v2.3.7 → v2.4.10
+- ImGui: v1.1.16 → v1.2.5
+- Immersive Fibercraft: v1.1.61 → v1.2.1
+- Improved Ladders: v1.1.0 → v1.2.1
+- In Dappled Groves: v2.2.1-rc.1 → v3.0.0-rc.1
+- Millwright: v1.3.1 → v1.3.3
+- Playerlist Revived: v2.3.7 → v2.3.8
+- Posts and Beams: v1.5.0 → v1.5.1
+- Purposeful Storage: v1.5.1 → v2.0.0
+- Real Smoke: v1.1.10 → v1.2.0
+- ShearLib: v1.2.0 → v1.3.0
+- SlowTox: v4.0.3 → v5.0.0
+- Smithing Plus: v1.8.3 → v1.9.0-rc.1
+- Tailor's Delight: v2.1.2 → v2.2.1
+- Toolsmith: v1.2.14 → v1.2.16
+- WaySearchPoint: v1.0.3 → v1.0.5
+- Wear And Tear: v1.5.17 → v1.5.21
+- Wool & More: v1.8.3 → v1.9.1
+
+
+📋 Full list of included mods:
+- All Classes v2.0.6
+- Arrow Barrels v1.5.0
+- At Waters Edge v1.5.1
+- Auto Map Markers v5.0.3
+- Bookbinders v1.4.0
+- Brain Freeze v1.3.7
+- Brick and Shingles Mold v1.3.1
+- Butchering v1.13.3
+- Cartographer v2.3.0
+- Clothier's Heirlooms v1.1.0
+- Craftable Cartography Fork v0.1.11
+- Dressmakers v1.8.0
+- Enhanced Handbook v1.8.0
+- Expanded Matter v3.5.3
+- Expanded Stomach v1.4.1
+- Explosives v0.2.0
+- Farseer v1.4.0
+- Fields of Salt v1.2.4
+- Food Shelves v3.0.2
+- From Golden Combs v2.0.1
+- Helve Axe addon for In dappled Groves v1.2.3
+- Hydrate or Diedrate v2.4.10
+- ImGui v1.2.5
+- Immersive Fibercraft v1.2.1
+- Immersive Rope Crafting v1.0.7
+- Improved Handbook Recipes v1.1.3
+- Improved Ladders v1.2.1
+- In Dappled Groves v3.0.0-rc.1
+- Jack's Composting v1.2.1
+- Millwright v1.3.3
+- Olla v1.0.0
+- Playerlist Revived v2.3.8
+- Posts and Beams v1.5.1
+- Purposeful Storage v2.0.0
+- Quicklime in Kiln v1.1.1
+- Real Smoke v1.2.0
+- Rebuildable Bloomery v1.0.6
+- RespawnInfo v2.0.1
+- Rotting Storage v1.0.2
+- ShearLib v1.3.0
+- Simple Map Markers v3.0.0
+- SlowTox v5.0.0
+- Smithing Plus v1.9.0-rc.1
+- Tailor's Delight v2.2.1
+- Toggle Mouse Control v1.3.0
+- Toolsmith v1.2.16
+- WaySearchPoint v1.0.5
+- Wear And Tear v1.5.21
+- Wool & More v1.9.1
+- Xandus Inventory Tweaks v1.8.1
+
+
+
+⚠️ Incomplete translations (not included):
+- A Culinary Artillery: 0/383 translated
+- A Panserbjørn Story: 0/12 translated
+- Adventurer's Walking Stick: 0/104 translated
+- Age of Flax: 0/37 translated
+- Aluminum from bauxite: 0/31 translated
+- Ancient Armory: 28/270 translated
+- Axle in blocks: 0/227 translated
+- Braziers: 0/13 translated
+- Bulk Molds: 0/65 translated
+- CAN Jewelry: 0/377 translated
+- Cartwright's Caravan: 0/573 translated
+- Cats: 0/27 translated
+- Combat Overhaul: 0/195 translated
+- Combat Overhaul Armory: 0/323 translated
+- Deepvein Asbestos: 0/78 translated
+- Expanded Foods: 0/9426 translated
+- Feverstone's Horses: 0/167 translated
+- Fox Taming: 0/16 translated
+- Fueled Wearable Lights: 0/66 translated
+- Genelib: 0/81 translated
+- Geology Additions: 0/729 translated
+- Gourmand: 0/96 translated
+- Heraldry Banners: 0/864 translated
+- Heraldry Capes: 0/836 translated
+- Heraldry Core: 0/7 translated
+- Herbarium: 12/20 translated
+- Japanese Architecture: 0/277 translated
+- Jaunt Entity Movement System: 11/19 translated
+- Lathe Mod: 0/1026 translated
+- Locust Taming: 0/2 translated
+- Material Needs: 0/356 translated
+- Material Needs Geology: 0/551 translated
+- Metal Tongs: 0/16 translated
+- More Lanterns: 0/118 translated
+- Mycodiversity: 43/1443 translated
+- Overhaul lib: 0/165 translated
+- Palisades Continued: 0/29 translated
+- Pet AI: 0/101 translated
+- Pet Hare: 0/25 translated
+- Quivers And Sheaths: 0/63 translated
+- Real Grapes: 1/134 translated
+- Salty's Firestarters: 0/22 translated
+- Snowshoes: 0/127 translated
+- Some Disassembly Required: 0/629 translated
+- Status Hud Continued: 0/108 translated
+- Stone Bake Oven: 0/397 translated
+- Stone Quarry: 0/143 translated
+- The Airship Mod: 1/112 translated
+- Truth and Beauty Detailed Animals: 0/361 translated
+- Vanilla Pane Storage: 0/5 translated
+- Visored Helmets: 0/25 translated
+- VS Roofing Mod: 0/72 translated
+- Wildcraft Fruits and Nuts: 0/6187 translated
+- Wildcraft Herbs and Spices: 0/841 translated
+- Wildcraft Trees and Shrubs: 43/2683 translated
+- Wilderlands Waymarkers: 0/234 translated
+- Wind Chimes: 0/92 translated
+- Window Storage: 0/86 translated
+- Wolf Taming: 0/76 translated
+- Workbench Expansion Patch: 0/16 translated

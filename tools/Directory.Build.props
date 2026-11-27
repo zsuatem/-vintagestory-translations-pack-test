@@ -1,0 +1,2 @@
+<!-- Stops MSBuild from taking the settings of a repository this clone happens to be in (tools/build/mods.cs, tools/TranslationReloader). -->
+<Project />

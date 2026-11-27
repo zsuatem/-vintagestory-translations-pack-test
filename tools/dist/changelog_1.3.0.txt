@@ -1,0 +1,112 @@
+📦 Polish Translations Pack v1.3.0
+
+✅ Added translations:
+- All Classes v2.0.6
+- Dressmakers v1.7.5
+- Expanded Matter v3.4.1
+- Improved Handbook Recipes v1.1.3
+- Quicklime in Kiln v1.1.1
+- ShearLib v1.2.0
+- Smithing Plus v1.8.3
+- Spinning Wheel v1.0.7
+- Tailor's Delight v2.1.2
+- Wool & More v1.8.2
+
+🔄 Updated translations:
+- Brain Freeze: v1.3.3 → v1.3.5
+- Butchering: v1.10.11 → v1.10.15
+- Expanded Stomach: v1.2.6 → v1.2.7
+- Farseer: v1.3.2 → v1.3.3
+- Food Shelves: v2.3.2 → v2.3.3
+- Hydrate or Diedrate: v2.2.26 → v2.3.4
+- ImGui: v1.1.15 → v1.1.16
+- Millwright: v1.3.0 → v1.3.1
+- PlayerList: v2.1.5 → v2.3.4
+- SlowTox: v4.0.0 → v4.0.1
+- WaySearchPoint: v1.0.2 → v1.0.3
+
+🔧 Translation fixes:
+- Toolsmith v1.2.14
+
+
+📋 Full list of included mods:
+- All Classes v2.0.6
+- Arrow Barrels v1.4.0
+- At Waters Edge v1.5.1
+- Auto Map Markers v4.0.3
+- Brain Freeze v1.3.5
+- Butchering v1.10.15
+- Cartographer v2.2.1
+- Craftable Cartography Fork v0.1.10
+- Dressmakers v1.7.5
+- Enhanced Handbook v1.7.1
+- Expanded Matter v3.4.1
+- Expanded Stomach v1.2.7
+- Explosives v0.1.2
+- Farseer v1.3.3
+- Fields of Salt v1.2.4
+- Food Shelves v2.3.3
+- From Golden Combs v1.9.4
+- Helve Axe addon for In dappled Groves v1.1.2
+- Hydrate or Diedrate v2.3.4
+- ImGui v1.1.16
+- Immersive Rope Crafting v1.0.7
+- Improved Handbook Recipes v1.1.3
+- Improved Ladders v1.1.0
+- In Dappled Groves v2.2.1-rc.1
+- Jack's Composting v1.2.1
+- Millwright v1.3.1
+- PlayerList v2.3.4
+- Purposeful Storage v1.5.1
+- Quicklime in Kiln v1.1.1
+- Real Smoke v1.1.10
+- Rebuildable Bloomery v1.0.6
+- Rotting Storage v1.0.2
+- ShearLib v1.2.0
+- Simple Map Markers v3.0.0
+- SlowTox v4.0.1
+- Smithing Plus v1.8.3
+- Spinning Wheel v1.0.7
+- Tailor's Delight v2.1.2
+- Toggle Mouse Control v1.3.0
+- Toolsmith v1.2.14
+- WaySearchPoint v1.0.3
+- Wear And Tear v1.5.17
+- Wool & More v1.8.2
+- Xandus Inventory Tweaks v1.8.1
+
+
+
+⚠️ Incomplete translations (not included):
+- A Culinary Artillery: 0/352 translated
+- A Panserbjørn Story: 0/12 translated
+- Aluminum from bauxite: 0/31 translated
+- Ancient Armory: 26/270 translated
+- CAN Jewelry: 0/350 translated
+- Cartwright's Caravan: 0/573 translated
+- Cats: 0/27 translated
+- Expanded Foods: 0/9412 translated
+- Feverstone's Horses: 0/167 translated
+- Fox Taming: 0/16 translated
+- Geology Additions: 0/631 translated
+- Gourmand: 0/96 translated
+- Herbarium: 12/20 translated
+- Japanese Architecture: 0/277 translated
+- Jaunt Entity Movement System: 11/19 translated
+- Lathe Mod: 0/1026 translated
+- Locust Taming: 0/2 translated
+- Pet AI: 0/101 translated
+- Pet Hare: 0/25 translated
+- Real Grapes: 1/134 translated
+- Salty's Firestarters: 0/22 translated
+- Snowshoes: 0/127 translated
+- Some Disassembly Required: 0/347 translated
+- Status Hud Continued: 0/106 translated
+- Stone Bake Oven: 0/345 translated
+- Wildcraft Fruits and Nuts: 0/5644 translated
+- Wildcraft Herbs and Spices: 0/841 translated
+- Wildcraft Trees and Shrubs: 43/2683 translated
+- Wilderlands Waymarkers: 0/216 translated
+- Wind Chimes: 0/71 translated
+- Wolf Taming: 0/76 translated
+- Workbench Expansion Patch: 0/16 translated

@@ -1,6 +1,0 @@
-{
-	"trait-sp:smith": "<font color=\"#84ff84\">• Kowal </font>",
-	"traitname-sp:smith": "Kowal",
-	"charattribute-sp:toolRepairPenalty-0.2": "Zmniejsza kary napraw o 20%",
-	"charattribute-sp:toolRepairPenalty--0.1": "Zwiększa kary napraw o 10%"
-}

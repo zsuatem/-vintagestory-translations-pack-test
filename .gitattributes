@@ -1,0 +1,3 @@
+# The workshop writes LF; keep it in every clone (no CRLF conversion on Windows).
+* text=auto eol=lf
+*.png binary
